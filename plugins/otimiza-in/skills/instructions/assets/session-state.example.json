@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.2.0",
+  "fase": "POS_GERACAO",
+  "status_fontes": "AUTORAL",
+  "fontes_nomeadas": [],
+  "angulo_escolhido": null,
+  "tom": "Sóbrio",
+  "forma": "observacao",
+  "alertas": [],
+  "ultimo_post": "Observação autoral fictícia: numa revisão de teste, separar decisão e evidência ajudou a explicar qual conclusão ainda dependia de conferência.\n",
+  "preferencias_editoriais": {
+    "sem_travessao": true,
+    "referencias_sem_links": true,
+    "quantidade_hashtags": 0
+  },
+  "estado_editorial": "PRONTO_NO_ESCOPO",
+  "pendencias_essenciais": [],
+  "limite_editorial": {
+    "max_characters": 2900,
+    "source": "PADRAO",
+    "reason": null
+  }
+}

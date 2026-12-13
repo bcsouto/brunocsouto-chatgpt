@@ -1,0 +1,396 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://otimiza.in/schemas/post-audit-1.3.0.json",
+  "title": "Auditoria de post Otimiza.In",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "character_count",
+    "count_mode",
+    "checks",
+    "verdict",
+    "priority_actions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.3.0"
+    },
+    "character_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "count_mode": {
+      "enum": [
+        "EXACT",
+        "ESTIMATED"
+      ]
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 11,
+      "maxItems": 11,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "criterion",
+          "status",
+          "evidence"
+        ],
+        "properties": {
+          "criterion": {
+            "enum": [
+              "Limite de caracteres",
+              "Fidelidade a fatos e fontes",
+              "Abertura mobile",
+              "Clareza e densidade",
+              "Voz autoral",
+              "Substância e sinais de AI slop",
+              "URLs e formatação indevida",
+              "Travessão tipográfico",
+              "Engagement bait",
+              "Hashtags",
+              "Tom e sensibilidade"
+            ]
+          },
+          "status": {
+            "enum": [
+              "OK",
+              "ATENCAO",
+              "FALHA"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "verdict": {
+      "enum": [
+        "APROVADO",
+        "APROVADO_COM_RESSALVAS",
+        "REVISAR_ANTES_DE_PUBLICAR"
+      ]
+    },
+    "priority_actions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "properties": {
+        "checks": {
+          "allOf": [
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Limite de caracteres"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Fidelidade a fatos e fontes"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Abertura mobile"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Clareza e densidade"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Voz autoral"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Substância e sinais de AI slop"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "URLs e formatação indevida"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Travessão tipográfico"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Engagement bait"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Hashtags"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "criterion": {
+                    "const": "Tom e sensibilidade"
+                  }
+                },
+                "required": [
+                  "criterion"
+                ]
+              },
+              "minContains": 1,
+              "maxContains": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "checks": {
+            "contains": {
+              "properties": {
+                "status": {
+                  "const": "FALHA"
+                }
+              },
+              "required": [
+                "status"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verdict": {
+            "const": "REVISAR_ANTES_DE_PUBLICAR"
+          }
+        }
+      },
+      "else": {
+        "if": {
+          "properties": {
+            "checks": {
+              "contains": {
+                "properties": {
+                  "status": {
+                    "const": "ATENCAO"
+                  }
+                },
+                "required": [
+                  "status"
+                ]
+              },
+              "minContains": 3
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "verdict": {
+              "const": "REVISAR_ANTES_DE_PUBLICAR"
+            }
+          }
+        },
+        "else": {
+          "if": {
+            "properties": {
+              "checks": {
+                "contains": {
+                  "properties": {
+                    "status": {
+                      "const": "ATENCAO"
+                    }
+                  },
+                  "required": [
+                    "status"
+                  ]
+                },
+                "minContains": 1,
+                "maxContains": 2
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdict": {
+                "const": "APROVADO_COM_RESSALVAS"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "verdict": {
+                "const": "APROVADO"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "const": "APROVADO"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "priority_actions": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "priority_actions": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "character_count": {
+            "exclusiveMinimum": 2900
+          }
+        },
+        "required": [
+          "character_count"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "contains": {
+              "properties": {
+                "criterion": {
+                  "const": "Limite de caracteres"
+                },
+                "status": {
+                  "const": "FALHA"
+                }
+              },
+              "required": [
+                "criterion",
+                "status"
+              ]
+            },
+            "minContains": 1,
+            "maxContains": 1
+          }
+        }
+      }
+    }
+  ]
+}

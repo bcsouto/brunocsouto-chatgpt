@@ -1,0 +1,10 @@
+{
+  "policy": {
+    "allow_implicit_invocation": false
+  },
+  "interface": {
+    "display_name": "Diagnóstico e relatório técnico",
+    "short_description": "/diagnostico avalia a foto sem editá-la. /debug explica os ajustes e alertas de uma execução.",
+    "default_prompt": "Use $coyote-diagnostico. /diagnostico Examine a foto sem modificá-la. Indique os principais problemas e quais ajustes valem a pena."
+  }
+}

@@ -1,0 +1,2603 @@
+[
+  {
+    "name": "documental_fechado_valido",
+    "valid": true,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "historico_valido",
+    "valid": true,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "registro_historico",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "historica",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": "2026-09-28"
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "parcial_com_pendencia_valido",
+    "valid": true,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "parcial",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "parcial",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": [
+        {
+          "id": "pend_a",
+          "categoria": "nao_verificado",
+          "objeto_tipo": "escopo",
+          "objeto_id": "escopo",
+          "descricao": "Conferência incompleta do exemplo.",
+          "impacto": "Limita a conclusão.",
+          "resolucao": "Obter o documento fictício correspondente."
+        }
+      ]
+    }
+  },
+  {
+    "name": "sem_acesso_valido",
+    "valid": true,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "sem_acesso",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "nenhum",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": null,
+          "identidade_conferida": false,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "pendente",
+          "evidencia_ids": []
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [],
+      "completude": {
+        "cobertura": "sem_acesso",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": [
+        {
+          "id": "pend_a",
+          "categoria": "nao_verificado",
+          "objeto_tipo": "fonte",
+          "objeto_id": "fonte_a",
+          "descricao": "Conferência incompleta do exemplo.",
+          "impacto": "Limita a conclusão.",
+          "resolucao": "Obter o documento fictício correspondente."
+        },
+        {
+          "id": "pend_b",
+          "categoria": "nao_verificado",
+          "objeto_tipo": "dispositivo",
+          "objeto_id": "disp_a",
+          "descricao": "Conferência incompleta do exemplo.",
+          "impacto": "Limita a conclusão.",
+          "resolucao": "Obter o documento fictício correspondente."
+        }
+      ]
+    }
+  },
+  {
+    "name": "atual_valido",
+    "valid": true,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "aberto",
+        "rota": "web",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "texto_normativo",
+          "localizacao": "https://example.invalid/ato-ficticio",
+          "acesso": "integral",
+          "temporalidade": "atual",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": true
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": true
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "conclusao_sem_evidencia",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "referencia_inexistente",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "inexistente"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "id_duplicado",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        },
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "dispositivo_nao_examinado_sem_pendencia",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "pendente",
+          "evidencia_ids": []
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "fonte_parcial_cobertura_integral",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "parcial",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "historico_com_selo_atual",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "aberto",
+        "rota": "web",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "registro_historico",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "historica",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": "2026-09-28"
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": true
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": true
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "universo_fechado_rota_externa",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "web",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "fornecido_com_selo_atual",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "atual",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": true
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "data_invalida",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-02-30",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "timestamp_sem_fuso",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "hash_sem_captura",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "campo_extra",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": [],
+      "rotulo_aprovado": true
+    }
+  },
+  {
+    "name": "inaplicavel_sem_suporte",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "nao_aplicavel",
+          "evidencia_ids": []
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "relacao_valida",
+    "valid": true,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        },
+        {
+          "id": "ato_b",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO-B",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [
+        {
+          "id": "rel_a",
+          "origem_ato_id": "ato_b",
+          "tipo": "alteracao",
+          "alvo_ato_id": "ato_a",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada"
+        }
+      ],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "relacao_sem_alvo",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        },
+        {
+          "id": "ato_b",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO-B",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [
+        {
+          "id": "rel_a",
+          "origem_ato_id": "ato_b",
+          "tipo": "alteracao",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada"
+        }
+      ],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "relacao_dispositivo_outro_alvo",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        },
+        {
+          "id": "ato_b",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO-B",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [
+        {
+          "id": "rel_a",
+          "origem_ato_id": "ato_b",
+          "tipo": "alteracao",
+          "alvo_ato_id": "ato_b",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada"
+        }
+      ],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "relacao_comunicado_apenas",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        },
+        {
+          "id": "ato_b",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO-B",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "comunicado",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [
+        {
+          "id": "rel_a",
+          "origem_ato_id": "ato_b",
+          "tipo": "alteracao",
+          "alvo_ato_id": "ato_a",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada"
+        }
+      ],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "fonte_nao_acessivel_usada_como_evidencia",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "nenhum",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "parcial",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": [
+        {
+          "id": "pend_a",
+          "categoria": "nao_verificado",
+          "objeto_tipo": "fonte",
+          "objeto_id": "fonte_a",
+          "descricao": "Conferência incompleta do exemplo.",
+          "impacto": "Limita a conclusão.",
+          "resolucao": "Obter o documento fictício correspondente."
+        }
+      ]
+    }
+  },
+  {
+    "name": "conclusao_condicionada_sem_pendencia",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "condicionada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "parcial",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "parte_solicitada_inexistente",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "documentos",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a",
+          "disp_fantasma"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "sem_acesso_conferencia_temporal",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "fechado",
+        "rota": "sem_acesso",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "documento_fornecido",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "documento_fornecido",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": false
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": true
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "atual_com_acesso_de_ontem",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "aberto",
+        "rota": "web",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "texto_normativo",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "atual",
+          "acessada_em": "2026-10-02T12:00:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": true
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": true
+      },
+      "pendencias": []
+    }
+  },
+  {
+    "name": "atual_sem_conferencia_temporal",
+    "valid": false,
+    "data": {
+      "schema_version": "1.0.0",
+      "data_referencia": "2026-10-01",
+      "consulta": {
+        "data_hora": "2026-10-03T12:00:00-03:00",
+        "fuso": "America/Sao_Paulo",
+        "universo": "aberto",
+        "rota": "web",
+        "limites": [
+          "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+        ]
+      },
+      "atos": [
+        {
+          "id": "ato_a",
+          "tipo": "ATO_FICTICIO",
+          "numero": "EXEMPLO",
+          "ano": 2026,
+          "orgao": "ORGÃO FICTÍCIO",
+          "situacao_cabecalho": null,
+          "situacao_detalhes": null
+        }
+      ],
+      "fontes": [
+        {
+          "id": "fonte_a",
+          "tipo": "texto_normativo",
+          "localizacao": "documento:exemplo-ficticio.txt",
+          "acesso": "integral",
+          "temporalidade": "atual",
+          "acessada_em": "2026-10-03T11:50:00-03:00",
+          "identidade_conferida": true,
+          "url_solicitada": null,
+          "url_final": null,
+          "http_status": null,
+          "arquivo_captura": null,
+          "sha256": null
+        }
+      ],
+      "evidencias": [
+        {
+          "id": "evid_a",
+          "fonte_id": "fonte_a",
+          "localizador": "Seção fictícia 1",
+          "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+          "data_registro": null
+        }
+      ],
+      "dispositivos": [
+        {
+          "id": "disp_a",
+          "ato_id": "ato_a",
+          "localizador": "Seção fictícia 1",
+          "estado": "examinado",
+          "evidencia_ids": [
+            "evid_a"
+          ]
+        }
+      ],
+      "relacoes": [],
+      "conclusoes": [
+        {
+          "id": "concl_a",
+          "texto": "O documento fictício contém uma seção de exemplo.",
+          "camada": "documental",
+          "dispositivo_ids": [
+            "disp_a"
+          ],
+          "evidencia_ids": [
+            "evid_a"
+          ],
+          "estado": "confirmada",
+          "verificacao_atual": true
+        }
+      ],
+      "completude": {
+        "cobertura": "integral",
+        "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+        "dispositivos_solicitados": [
+          "disp_a"
+        ],
+        "conferencia_temporal": false
+      },
+      "pendencias": []
+    }
+  }
+]

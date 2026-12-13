@@ -1,0 +1,10 @@
+{
+  "policy": {
+    "allow_implicit_invocation": false
+  },
+  "interface": {
+    "display_name": "Comparação de versões",
+    "short_description": "/comparar mostra de 2 a 12 versões por letras e separa qualidade visual de fidelidade.",
+    "default_prompt": "Use $coyote-comparar-versoes. /comparar Avalie estas versões na mesma escala. Revele os nomes só depois de comparar a fidelidade e a qualidade visual."
+  }
+}

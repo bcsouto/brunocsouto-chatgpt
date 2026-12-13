@@ -1,0 +1,32 @@
+Otimiza.In
+Copyright (c) 2026 Bruno Corrêa Souto · https://www.linkedin.com/in/brunocsouto
+
+SPDX-License-Identifier: MIT AND CC-BY-NC-ND-4.0
+
+Cada licença abaixo abrange uma parte diferente do pacote. Ao usar o
+conjunto, observe as condições das duas licenças.
+
+1. Código e configuração · MIT
+Scripts Python (*.py), testes automatizados em Python, esquemas JSON (*.schema.json e arquivos em schemas/), manifestos técnicos e configuração de agentes. O texto completo está em LICENSES/MIT.txt.
+Preserve o aviso de copyright e a licença nas cópias ou partes substanciais.
+
+2. Conteúdo autoral · CC BY-NC-ND 4.0 Internacional
+As instruções em linguagem natural, inclusive as incorporadas em arquivos
+de configuração, a documentação, as referências, os modelos, os exemplos,
+os casos de avaliação, as ilustrações e os ícones de autoria de Bruno Corrêa
+Souto seguem a licença Creative Commons Atribuição-NãoComercial-
+SemDerivações 4.0 Internacional. O texto integral está em
+LICENSES/CC-BY-NC-ND-4.0.txt e em
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+É permitido baixar, usar e compartilhar esse conteúdo sem alterações para
+fins não comerciais, com atribuição e indicação da licença. A licença não
+autoriza compartilhar adaptações desse conteúdo. Para usos que dependam
+de autorização adicional, consulte o autor. Exceções legais são preservadas.
+
+3. Materiais externos
+Direitos sobre materiais de terceiros, marcas e dados enviados pelo usuário
+continuam com seus titulares. As licenças acima não se estendem a esses
+materiais. Dependências externas seguem suas próprias licenças.
+
+Fonte e atribuição · Bruno Corrêa Souto · https://github.com/bcsouto/brunocsouto-chatgpt

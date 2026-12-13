@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.1.0",
+  "character_count": 144,
+  "count_mode": "EXACT",
+  "checks": [
+    {
+      "criterion": "Limite de caracteres",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Fidelidade a fatos e fontes",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Abertura mobile",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Clareza e densidade",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Voz autoral",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Substância e sinais de AI slop",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "URLs e formatação indevida",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Travessão tipográfico",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Engagement bait",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Hashtags",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Tom e sensibilidade",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    }
+  ],
+  "verdict": "APROVADO",
+  "priority_actions": [],
+  "essential_pending": [],
+  "assessment_scope": "COMPLETO",
+  "editorial_result": "ADEQUADO_NO_ESCOPO",
+  "publication_readiness": "PRONTO_NO_ESCOPO",
+  "editorial_limit": {
+    "max_characters": 2900,
+    "source": "PADRAO",
+    "reason": null
+  },
+  "sha256_utf8": "c28287a5b9f511242d9216a3f83b0b72f606fd49a2e4598ce098f7dca4c68c20"
+}

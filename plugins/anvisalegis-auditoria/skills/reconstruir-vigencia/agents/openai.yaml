@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Reconstrução temporal",
+    "short_description": "Reconstrua a redação aplicável e os efeitos de cada alteração na data indicada.",
+    "default_prompt": "Use $reconstruir-vigencia. Mostre a redação deste artigo antes e depois da alteração e indique quando passou a valer."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

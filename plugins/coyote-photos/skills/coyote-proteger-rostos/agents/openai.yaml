@@ -1,0 +1,10 @@
+{
+  "policy": {
+    "allow_implicit_invocation": false
+  },
+  "interface": {
+    "display_name": "Retratos e fotos de grupo",
+    "short_description": "/retrato, /grupo e /fiel permitem ajustar cada rosto ou preservar os pixels marcados.",
+    "default_prompt": "Use $coyote-proteger-rostos. /grupo Equilibre a luz nos rostos com F2+ e mantenha as expressões de todas as pessoas."
+  }
+}

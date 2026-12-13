@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Relações normativas",
+    "short_description": "Mapeie remissões e conflitos e identifique referências sem texto de destino.",
+    "default_prompt": "Use $mapear-remissoes. Confira as remissões deste ato e sinalize referências a dispositivos ausentes."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

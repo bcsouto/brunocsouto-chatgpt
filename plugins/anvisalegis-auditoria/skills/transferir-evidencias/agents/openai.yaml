@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Integração com PharmaAI",
+    "short_description": "Prepare um registro com fontes, datas e pendências para uso no PharmaAI.",
+    "default_prompt": "Use $transferir-evidencias. Prepare esta consulta para o PharmaAI e preserve as fontes, os trechos e as pendências."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

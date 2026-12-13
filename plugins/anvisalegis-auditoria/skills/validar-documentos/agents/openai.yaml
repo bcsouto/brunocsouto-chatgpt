@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Integridade documental",
+    "short_description": "Detecte páginas ausentes, duplicatas e falhas na leitura do documento.",
+    "default_prompt": "Use $validar-documentos. Verifique a integridade dos arquivos e identifique falhas que possam mudar a conclusão."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

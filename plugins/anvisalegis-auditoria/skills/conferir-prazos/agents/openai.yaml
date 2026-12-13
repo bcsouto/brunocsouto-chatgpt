@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Prazos regulatórios",
+    "short_description": "Confirme o marco inicial, a regra de contagem e as exceções de cada prazo.",
+    "default_prompt": "Use $conferir-prazos. Identifique os prazos de transição e indique o que falta para calcular cada vencimento."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

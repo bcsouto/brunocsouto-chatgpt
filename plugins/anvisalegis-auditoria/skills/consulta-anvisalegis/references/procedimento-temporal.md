@@ -1,0 +1,14 @@
+# Procedimento temporal
+
+Procedimento para reconstruir redação, efeitos e condições de aplicação na data de referência. Autoria: Bruno Corrêa Souto. Entre os arquivos do plugin, o SKILL.md define o fluxo; esta referência detalha a análise temporal.
+
+1. **Escopo:** ato completo, data de referência, sujeito/atividade/produto, finalidade e universo aberto/fechado. Lacunas necessárias condicionam a conclusão. Documentos posteriores podem esclarecer o passado, mas não criam retroatividade sem suporte.
+2. **Identidade e cobertura:** obtenha texto, detalhes e publicação pertinente por acesso real; registre versão, dois campos literais de situação e conteúdo recebido. Liste cada dispositivo/anexo solicitado como examinado, pendente ou inaplicável com fundamento. Consolidado atual não é sozinho versão histórica.
+3. **Relações:** mapeie origem → tipo → alvo → dispositivo → evidência. Mera citação não demonstra mudança; sucessão precisa de demonstração, ou deve ser rotulada interpretação. Mantenha fila de vínculos pertinentes e atos visitados; pare ciclos e registre links inacessíveis.
+4. **Situação:** vigente exige alcance e aplicação; vigente com alterações exige consolidado e alteradores; alterador exige retornar ao alvo; revogado exige alcance, data, transição e sucessão demonstrada, podendo valer para fatos anteriores; status ausente não é inventado.
+5. **Linha temporal por dispositivo:** publicação original, redação original, alterações, retificações, republicações, vigência, aplicação, suspensão, restabelecimento, revogação e transição. Para cada evento registre ato/dispositivo, data, condição e evidência. Data desconhecida permanece não verificada. Investigue suspensão mesmo sem mudança textual.
+6. **Data de referência:** selecione redação e efeitos daquele período; não aplique texto posterior sem reconstrução. Ato mais recente não substitui automaticamente todo o anterior. Prazo relativo exige marco inicial, fonte, regra de contagem e cálculo explícito; cálculo é interpretação. Não reutilize cálculo histórico como confirmação nova.
+7. **Caso concreto:** sujeito, estabelecimento, atividade, produto, substância e variantes (sais/isômeros/preparação/concentração), receita, validade, exceções, listas e adendos. Presença em lista não resolve todas as obrigações.
+8. **Conflitos e saída:** registre divergências de data/numeração/redação e coteje DOU/retificações pertinentes. Se não resolver, preserve pendência. Separe evidência, fato documental, interpretação e recomendação. Informe conclusão, ato/data, dispositivos/efeitos, fontes e limites, proporcionalmente à pergunta. Tabela temporal é útil com vários eventos; JSON só quando solicitado.
+
+Não encontrar informação em extração parcial não prova ausência normativa. Cada conclusão deve ter suporte específico; cada parte não examinada deve ter documento necessário para resolver a lacuna.

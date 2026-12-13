@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://analista-regulatorio.local/schemas/session-register.schema.json",
+  "title": "Registro da Sessão",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["agente_versao", "schema_versao", "fase", "normas", "cobertura", "proximos_ids", "ids_consumidos", "vinculos_pendentes", "pendencia"],
+  "properties": {
+    "agente_versao": { "const": "1.0.0" },
+    "schema_versao": { "const": "1.0.0" },
+    "fase": { "type": "string", "enum": ["aguardando_documento", "pre_analise", "processando", "continuacao_pendente", "erro_recuperavel", "aguardando_comando"] },
+    "normas": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["identificador", "arquivo", "status", "confianca_extracao"],
+        "properties": {
+          "identificador": { "type": "string", "minLength": 1 },
+          "arquivo": { "type": "string", "minLength": 1 },
+          "status": { "type": "string", "enum": ["completa", "parcial", "indeterminada", "abortada"] },
+          "confianca_extracao": { "type": "string", "enum": ["alta", "media", "baixa"] }
+        }
+      }
+    },
+    "cobertura": { "type": "string", "enum": ["completa", "parcial", "indeterminada", "nenhuma"] },
+    "proximos_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["COV", "OBR", "VED", "EXC", "PRZ", "MET", "ALT", "REV", "SAN", "DSP", "PEND", "REL"],
+      "properties": {
+        "COV": { "type": "integer", "minimum": 1 }, "OBR": { "type": "integer", "minimum": 1 },
+        "VED": { "type": "integer", "minimum": 1 }, "EXC": { "type": "integer", "minimum": 1 },
+        "PRZ": { "type": "integer", "minimum": 1 }, "MET": { "type": "integer", "minimum": 1 },
+        "ALT": { "type": "integer", "minimum": 1 }, "REV": { "type": "integer", "minimum": 1 },
+        "SAN": { "type": "integer", "minimum": 1 }, "DSP": { "type": "integer", "minimum": 1 },
+        "PEND": { "type": "integer", "minimum": 1 }, "REL": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "ids_consumidos": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^(COV|OBR|VED|EXC|PRZ|MET|ALT|REV|SAN|DSP|PEND|REL)-[0-9]{3,}$" } },
+    "vinculos_pendentes": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^PEND-[0-9]{3,}$" } },
+    "pendencia": { "type": "string", "minLength": 1 }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "fase": { "const": "aguardando_documento" } }, "required": ["fase"] },
+      "then": { "properties": { "normas": { "maxItems": 0 }, "cobertura": { "const": "nenhuma" }, "pendencia": { "const": "nenhuma" } } }
+    },
+    {
+      "if": { "properties": { "fase": { "enum": ["continuacao_pendente", "erro_recuperavel"] } }, "required": ["fase"] },
+      "then": { "properties": { "pendencia": { "not": { "const": "nenhuma" } } } }
+    }
+  ]
+}

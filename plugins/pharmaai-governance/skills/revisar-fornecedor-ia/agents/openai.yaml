@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Fornecedores de IA",
+    "short_description": "Revise contratos, uso de dados, mudanças de modelo e condições de saída.",
+    "default_prompt": "Use $revisar-fornecedor-ia. Confira as cláusulas de treinamento, retenção e exclusão de dados deste fornecedor."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

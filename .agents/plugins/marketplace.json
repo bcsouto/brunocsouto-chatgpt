@@ -1,0 +1,56 @@
+{
+  "name": "brunocsouto-chatgpt",
+  "interface": {
+    "displayName": "Marketplace de plugins de Bruno Corrêa Souto"
+  },
+  "plugins": [
+    {
+      "name": "otimiza-in",
+      "source": {
+        "source": "local",
+        "path": "./plugins/otimiza-in"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Communication"
+    },
+    {
+      "name": "coyote-photos",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coyote-photos"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    },
+    {
+      "name": "pharmaai-governance",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pharmaai-governance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "anvisalegis-auditoria",
+      "source": {
+        "source": "local",
+        "path": "./plugins/anvisalegis-auditoria"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Healthcare"
+    }
+  ]
+}

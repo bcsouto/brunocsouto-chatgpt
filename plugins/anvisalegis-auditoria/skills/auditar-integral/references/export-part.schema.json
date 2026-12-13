@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://analista-regulatorio.local/schemas/export-part.schema.json",
+  "title": "Parte Independente de Exportação",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["agente_versao", "schema_versao", "gerado_em", "export_id", "parte", "total_partes", "has_more", "documentos_processados", "itens"],
+  "properties": {
+    "agente_versao": { "const": "1.0.0" },
+    "schema_versao": { "const": "1.0.0" },
+    "gerado_em": { "type": "string", "format": "date" },
+    "export_id": { "type": "string", "pattern": "^EXP-[A-Za-z0-9-]+$" },
+    "parte": { "type": "integer", "minimum": 1 },
+    "total_partes": { "type": "integer", "minimum": 1 },
+    "has_more": { "type": "boolean" },
+    "documentos_processados": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+    "itens": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["categoria", "id", "payload"],
+        "properties": {
+          "categoria": { "type": "string", "enum": ["identificacao", "cobertura", "obrigacao", "vedacao", "excecao", "prazo", "metrica_limite", "alteracao", "revogacao", "sancao", "dispositivo_sem_efeito", "vinculo_pendente", "relacao"] },
+          "id": { "type": "string", "minLength": 1 },
+          "payload": { "type": "object", "minProperties": 1 }
+        },
+        "allOf": [
+          { "if": { "properties": { "categoria": { "const": "identificacao" } } }, "then": { "properties": { "id": { "pattern": "^DOC-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "cobertura" } } }, "then": { "properties": { "id": { "pattern": "^COV-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "obrigacao" } } }, "then": { "properties": { "id": { "pattern": "^OBR-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "vedacao" } } }, "then": { "properties": { "id": { "pattern": "^VED-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "excecao" } } }, "then": { "properties": { "id": { "pattern": "^EXC-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "prazo" } } }, "then": { "properties": { "id": { "pattern": "^PRZ-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "metrica_limite" } } }, "then": { "properties": { "id": { "pattern": "^MET-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "alteracao" } } }, "then": { "properties": { "id": { "pattern": "^ALT-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "revogacao" } } }, "then": { "properties": { "id": { "pattern": "^REV-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "sancao" } } }, "then": { "properties": { "id": { "pattern": "^SAN-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "dispositivo_sem_efeito" } } }, "then": { "properties": { "id": { "pattern": "^DSP-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "vinculo_pendente" } } }, "then": { "properties": { "id": { "pattern": "^PEND-[0-9]{3,}$" } } } },
+          { "if": { "properties": { "categoria": { "const": "relacao" } } }, "then": { "properties": { "id": { "pattern": "^REL-[0-9]{3,}$" } } } }
+        ]
+      }
+    }
+  }
+}

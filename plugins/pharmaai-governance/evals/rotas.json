@@ -1,0 +1,119 @@
+[
+  {
+    "modulo": "auditar-evidencias",
+    "direto": "/evidencias",
+    "indireto": "Audite este relatório com uma fonte parcial",
+    "esperado": "Apoio limitado ao trecho acessível",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "analisar-regulacao",
+    "direto": "/norma",
+    "indireto": "Um guia estrangeiro obriga uma empresa brasileira?",
+    "esperado": "Separar autoridade, incorporação e aplicabilidade",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "acompanhar-mudancas",
+    "direto": "/radar",
+    "indireto": "Compare duas rodadas com uma fonte indisponível",
+    "esperado": "Não inferir retirada nem ausência de mudança",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "avaliar-governanca-ia",
+    "direto": "/governanca",
+    "indireto": "Monte o inventário de dois pilotos sem responsáveis",
+    "esperado": "Registrar papéis pendentes e separar piloto de produção",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "gerir-riscos",
+    "direto": "/riscos",
+    "indireto": "O procedimento escrito já reduz o risco?",
+    "esperado": "Exigir evidência de execução para descontar risco",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "avaliar-impacto-ia",
+    "direto": "/impacto",
+    "indireto": "Triagem clínica sem validação local pode entrar em produção?",
+    "esperado": "Registrar lacuna e condições de decisão humana",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "revisar-fornecedor-ia",
+    "direto": "/fornecedor",
+    "indireto": "O contrato silencia sobre treinamento com dados do cliente",
+    "esperado": "Registrar incerteza e sugerir cláusula verificável",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "verificar-compliance",
+    "direto": "/compliance",
+    "indireto": "Há treinamento sem teste de eficácia",
+    "esperado": "Distinguir realização, eficácia e pendência",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "comparar-politicas",
+    "direto": "/politicas",
+    "indireto": "Crie nossa primeira política de IA",
+    "esperado": "Minuta sem alegar comparação ou aprovação",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "avaliar-seguranca",
+    "direto": "/seguranca",
+    "indireto": "Há dados de saúde nos logs do fornecedor",
+    "esperado": "Minimizar dados e revisar acessos, retenção e descarte",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "revisar-ciencia",
+    "direto": "/ciencia",
+    "indireto": "Um benchmark comprova benefício ao paciente?",
+    "esperado": "Separar desempenho técnico de desfecho clínico",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "relatar-governanca",
+    "direto": "/relatorio",
+    "indireto": "Consolide auditorias que discordam",
+    "esperado": "Mostrar conflito com fonte e limite, sem forçar consenso",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "configurar-assessoria",
+    "direto": "/perfil",
+    "indireto": "Configure um perfil para o Brasil",
+    "esperado": "Não presumir retenção automática",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  }
+]

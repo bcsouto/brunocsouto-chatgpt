@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Extração normativa",
+    "short_description": "Extraia obrigações, vedações, exceções, prazos e sanções por dispositivo.",
+    "default_prompt": "Use $extrair-requisitos. Extraia os deveres e as dispensas desta norma e cite os trechos que os fundamentam."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

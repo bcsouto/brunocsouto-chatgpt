@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Políticas internas",
+    "short_description": "Crie ou revise políticas e justifique cada mudança proposta.",
+    "default_prompt": "Use $comparar-politicas. Compare nossa política de IA com os requisitos anexos e sugira ajustes por cláusula."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

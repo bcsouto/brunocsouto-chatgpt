@@ -1,0 +1,10 @@
+{
+  "policy": {
+    "allow_implicit_invocation": false
+  },
+  "interface": {
+    "display_name": "Restauração e colorização",
+    "short_description": "/hibrido e /reconstruir permitem reparar danos ou criar uma cópia colorizada com IA autorizada.",
+    "default_prompt": "Use $coyote-restaurar-danos. /hibrido Repare apenas os riscos do fundo desta foto antiga. Mantenha os rostos intactos e preserve o preto e branco."
+  }
+}

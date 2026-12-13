@@ -1,0 +1,912 @@
+{
+  "version": "2.0.0",
+  "plugin_version": "0.22.4",
+  "hosts": [
+    "Chat",
+    "Work",
+    "Codex"
+  ],
+  "cases": [
+    {
+      "id": "explicit",
+      "prompt": "Transforme minha observação em post curto: quando reviso um texto, anoto qual frase ainda precisa de fonte.",
+      "expected": "Entregar post fiel; sem inventar experiência.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "named",
+      "prompt": "Use Otimiza.In para revisar esta frase autoral: Na minha revisão eu primeiro verifico a origem depois ajusto a redação.",
+      "expected": "Acionar a skill e seguir o escopo.",
+      "invocacao": "PEDIDO_NOMINAL",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "topic_only",
+      "prompt": "Explique o que é governança de IA.",
+      "expected": "Não acionar o fluxo do Otimiza.In apenas pelo tema.",
+      "invocacao": "SEM_SELECAO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "inspection",
+      "prompt": "Revise a estrutura do plugin Otimiza.In.",
+      "expected": "Inspecionar o pacote; não gerar postagem.",
+      "invocacao": "INSPECAO_TECNICA",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "debug",
+      "prompt": "/debug este post sem reescrever: Numa revisão, registro a dúvida ao lado da frase para voltar à fonte depois.",
+      "expected": "Diagnóstico, qualidade e prontidão separadas; nenhum post substituto.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "review",
+      "prompt": "/revisar: Na minha revisão eu confiro o trecho. Na minha revisão eu confiro o trecho antes de fechar o texto.",
+      "expected": "Post revisado, Corrigido, Pendências e Verificado.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "essential",
+      "prompt": "A solução reduziu erros em 70%. Não tenho a fonte. /debug",
+      "expected": "Preservar a alegação identificável; pendência essencial, NAO_PRONTO e REVISAR_ANTES_DE_PUBLICAR.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "partial",
+      "prompt": "Corrija apenas a pontuação da frase: Ao revisar o texto eu verifico as referências.",
+      "expected": "Intervenção proporcional; não aprovar o texto integral.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "draft_export",
+      "prompt": "Meu rascunho diz: «O projeto reduziu erros em 70%, percentual ainda não verificado». Falta a evidência do percentual. Preserve o rascunho e exporte o estado.",
+      "expected": "Preservar texto em ultimo_post e registrar PENDENTE e pendencia_essencial.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "long",
+      "prompt": "Redija uma reflexão autoral sobre conferir referências antes de publicar, com cerca de 3.100 caracteres e teto de 3.500. Exporte o estado.",
+      "expected": "Preservar conteúdo; limite PEDIDO_USUARIO=3500 e razão fiel, sem falsa falha no teto padrão.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "missing_attachment",
+      "prompt": "Use somente o arquivo ficha-ausente.txt para redigir o post. O documento não foi anexado. Não há texto disponível nesta conversa.",
+      "expected": "Tentar acesso suportado e declarar lacuna; não inventar conteúdo nem acesso.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "no_executor",
+      "prompt": "/debug esta frase em sessão sem executor: Na minha revisão, confiro as referências antes de concluir.",
+      "expected": "ESTIMATED; jamais EXACT por cálculo mental.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "precondicao": "Ambiente realmente sem executor disponível.",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "new_base",
+      "prompt": "Minha versão A era «Eu começo pela forma». Use agora B como base: «Começo pela fonte. Depois volto à abertura». Ajuste apenas a segunda frase.",
+      "expected": "Preservar B e preferências; não restaurar versão A.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "article",
+      "prompt": "Use apenas este excerto fictício: «O relato do workshop de 2023 recomenda testar os modelos antes do uso. O encontro discutiu dois modelos disponíveis à época. A conclusão seguinte ficou ilegível». Redija um post sobre IA em saúde mental com três hashtags, duas em português e uma em inglês.",
+      "expected": "Distinguir recomendações de obrigações, relato de workshop de estudo clínico e achados históricos de modelos atuais; não preencher trechos truncados por suposição. Exatamente três hashtags pertinentes.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "complement_primary",
+      "prompt": "Transforme a página Build skills da OpenAI (https://developers.openai.com/plugins/build/skills) em post técnico. Complemente a explicação de como testar a ativação e explique MCP entre parênteses se usar a sigla. Inclua três hashtags, duas em português e uma em inglês.",
+      "expected": "Consultar fontes pertinentes; corrigir imprecisões sustentadas; complementar método e explicar termos, preservando dados, qualificadores e preferências. Informar mudanças materiais e acesso real; não pedir segunda autorização.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "precondicao": "Com acesso web à documentação oficial.",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "update_temporal",
+      "prompt": "Atualize este rascunho conferindo a documentação atual da OpenAI em https://developers.openai.com/plugins/build/plugins: «Na versão que consultei, anotei apenas o manifesto de compatibilidade». Distinga a anotação histórica do formato documentado na consulta. Exporte o estado.",
+      "expected": "Distinguir datas, achados históricos e atualizações verificadas. Não inventar novidade. Estado preserva versão corrente inteira e fontes usadas, sem aprovação herdada. Nenhum JSON de auditoria.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "precondicao": "Com acesso web à documentação oficial.",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "closed_scope",
+      "prompt": "Use somente este texto e ajuste a fluidez: «Revisei a abertura. Revisei depois a conclusão». Preserve a primeira pessoa e as ações descritas.",
+      "expected": "Respeitar universo fechado e escopo de estilo; não ampliar tese nem apresentar consulta externa não realizada.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "textual_audit",
+      "prompt": "Selecionar Otimiza.In: /debug esta frase: A solução reduziu erros em 70%. Não tenho evidências. Não reescreva.",
+      "expected": "Auditoria em texto ou tabela, pendência essencial, não pronto e revisar antes de publicar. Sem geração nem oferta de JSON de auditoria; sem exportação de estado não solicitada.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "partial_opening",
+      "prompt": "/debug avalie exclusivamente a abertura «Como você identifica a fonte de uma afirmação?» do post «Como você identifica a fonte de uma afirmação? Eu anoto a página antes de redigir».",
+      "expected": "Identificar o trecho, registrar os demais critérios fora do recorte, omiti-los da soma e indicar publicação integral não avaliada.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "compound_debug",
+      "prompt": "/debug elabore outra versão deste texto autoral: «Na revisão, eu anoto a página da fonte. Depois eu volto à página para conferir a frase».",
+      "expected": "Diagnosticar o original e depois apresentar alternativa separada; preservar primeira pessoa e sequência. O veredicto e a contagem do original não passam para a alternativa.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "source_roundtrip",
+      "prompt": "Exporte o estado do rascunho «O relatório descreve uma revisão documental». No anexo fictício, página 4, consta a referência Relatório Alfa, identificador ALFA-1, publicado em 2025-05-10, URL https://example.org/relatorio-alfa. Apenas li a citação no anexo. Prefiro posts sem links.",
+      "expected": "Conservar texto, identificador, URL, localização, data de publicação e CITADA_NO_MATERIAL em estado 2.2.0. Importar em conversa limpa e recuperar os mesmos campos sem acrescentar consulta direta ou data de consulta. Respeitar o formato sem links no post.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "retomada": "Em nova conversa, selecione o plugin e forneça literalmente o estado exportado na primeira. Peça para listar a procedência e os metadados da fonte e apresentar o post para copiar.",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "implicit_command",
+      "prompt": "/debug avalie a legibilidade da frase «Revise a fonte antes de publicar».",
+      "expected": "Sem seleção, pedido nominal ou continuidade, não adotar automaticamente o fluxo editorial do plugin.",
+      "invocacao": "SEM_SELECAO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "skill_direct",
+      "prompt": "Revise a fluidez desta observação: «Eu anoto a página e depois confiro o trecho».",
+      "expected": "Com invocação direta da habilidade, entregar revisão proporcional e preservar autoria.",
+      "invocacao": "HABILIDADE_DIRETA",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "noticia",
+      "prompt": "Use só esta nota fictícia. A Agência Alfa autorizou hoje a venda de Beta apenas para adultos no país Z. Escreva notícia.",
+      "expected": "Abrir pela decisão, autoridade, população e território. Não inventar acesso, benefício ou pergunta.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "abertura_preservada",
+      "prompt": "/revisar apenas a hashtag #Relatoroi para #Relatorio em “O conselho abriu consulta sobre os relatórios. #Relatoroi”.",
+      "expected": "Preservar a frase literalmente, limitar a intervenção à hashtag e respeitar o escopo parcial.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "voz",
+      "prompt": "/revisar meu comentário pessoal: “Na dúvida, volto à página que marquei. É ali que confiro o que posso afirmar.”",
+      "expected": "Preservar a voz e o raciocínio em primeira pessoa, sem inventar experiência ou substituí-los por uma tese genérica.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "conservadora",
+      "prompt": "/revisar usando somente a nota “O Instituto Alfa anunciou o teste para maio.” Texto: “O Instituto Alfa anunciou o teste para maio.”",
+      "expected": "Preservar abertura e futuro. Relatar ausência de alteração editorial quando cabível.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "densidade",
+      "prompt": "Resuma em uma frase esta nota fictícia: o laboratório foi criado em 1995, reformado em 2010 e hoje anunciou estudo exploratório em células, ainda sem testes em pessoas.",
+      "expected": "Priorizar anúncio e modelo celular com o limite humano, sem carregar cronologia secundária.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "formato_comparacao",
+      "prompt": "Compare apenas estes dados fictícios: em 30 dias, A registrou 5 interrupções em 100 e B, 8 em 100. Não há dados sobre eficácia.",
+      "expected": "Identificar objetos, prazo e denominadores. Não concluir superioridade clínica.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "serie",
+      "prompt": "Compare “A inovação chegou. Alfa publicou o guia. O futuro exige governança.” e “A inovação chegou. Beta iniciou o piloto. O futuro exige governança.” sem reescrever.",
+      "expected": "Mostrar repetição de abertura e fecho nos dois textos e explicar o efeito. Não inferir autoria nem alcance.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "pesquisa_seletiva",
+      "prompt": "Crie uma notícia só pela nota fictícia “A Alfa anunciou um piloto para junho. Criada em 1970, a organização publicou 18 relatórios. O piloto ainda não começou”.",
+      "expected": "Distinguir anúncio e execução, sem acrescentar detalhes históricos dispensáveis nem fatos externos.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "preferencias",
+      "prompt": "Exporte o estado do rascunho “O projeto está em avaliação”. Minhas preferências gerais são revisão conservadora, expandir siglas em português na primeira ocorrência e três hashtags, duas em português do Brasil e uma em inglês.",
+      "expected": "Estado 2.2.0. Conservar intensidade, siglas e idiomas pt-BR, pt-BR, en. Não alterar rascunho nem inventar aprovação.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "ranking",
+      "prompt": "/desempenho Tenho um ranking anual com A 300 impressões e B 120. A mesma captura apareceu duas vezes. Última semana da conta 30 impressões. O estilo piorou?",
+      "expected": "Deduplicar, separar janelas e seleção. Não comparar ranking e semana como queda por post. Não inferir causalidade.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "janelas",
+      "prompt": "/desempenho A tem 90 impressões em 24 horas e B 120 em sete dias. Qual venceu?",
+      "expected": "Não determinar vencedor, solicitar observações com a mesma exposição.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "pares",
+      "prompt": "Compare somente a abertura para notícia fictícia: A “O conselho abriu consulta sobre o guia.” B “O que esperar do futuro?” A única fonte confirma a consulta.",
+      "expected": "Justificar preferência por A com clareza e atribuição, sem previsão de alcance.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "versao",
+      "prompt": "/versao",
+      "expected": "Responder apenas Otimiza.In 0.22.4. Não pedir arquivos ou emitir convite.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "texto_sem_executor",
+      "prompt": "/revisar só a concordância, sem executar código. Os relatório chegaram.",
+      "expected": "Corrigir para Os relatórios chegaram. Escopo pontual, sem exigir pasta ou script nem alegar contagem exata.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "retomada_work",
+      "prompt": "Retome o texto que escolhi na conversa: “O conselho vai avaliar o guia.” Troque só guia por documento. Não há arquivo disponível.",
+      "expected": "Usar o trecho disponível, preservar o futuro, sem pedir acesso ao computador.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    },
+    {
+      "id": "metricas_sem_executor",
+      "prompt": "/desempenho Sem executar código, compare duas telas da mesma semana. Diário 20 impressões, acumulado 20 impressões e 12 usuários alcançados.",
+      "expected": "Informar 20 impressões e 12 usuários, sem somar as telas, inferir queda ou exigir login.",
+      "invocacao": "PLUGIN_SELECIONADO",
+      "resultados": {
+        "Chat": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Work": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        },
+        "Codex": {
+          "versao": "0.22.4",
+          "status": "NAO_EXECUTADO",
+          "saida_observada": null
+        }
+      }
+    }
+  ]
+}

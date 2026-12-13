@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Auditoria técnico-científica",
+    "short_description": "Compare alegações científicas e comerciais com os resultados dos estudos.",
+    "default_prompt": "Use $revisar-ciencia. Verifique se o estudo anexo sustenta a promessa de benefício clínico deste anúncio."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

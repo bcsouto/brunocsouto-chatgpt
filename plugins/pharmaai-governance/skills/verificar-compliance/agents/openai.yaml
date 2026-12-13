@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Compliance e adequação",
+    "short_description": "Identifique lacunas entre requisitos e controles e planeje como corrigi-las.",
+    "default_prompt": "Use $verificar-compliance. Compare os requisitos com a amostra anexada e proponha critérios para encerrar cada lacuna."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

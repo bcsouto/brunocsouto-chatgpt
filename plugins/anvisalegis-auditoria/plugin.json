@@ -1,0 +1,57 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "anvisalegis-auditoria",
+  "version": "2.0.3",
+  "description": "Consulte atos da Anvisa, reconstrua a redação aplicável e audite documentos artigo por artigo. Plugin independente, sem vínculo oficial com a Anvisa.",
+  "author": {
+    "name": "Bruno Corrêa Souto",
+    "url": "https://www.linkedin.com/in/brunocsouto"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AnvisaLegis | Auditoria",
+        "shortDescription": "Auditoria de normas da Anvisa",
+        "longDescription": "O AnvisaLegis | Auditoria ajuda a verificar qual redação de uma norma se aplicava na data de interesse. É um plugin independente, sem vínculo oficial com a Anvisa.\n\nPara começar, informe o tipo, o número e o ano do ato, a data de referência e a sua pergunta. Peça uma pesquisa em fontes oficiais ou anexe os documentos e solicite uma análise restrita a eles. Use /menu para ver os atalhos e /versao para conferir a versão.\n\nAudite artigo por artigo, incluindo anexos, tabelas e notas. Extraia obrigações, vedações, exceções, sanções e prazos. Compare versões, reconstrua alterações, suspensões e revogações e identifique remissões inconsistentes. A matriz de compliance registra quais dispositivos foram examinados e quais pontos continuam pendentes.\n\nUse /exportar para obter relatórios, planilhas ou JSON. As verificações de estrutura e coerência dependem dos recursos da conversa, assim como a pesquisa externa e a leitura de arquivos. Para continuar no PharmaAI Governance, peça /transferir e anexe o registro à outra conversa. O envio é manual.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+        "developerName": "Bruno Corrêa Souto",
+        "category": "Healthcare",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Audite esta RDC artigo por artigo e extraia obrigações, vedações, exceções, prazos e sanções.",
+          "Reconstrua a redação desta norma na data indicada e explique os efeitos de alterações, revogações e suspensões.",
+          "Compare os atos anexos, identifique inconsistências e gere uma matriz de compliance com evidências por dispositivo."
+        ],
+        "logo": "./assets/anvisalegis-icon.svg",
+        "composerIcon": "./assets/anvisalegis-icon.svg",
+        "websiteURL": "https://www.linkedin.com/in/brunocsouto",
+        "privacyPolicyURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/plugins/anvisalegis-auditoria/LICENSE"
+      },
+      "publication": {
+        "countries": [
+          "BR"
+        ],
+        "release_notes": "Edição de distribuição com licença por componente, seleção explícita, links de privacidade e cuidados com documentos e anexos."
+      },
+      "review": {
+        "commerce": false
+      }
+    }
+  },
+  "homepage": "https://www.linkedin.com/in/brunocsouto",
+  "keywords": [
+    "Anvisa",
+    "AnvisaLegis",
+    "regulação sanitária",
+    "auditoria normativa",
+    "vigência",
+    "matriz de compliance",
+    "rastreabilidade",
+    "remissões",
+    "anexos"
+  ],
+  "license": "MIT AND CC-BY-NC-ND-4.0",
+  "repository": "https://github.com/bcsouto/brunocsouto-chatgpt"
+}

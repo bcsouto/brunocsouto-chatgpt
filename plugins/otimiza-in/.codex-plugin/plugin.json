@@ -1,0 +1,45 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Communication",
+    "defaultPrompt": [
+      "Quero transformar este texto-base em um post técnico.",
+      "Isto é uma observação autoral, sem fonte externa: ...",
+      "/debug este post sem alterá-lo: ..."
+    ],
+    "developerName": "Bruno Corrêa Souto",
+    "displayName": "Otimiza.In",
+    "longDescription": "Transforme uma notícia, um estudo, uma norma ou uma ideia sua em um post técnico para o LinkedIn. O Otimiza.In escreve em português do Brasil e preserva sua voz. É voltado a profissionais de farmácia, assuntos regulatórios, governança de IA, gestão de riscos, compliance e segurança da informação.\n\nComo começar\n\nCole um texto, envie um anexo ou indique um link e o objetivo da publicação. Você pode pedir que o Otimiza.In use apenas o material fornecido ou consulte fontes acessíveis para conferir e atualizar os dados.\n\nA estrutura acompanha o assunto. Há oito opções para abordar aprovações de medicamentos, mudanças regulatórias, resultados de estudos, comparações técnicas, tecnologia em saúde, governança e riscos, projetos próprios ou opiniões fundamentadas.\n\nComandos\n\n/revisar — Corrige o texto e informa o que mudou, o que falta resolver e o que foi verificado. A revisão preserva aberturas eficazes. Você também pode pedir uma revisão ampla ou uma reescrita.\n\n/debug — Avalia o original em 11 critérios, incluindo clareza, voz autoral, fidelidade às fontes e leitura no celular. Só reescreve se você pedir uma alternativa.\n\n/variar — Cria outra versão do mesmo argumento. Você pode mudar só a abertura, a ordem das ideias ou o nível de detalhe e comparar os resultados.\n\n/fontes — Organiza as referências, distingue fontes citadas das consultadas e aponta lacunas. Em análises regulatórias fornecidas, separa obrigações, orientações e interpretações.\n\n/carrossel — Prepara um roteiro com títulos, textos e sugestões visuais. O padrão é de cinco slides. Você pode ajustar a quantidade e pedir uma legenda.\n\n/desempenho — Analisa números, capturas e exportações que você enviar. Compara impressões, alcance e engajamento em períodos compatíveis. Com exemplos de posts, identifica fórmulas repetidas e sugere testes editoriais.\n\n/versao ou /versão — Informa a versão carregada na conversa.\n\nPreferências e continuidade\n\nAjuste o tom, a explicação de siglas, os links e a quantidade e os idiomas das hashtags. O post vem em um bloco para copiar, com as observações à parte. O limite editorial padrão é de 2.900 caracteres. Sem cálculo exato, a contagem é estimada.\n\nPara continuar em outra conversa, peça a exportação do rascunho em JSON e envie o arquivo ou o texto exportado na retomada. A exportação preserva o post, as fontes registradas, as preferências e as pendências.\n\nNo computador ou no celular, a leitura de anexos e a pesquisa dependem dos recursos da sessão. O Otimiza.In não acessa automaticamente sua conta do LinkedIn, não publica por você e não garante alcance.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+    "shortDescription": "Editor técnico para LinkedIn",
+    "websiteURL": "https://www.linkedin.com/in/brunocsouto",
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "brandColor": "#15344B",
+    "privacyPolicyURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/plugins/otimiza-in/LICENSE"
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "countries": [
+          "BR"
+        ],
+        "release_notes": "Edição de distribuição com licença por componente, seleção explícita, links de privacidade e cuidados com documentos e anexos."
+      }
+    }
+  },
+  "name": "otimiza-in",
+  "version": "0.22.4",
+  "description": "Crie, revise e compare posts técnicos para o LinkedIn. Confira fontes, prepare roteiros de carrossel e analise as métricas que você fornecer, preservando sua voz e o contexto das informações.",
+  "author": {
+    "name": "Bruno Corrêa Souto",
+    "url": "https://www.linkedin.com/in/brunocsouto"
+  },
+  "keywords": [],
+  "homepage": "https://www.linkedin.com/in/brunocsouto",
+  "skills": "./skills",
+  "license": "MIT AND CC-BY-NC-ND-4.0",
+  "repository": "https://github.com/bcsouto/brunocsouto-chatgpt"
+}

@@ -1,0 +1,10 @@
+{
+  "policy": {
+    "allow_implicit_invocation": false
+  },
+  "interface": {
+    "display_name": "Ampliação e impressão",
+    "short_description": "/ampliar dimensiona uma cópia por pixels ou tamanho de impressão, mantendo a proporção.",
+    "default_prompt": "Use $coyote-ampliar-fotos. /ampliar Prepare uma cópia para impressão com 25 cm no lado maior a 300 ppi. Mantenha a proporção e informe as dimensões."
+  }
+}

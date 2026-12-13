@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Anexos e listas",
+    "short_description": "Confira listas, tabelas, unidades, adendos e notas de cada versão.",
+    "default_prompt": "Use $conferir-anexos. Confira se a substância consta da lista e examine as exceções dos adendos anexos."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

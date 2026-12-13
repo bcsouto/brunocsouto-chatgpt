@@ -1,0 +1,10 @@
+{
+  "policy": {
+    "allow_implicit_invocation": false
+  },
+  "interface": {
+    "display_name": "Modo máximo",
+    "short_description": "/maximo compara versões, prioriza as pessoas e indica a melhor após revisão.",
+    "default_prompt": "Use $coyote-modo-maximo. /maximo Compare os tratamentos natural e avançado. Preserve as feições e mostre o melhor resultado ao lado do original."
+  }
+}

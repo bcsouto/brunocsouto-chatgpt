@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Gestão de riscos",
+    "short_description": "Compare o risco inerente com o risco residual após testar os controles.",
+    "default_prompt": "Use $gerir-riscos. Revise este registro de riscos e separe controles propostos de controles já testados."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

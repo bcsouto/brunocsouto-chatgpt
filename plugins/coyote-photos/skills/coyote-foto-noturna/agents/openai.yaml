@@ -1,0 +1,10 @@
+{
+  "policy": {
+    "allow_implicit_invocation": false
+  },
+  "interface": {
+    "display_name": "Fotos noturnas e pouca luz",
+    "short_description": "/noturna reduz ruído, abre sombras e controla luzes fortes sem apagar o clima da cena.",
+    "default_prompt": "Use $coyote-foto-noturna. /noturna Clareie as sombras, reduza o ruído e preserve a iluminação do ambiente."
+  }
+}

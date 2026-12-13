@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Consulta normativa",
+    "short_description": "Localize atos, publicações e fontes oficiais ou explore o portal AnvisaLegis.",
+    "default_prompt": "Use $consulta-anvisalegis. Localize o texto oficial da RDC nº 1.000/2025 e indique a fonte de cada conclusão."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

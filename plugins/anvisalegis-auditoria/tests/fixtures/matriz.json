@@ -1,0 +1,94 @@
+{
+  "agente_versao": "1.0.0",
+  "schema_versao": "1.0.0",
+  "gerado_em": "2026-12-13",
+  "exportacao_completa": true,
+  "sessao": {
+    "documentos_processados": [
+      "A"
+    ],
+    "totalizadores": {
+      "cobertura": 1,
+      "obrigacoes": 1,
+      "vedacoes": 0,
+      "excecoes": 0,
+      "prazos": 0,
+      "metricas_limites": 0,
+      "alteracoes": 0,
+      "revogacoes": 0,
+      "sancoes": 0,
+      "dispositivos_sem_efeito": 0,
+      "vinculos_pendentes": 0
+    }
+  },
+  "identificacao_por_documento": [
+    {
+      "arquivo": "ficticio.txt",
+      "documento": "A",
+      "tipo": "Fictício",
+      "numero": "1",
+      "orgao_emissor": "Exemplo",
+      "data_publicacao": "Não informada",
+      "vigencia": "Não informada",
+      "modo_ingestao": "texto_colado",
+      "tipo_fonte": "texto_nativo",
+      "tamanho_bytes": null,
+      "paginas_processadas": [
+        1
+      ],
+      "paginas_totais": 1,
+      "paginas_ilegiveis": [],
+      "paginas_ausentes": [],
+      "confianca_extracao": "alta",
+      "status": "completa",
+      "evidencias_identificacao": [
+        {
+          "documento": "A",
+          "referencia": "Art. 1º",
+          "pagina": "1",
+          "trecho_literal": "Registre o teste."
+        }
+      ]
+    }
+  ],
+  "cobertura": [
+    {
+      "id": "COV-001",
+      "documento": "A",
+      "referencia": "Art. 1º",
+      "pagina": "1",
+      "status": "classificado",
+      "ids_relacionados": [
+        "OBR-001"
+      ],
+      "justificativa": "Dever expresso."
+    }
+  ],
+  "obrigacoes": [
+    {
+      "id": "OBR-001",
+      "documento_origem": "A",
+      "descricao": "Registrar teste.",
+      "evidencias": [
+        {
+          "documento": "A",
+          "referencia": "Art. 1º",
+          "pagina": "1",
+          "trecho_literal": "Registre o teste."
+        }
+      ],
+      "registro": "LITERAL",
+      "derivacao": "não aplicável",
+      "ids_relacionados": []
+    }
+  ],
+  "vedacoes": [],
+  "excecoes": [],
+  "prazos": [],
+  "metricas_limites": [],
+  "alteracoes_outras_normas": [],
+  "revogacoes": [],
+  "sancoes": [],
+  "dispositivos_sem_efeito_compliance": [],
+  "vinculos_pendentes": []
+}

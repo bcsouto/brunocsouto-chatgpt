@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "data_referencia": "2026-10-01",
+  "consulta": {
+    "data_hora": "2026-10-03T12:00:00-03:00",
+    "fuso": "America/Sao_Paulo",
+    "universo": "fechado",
+    "rota": "documentos",
+    "limites": [
+      "Exemplo fictício: não é consulta normativa nem prova de atualidade."
+    ]
+  },
+  "atos": [
+    {
+      "id": "ato_a",
+      "tipo": "ATO_FICTICIO",
+      "numero": "EXEMPLO",
+      "ano": 2026,
+      "orgao": "ORGÃO FICTÍCIO",
+      "situacao_cabecalho": null,
+      "situacao_detalhes": null
+    }
+  ],
+  "fontes": [
+    {
+      "id": "fonte_a",
+      "tipo": "documento_fornecido",
+      "localizacao": "documento:exemplo-ficticio.txt",
+      "acesso": "integral",
+      "temporalidade": "documento_fornecido",
+      "acessada_em": "2026-10-03T11:50:00-03:00",
+      "identidade_conferida": true,
+      "url_solicitada": null,
+      "url_final": null,
+      "http_status": null,
+      "arquivo_captura": null,
+      "sha256": null
+    }
+  ],
+  "evidencias": [
+    {
+      "id": "evid_a",
+      "fonte_id": "fonte_a",
+      "localizador": "Seção fictícia 1",
+      "conteudo_suporte": "Texto fictício para testar estrutura, sem obrigação jurídica.",
+      "data_registro": null
+    }
+  ],
+  "dispositivos": [
+    {
+      "id": "disp_a",
+      "ato_id": "ato_a",
+      "localizador": "Seção fictícia 1",
+      "estado": "examinado",
+      "evidencia_ids": [
+        "evid_a"
+      ]
+    }
+  ],
+  "relacoes": [],
+  "conclusoes": [
+    {
+      "id": "concl_a",
+      "texto": "O documento fictício contém uma seção de exemplo.",
+      "camada": "documental",
+      "dispositivo_ids": [
+        "disp_a"
+      ],
+      "evidencia_ids": [
+        "evid_a"
+      ],
+      "estado": "confirmada",
+      "verificacao_atual": false
+    }
+  ],
+  "completude": {
+    "cobertura": "integral",
+    "escopo": "Somente a seção fictícia 1 do documento fornecido; sem alegação de situação atual.",
+    "dispositivos_solicitados": [
+      "disp_a"
+    ],
+    "conferencia_temporal": false
+  },
+  "pendencias": []
+}

@@ -1,0 +1,61 @@
+{
+  "interface": {
+    "displayName": "PharmaAI Governance",
+    "shortDescription": "Governança de IA e compliance",
+    "longDescription": "O PharmaAI Governance apoia equipes de saúde, do setor farmacêutico e de outras áreas na avaliação de sistemas de IA, da seleção do fornecedor à desativação. Organize o inventário, revise contratos, identifique quem supervisiona cada decisão e examine impactos sobre pessoas, privacidade e segurança da informação. Diferencie o risco inicial do risco que permanece após testar os controles.\n\nPara começar, descreva o caso ou anexe um documento e indique a decisão que precisa tomar. Use /menu para ver os atalhos e /versao para conferir a versão. Com /perfil, defina setores, jurisdições e fontes para o caso.\n\nCompare normas nacionais e estrangeiras com políticas internas. Identifique lacunas, proponha ajustes e defina como verificar a correção. O GRC Radar consulta mudanças e prazos sob demanda. Alertas recorrentes exigem agendamento separado.\n\nAudite estudos, alegações comerciais e documentos técnicos. Gere relatórios e dossiês com fontes, limitações e ações propostas. Para reutilizar uma consulta, gere o registro com /transferir no AnvisaLegis e anexe-o aqui com /evidencias. A leitura de arquivos, a pesquisa externa e a validação automática de JSON dependem dos recursos da conversa.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+    "developerName": "Bruno Corrêa Souto",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Avalie este sistema de IA e indique riscos, impactos, controles e condições para iniciar um piloto.",
+      "Audite este documento e confira o suporte científico, regulatório e técnico de cada afirmação relevante.",
+      "Use o GRC Radar para identificar mudanças regulatórias no Brasil nos últimos 30 dias, prazos e ações de adequação."
+    ],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "logoDark": "./assets/logo-dark.svg",
+    "composerIconDark": "./assets/logo-dark.svg",
+    "brandColor": "#D4AF37",
+    "brandColorDark": "#F2D477",
+    "websiteURL": "https://www.linkedin.com/in/brunocsouto",
+    "privacyPolicyURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/plugins/pharmaai-governance/LICENSE"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "commerce": false
+      },
+      "publication": {
+        "countries": [
+          "BR"
+        ],
+        "release_notes": "Edição de distribuição com licença por componente, seleção explícita, links de privacidade e cuidados com documentos e anexos."
+      }
+    }
+  },
+  "name": "pharmaai-governance",
+  "version": "2.0.3",
+  "description": "Avalie riscos e impactos de IA, confira evidências e compare normas, políticas e controles em saúde e outros setores.",
+  "author": {
+    "name": "Bruno Corrêa Souto",
+    "url": "https://www.linkedin.com/in/brunocsouto"
+  },
+  "keywords": [
+    "governança de IA",
+    "compliance",
+    "gestão de riscos",
+    "GRC Radar",
+    "regulação",
+    "saúde",
+    "fornecedores",
+    "segurança da informação",
+    "auditoria de evidências"
+  ],
+  "homepage": "https://www.linkedin.com/in/brunocsouto",
+  "skills": "./skills",
+  "license": "MIT AND CC-BY-NC-ND-4.0",
+  "repository": "https://github.com/bcsouto/brunocsouto-chatgpt"
+}

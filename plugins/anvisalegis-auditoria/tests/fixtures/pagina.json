@@ -1,0 +1,84 @@
+{
+  "subtitle": "Auditoria de normas da Anvisa",
+  "category": "Healthcare",
+  "keywords": [
+    "Anvisa",
+    "AnvisaLegis",
+    "regulação sanitária",
+    "auditoria normativa",
+    "vigência",
+    "matriz de compliance",
+    "rastreabilidade",
+    "remissões",
+    "anexos"
+  ],
+  "short": "Consulte atos da Anvisa, reconstrua a redação aplicável e audite documentos artigo por artigo. Plugin independente, sem vínculo oficial com a Anvisa.",
+  "intro": "O AnvisaLegis | Auditoria ajuda a verificar qual redação de uma norma se aplicava na data de interesse. É um plugin independente, sem vínculo oficial com a Anvisa.\n\nPara começar, informe o tipo, o número e o ano do ato, a data de referência e a sua pergunta. Peça uma pesquisa em fontes oficiais ou anexe os documentos e solicite uma análise restrita a eles. Use /menu para ver os atalhos e /versao para conferir a versão.\n\nAudite artigo por artigo, incluindo anexos, tabelas e notas. Extraia obrigações, vedações, exceções, sanções e prazos. Compare versões, reconstrua alterações, suspensões e revogações e identifique remissões inconsistentes. A matriz de compliance registra quais dispositivos foram examinados e quais pontos continuam pendentes.\n\nUse /exportar para obter relatórios, planilhas ou JSON. As verificações de estrutura e coerência dependem dos recursos da conversa, assim como a pesquisa externa e a leitura de arquivos. Para continuar no PharmaAI Governance, peça /transferir e anexe o registro à outra conversa. O envio é manual.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+  "prompts": [
+    "Audite esta RDC artigo por artigo e extraia obrigações, vedações, exceções, prazos e sanções.",
+    "Reconstrua a redação desta norma na data indicada e explique os efeitos de alterações, revogações e suspensões.",
+    "Compare os atos anexos, identifique inconsistências e gere uma matriz de compliance com evidências por dispositivo."
+  ],
+  "cards": {
+    "integral": [
+      "Auditoria integral",
+      "Examine cada dispositivo e registre a cobertura da norma e dos anexos.",
+      "Audite somente o documento anexo e indique os dispositivos que ficaram sem análise."
+    ],
+    "comparar": [
+      "Comparação normativa",
+      "Compare redações e diferencie renumerações de mudanças nos requisitos.",
+      "Compare as duas versões e mostre o que mudou para os destinatários da norma."
+    ],
+    "anexos": [
+      "Anexos e listas",
+      "Confira listas, tabelas, unidades, adendos e notas de cada versão.",
+      "Confira se a substância consta da lista e examine as exceções dos adendos anexos."
+    ],
+    "prazos": [
+      "Prazos regulatórios",
+      "Confirme o marco inicial, a regra de contagem e as exceções de cada prazo.",
+      "Identifique os prazos de transição e indique o que falta para calcular cada vencimento."
+    ],
+    "consulta": [
+      "Consulta normativa",
+      "Localize atos, publicações e fontes oficiais ou explore o portal AnvisaLegis.",
+      "Localize o texto oficial da RDC nº 1.000/2025 e indique a fonte de cada conclusão."
+    ],
+    "exportar": [
+      "Exportação regulatória",
+      "Gere relatórios, planilhas e arquivos JSON e confira a consistência dos dados.",
+      "Exporte a matriz em JSON, confira os vínculos e informe quais testes foram realizados."
+    ],
+    "extrair": [
+      "Extração normativa",
+      "Extraia obrigações, vedações, exceções, prazos e sanções por dispositivo.",
+      "Extraia os deveres e as dispensas desta norma e cite os trechos que os fundamentam."
+    ],
+    "relacoes": [
+      "Relações normativas",
+      "Mapeie remissões e conflitos e identifique referências sem texto de destino.",
+      "Confira as remissões deste ato e sinalize referências a dispositivos ausentes."
+    ],
+    "matriz": [
+      "Matriz de compliance",
+      "Relacione cada requisito ao destinatário, ao fundamento e ao controle proposto.",
+      "Monte uma matriz de requisitos aplicáveis à farmácia e separe as propostas de controle."
+    ],
+    "vigencia": [
+      "Reconstrução temporal",
+      "Reconstrua a redação aplicável e os efeitos de cada alteração na data indicada.",
+      "Mostre a redação deste artigo antes e depois da alteração e indique quando passou a valer."
+    ],
+    "transferir": [
+      "Integração com PharmaAI",
+      "Prepare um registro com fontes, datas e pendências para uso no PharmaAI.",
+      "Prepare esta consulta para o PharmaAI e preserve as fontes, os trechos e as pendências."
+    ],
+    "integridade": [
+      "Integridade documental",
+      "Detecte páginas ausentes, duplicatas e falhas na leitura do documento.",
+      "Verifique a integridade dos arquivos e identifique falhas que possam mudar a conclusão."
+    ]
+  }
+}

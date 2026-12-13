@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Auditoria de evidências",
+    "short_description": "Confira quais fontes sustentam cada afirmação e registre as limitações.",
+    "default_prompt": "Use $auditar-evidencias. Confira este dossiê e indique quais alegações ainda precisam de fonte primária."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

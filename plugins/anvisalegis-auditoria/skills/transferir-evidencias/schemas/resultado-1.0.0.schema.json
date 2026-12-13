@@ -1,0 +1,549 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resultado AnvisaLegis — contrato 1.0.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "data_referencia": {
+      "type": "string",
+      "format": "date"
+    },
+    "consulta": {
+      "type": "object",
+      "properties": {
+        "data_hora": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "fuso": {
+          "type": "string",
+          "minLength": 1
+        },
+        "universo": {
+          "type": "string",
+          "enum": [
+            "aberto",
+            "fechado"
+          ]
+        },
+        "rota": {
+          "type": "string",
+          "enum": [
+            "web",
+            "navegador",
+            "dou",
+            "documentos",
+            "sem_acesso"
+          ]
+        },
+        "limites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "data_hora",
+        "fuso",
+        "universo",
+        "rota",
+        "limites"
+      ],
+      "additionalProperties": false
+    },
+    "atos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ato"
+      },
+      "minItems": 0
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fonte"
+      },
+      "minItems": 0
+    },
+    "evidencias": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidencia"
+      },
+      "minItems": 0
+    },
+    "dispositivos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dispositivo"
+      },
+      "minItems": 0
+    },
+    "relacoes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relacao"
+      },
+      "minItems": 0
+    },
+    "conclusoes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/conclusao"
+      },
+      "minItems": 0
+    },
+    "completude": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "enum": [
+            "integral",
+            "parcial",
+            "sem_acesso"
+          ]
+        },
+        "escopo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dispositivos_solicitados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "conferencia_temporal": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "cobertura",
+        "escopo",
+        "dispositivos_solicitados",
+        "conferencia_temporal"
+      ],
+      "additionalProperties": false
+    },
+    "pendencias": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pendencia"
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "data_referencia",
+    "consulta",
+    "atos",
+    "fontes",
+    "evidencias",
+    "dispositivos",
+    "relacoes",
+    "conclusoes",
+    "completude",
+    "pendencias"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$"
+    },
+    "ato": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "tipo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "numero": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ano": {
+          "type": "integer",
+          "minimum": 1800,
+          "maximum": 9999
+        },
+        "orgao": {
+          "type": "string",
+          "minLength": 1
+        },
+        "situacao_cabecalho": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "situacao_detalhes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "tipo",
+        "numero",
+        "ano",
+        "orgao",
+        "situacao_cabecalho",
+        "situacao_detalhes"
+      ],
+      "additionalProperties": false
+    },
+    "fonte": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "texto_normativo",
+            "nota_portal",
+            "comunicado",
+            "documento_fornecido",
+            "registro_historico"
+          ]
+        },
+        "localizacao": {
+          "type": "string",
+          "pattern": "^(https?://|documento:|plugin:|arquivo:).+"
+        },
+        "acesso": {
+          "type": "string",
+          "enum": [
+            "integral",
+            "parcial",
+            "trecho",
+            "nenhum"
+          ]
+        },
+        "temporalidade": {
+          "type": "string",
+          "enum": [
+            "atual",
+            "historica",
+            "documento_fornecido"
+          ]
+        },
+        "acessada_em": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "identidade_conferida": {
+          "type": "boolean"
+        },
+        "url_solicitada": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url_final": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "http_status": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 100,
+          "maximum": 599
+        },
+        "arquivo_captura": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-fA-F0-9]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "tipo",
+        "localizacao",
+        "acesso",
+        "temporalidade",
+        "acessada_em",
+        "identidade_conferida",
+        "url_solicitada",
+        "url_final",
+        "http_status",
+        "arquivo_captura",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "evidencia": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "fonte_id": {
+          "$ref": "#/$defs/id"
+        },
+        "localizador": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conteudo_suporte": {
+          "type": "string",
+          "minLength": 1
+        },
+        "data_registro": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "required": [
+        "id",
+        "fonte_id",
+        "localizador",
+        "conteudo_suporte",
+        "data_registro"
+      ],
+      "additionalProperties": false
+    },
+    "dispositivo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "ato_id": {
+          "$ref": "#/$defs/id"
+        },
+        "localizador": {
+          "type": "string",
+          "minLength": 1
+        },
+        "estado": {
+          "type": "string",
+          "enum": [
+            "examinado",
+            "pendente",
+            "nao_aplicavel"
+          ]
+        },
+        "evidencia_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "ato_id",
+        "localizador",
+        "estado",
+        "evidencia_ids"
+      ],
+      "additionalProperties": false
+    },
+    "relacao": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "origem_ato_id": {
+          "$ref": "#/$defs/id"
+        },
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "alteracao",
+            "revogacao",
+            "suspensao",
+            "restabelecimento",
+            "retificacao",
+            "republicacao",
+            "sucessao",
+            "citacao"
+          ]
+        },
+        "alvo_ato_id": {
+          "$ref": "#/$defs/id"
+        },
+        "dispositivo_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidencia_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "estado": {
+          "type": "string",
+          "enum": [
+            "confirmada",
+            "pendente"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "origem_ato_id",
+        "tipo",
+        "alvo_ato_id",
+        "dispositivo_ids",
+        "evidencia_ids",
+        "estado"
+      ],
+      "additionalProperties": false
+    },
+    "conclusao": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "texto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "camada": {
+          "type": "string",
+          "enum": [
+            "documental",
+            "interpretacao",
+            "recomendacao"
+          ]
+        },
+        "dispositivo_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidencia_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "estado": {
+          "type": "string",
+          "enum": [
+            "confirmada",
+            "condicionada",
+            "nao_verificada"
+          ]
+        },
+        "verificacao_atual": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "texto",
+        "camada",
+        "dispositivo_ids",
+        "evidencia_ids",
+        "estado",
+        "verificacao_atual"
+      ],
+      "additionalProperties": false
+    },
+    "pendencia": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "categoria": {
+          "type": "string",
+          "enum": [
+            "nao_localizado",
+            "nao_acessivel",
+            "nao_verificado",
+            "nao_identificado_no_material"
+          ]
+        },
+        "objeto_tipo": {
+          "type": "string",
+          "enum": [
+            "dispositivo",
+            "relacao",
+            "conclusao",
+            "fonte",
+            "escopo"
+          ]
+        },
+        "objeto_id": {
+          "$ref": "#/$defs/id"
+        },
+        "descricao": {
+          "type": "string",
+          "minLength": 1
+        },
+        "impacto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resolucao": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "categoria",
+        "objeto_tipo",
+        "objeto_id",
+        "descricao",
+        "impacto",
+        "resolucao"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

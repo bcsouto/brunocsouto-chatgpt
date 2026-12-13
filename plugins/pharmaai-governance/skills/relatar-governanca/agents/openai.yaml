@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Relatórios executivos",
+    "short_description": "Reúna achados, alternativas e decisões pendentes em um relatório rastreável.",
+    "default_prompt": "Use $relatar-governanca. Resuma os achados para a diretoria e vincule cada recomendação à evidência de origem."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

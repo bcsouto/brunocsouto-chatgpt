@@ -1,0 +1,70 @@
+name: Validação do catálogo
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: Publicar os quatro ZIPs validados na versão catalogo-v1.0.0
+        type: boolean
+        default: false
+        required: true
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Conferir a privacidade da autoria da primeira edição
+        if: github.event_name != 'pull_request'
+        run: |
+          git log --format='%ae%n%ce' HEAD | python -c "import sys; sys.exit(any(not line.strip().lower().endswith('@users.noreply.github.com') and line.strip().lower() != 'noreply'+'@github.com' for line in sys.stdin))"
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+      - name: Validar arquivos antes de instalar dependências
+        run: |
+          python -B tools/pacotes.py
+          python -B tools/pacotes.py --verificar
+          python -B tools/test_seguranca.py
+      - name: Testar as cópias extraídas
+        run: |
+          python -m pip install --only-binary=:all: -r requirements.txt
+          python -m pip check
+          python -B tools/testar.py
+          python -B tools/test_convivencia.py
+      - name: Preparar pacote para publicação manual
+        if: github.event_name == 'workflow_dispatch' && inputs.publicar && github.ref == 'refs/heads/main' && github.repository == 'bcsouto/brunocsouto-chatgpt'
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: pacotes
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+  publicar:
+    needs: testar
+    if: github.event_name == 'workflow_dispatch' && inputs.publicar && github.repository == 'bcsouto/brunocsouto-chatgpt' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Publicar no GitHub os quatro arquivos validados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" -n pacotes -D dist
+          cd dist
+          test "$(find . -type f | wc -l)" -eq 5
+          test "$(grep -Ec '^[0-9a-f]{64}  [a-z0-9-]+-[0-9]+\.[0-9]+\.[0-9]+\.zip$' SHA256SUMS.txt)" -eq 4
+          test "$(wc -l < SHA256SUMS.txt)" -eq 4
+          sha256sum --strict --check SHA256SUMS.txt
+          gh release create catalogo-v1.0.0 ./otimiza-in-0.22.4.zip ./coyote-photos-0.7.3.zip ./anvisalegis-auditoria-2.0.3.zip ./pharmaai-governance-2.0.3.zip SHA256SUMS.txt --target "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --title "Plugins para ChatGPT e Codex · 1.0.0" --notes "Escolha o ZIP individual de Otimiza.In, Coyote Photos, PharmaAI Governance ou AnvisaLegis. Confira SHA256SUMS.txt antes de instalar. Cada pacote inclui licenças e política de privacidade. Os arquivos de código-fonte contêm o catálogo completo."

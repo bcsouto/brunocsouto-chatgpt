@@ -1,0 +1,66 @@
+{
+  "interface": {
+    "capabilities": [
+      "Correção por região",
+      "Proteção facial em 6 níveis",
+      "Redução de ruído e compressão",
+      "Fotos noturnas",
+      "Restauração e colorização com IA opcional",
+      "Comparação antes/depois",
+      "Seleção de versões",
+      "Ampliação para impressão",
+      "Diagnóstico e relatório"
+    ],
+    "category": "Creativity",
+    "composerIcon": "./assets/CPicone.png",
+    "defaultPrompt": "Use Coyote Photos para corrigir esta foto de forma conservadora, preservando pessoas e cenário.",
+    "developerName": "Bruno Corrêa Souto",
+    "displayName": "Coyote Photos",
+    "logo": "./assets/CPicone.png",
+    "longDescription": "Envie uma foto e diga o que quer melhorar. O Coyote Photos cria uma cópia e mostra o antes e depois. Use /maximo para comparar versões e escolher a melhor, com prioridade para as pessoas.\n\nEscolha a intensidade conservadora, equilibrada ou intensa. Ajuste luz, cor, contraste e nitidez por região. Reduza ruído, marcas de compressão JPEG e desfoque leve em selfies, grupos, cenas noturnas e fotos antigas.\n\nEscolha entre seis níveis de proteção facial. F0 mantém os pixels das áreas marcadas. F1 ajusta luz e cor. F2 e F2+ realçam detalhes existentes. F2G refina a textura com IA e F3 permite reconstrução. A edição facial com IA exige autorização expressa.\n\nCom um editor compatível, repare danos e colorize fotos antigas. Compare resultados, consulte o relatório ou amplie para impressão. O processamento convencional usa Python e Pillow. Aceita JPEG, PNG e WebP estáticos compatíveis e exporta em PNG.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+    "shortDescription": "Restauração e edição de fotos",
+    "websiteURL": "https://www.linkedin.com/in/brunocsouto",
+    "privacyPolicyURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/plugins/coyote-photos/LICENSE"
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "countries": [
+          "BR"
+        ],
+        "release_notes": "Edição de distribuição com licença por componente, seleção explícita, links de privacidade e cuidados com documentos e anexos."
+      }
+    }
+  },
+  "name": "coyote-photos",
+  "version": "0.7.3",
+  "description": "Corrija luz, cor e nitidez, proteja rostos e compare versões. Restaure fotos antigas, prepare cópias para impressão e confira o relatório de ajustes.",
+  "author": {
+    "name": "Bruno Corrêa Souto",
+    "url": "https://www.linkedin.com/in/brunocsouto"
+  },
+  "keywords": [
+    "fotografia",
+    "fidelidade",
+    "exposição",
+    "cor",
+    "restauração",
+    "nitidez",
+    "contraste",
+    "proteção facial",
+    "detalhes",
+    "comparação",
+    "retrato",
+    "fotografia noturna",
+    "colorização",
+    "ampliação",
+    "impressão",
+    "foto antiga",
+    "antes e depois"
+  ],
+  "homepage": "https://www.linkedin.com/in/brunocsouto",
+  "skills": "./skills",
+  "license": "MIT AND CC-BY-NC-ND-4.0",
+  "repository": "https://github.com/bcsouto/brunocsouto-chatgpt"
+}

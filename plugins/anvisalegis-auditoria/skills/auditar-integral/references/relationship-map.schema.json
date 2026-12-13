@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://analista-regulatorio.local/schemas/relationship-map.schema.json",
+  "title": "Mapa Relacional Inter-Normas",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["agente_versao", "schema_versao", "gerado_em", "exportacao_completa", "documentos_processados", "totalizadores", "relacoes_inter_normas", "vinculos_pendentes"],
+  "properties": {
+    "agente_versao": { "const": "1.0.0" },
+    "schema_versao": { "const": "1.0.0" },
+    "gerado_em": { "type": "string", "format": "date" },
+    "exportacao_completa": { "const": true },
+    "documentos_processados": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+    "totalizadores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["relacoes", "vinculos_pendentes"],
+      "properties": {
+        "relacoes": { "type": "integer", "minimum": 0 },
+        "vinculos_pendentes": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "relacoes_inter_normas": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/relacao" } },
+    "vinculos_pendentes": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/vinculo" } }
+  },
+  "$defs": {
+    "evidencia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["documento", "referencia", "pagina", "trecho_literal"],
+      "properties": {
+        "documento": { "type": "string", "minLength": 1 },
+        "referencia": { "type": "string", "minLength": 1 },
+        "pagina": { "type": "string", "minLength": 1 },
+        "trecho_literal": { "type": "string", "minLength": 1 }
+      }
+    },
+    "relacao": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "tipo", "origem", "destino", "descricao", "derivacao", "criterios_considerados", "conclusao_provisoria", "risco_residual", "revisao_humana", "registro"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^REL-[0-9]{3,}$" },
+        "tipo": { "type": "string", "enum": ["complementaridade", "remissao", "alteracao", "revogacao", "conflito", "sucessao"] },
+        "origem": { "$ref": "#/$defs/evidencia" },
+        "destino": { "$ref": "#/$defs/evidencia" },
+        "descricao": { "type": "string", "minLength": 1 },
+        "derivacao": { "type": "string", "minLength": 1 },
+        "criterios_considerados": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "enum": ["HIERARQUIA", "ESPECIALIDADE", "CRONOLOGIA", "TEXTUALIDADE", "INDETERMINAVEL", "NAO_APLICAVEL"] } },
+        "conclusao_provisoria": { "type": "string", "minLength": 1 },
+        "risco_residual": { "type": "string", "enum": ["alto", "medio", "baixo"] },
+        "revisao_humana": { "type": "string", "enum": ["obrigatoria", "recomendada"] },
+        "registro": { "type": "string", "enum": ["LITERAL", "INFERENCIA_COMBINATORIA", "INFERENCIA_CONTEXTUAL"] }
+      }
+    },
+    "vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "norma_origem", "norma_referenciada_nao_carregada", "descricao", "evidencias"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^PEND-[0-9]{3,}$" },
+        "norma_origem": { "type": "string", "minLength": 1 },
+        "norma_referenciada_nao_carregada": { "type": "string", "minLength": 1 },
+        "descricao": { "type": "string", "minLength": 1 },
+        "evidencias": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidencia" } }
+      }
+    }
+  }
+}

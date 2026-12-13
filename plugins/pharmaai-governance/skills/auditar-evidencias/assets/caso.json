@@ -1,0 +1,30 @@
+{
+  "versao": "2.0.0",
+  "caso": "FICTICIO-01",
+  "data_referencia": "2026-12-13",
+  "universo": "fechado",
+  "limites": [
+    "Material fictício de teste"
+  ],
+  "evidencias": [
+    {
+      "id": "E-001",
+      "fonte": "S-001",
+      "localizador": "Item 1",
+      "trecho": "Piloto de 20 casos."
+    }
+  ],
+  "itens": [
+    {
+      "id": "C-001",
+      "texto": "O piloto abrange 20 casos.",
+      "camada": "fato",
+      "suporte": "sustentada",
+      "evidencias": [
+        "E-001"
+      ],
+      "chave": "piloto|amostra|rodada1",
+      "valor": "20"
+    }
+  ]
+}

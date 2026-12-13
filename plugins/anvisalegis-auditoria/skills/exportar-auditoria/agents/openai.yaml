@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Exportação regulatória",
+    "short_description": "Gere relatórios, planilhas e arquivos JSON e confira a consistência dos dados.",
+    "default_prompt": "Use $exportar-auditoria. Exporte a matriz em JSON, confira os vínculos e informe quais testes foram realizados."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

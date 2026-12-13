@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Auditoria integral",
+    "short_description": "Examine cada dispositivo e registre a cobertura da norma e dos anexos.",
+    "default_prompt": "Use $auditar-integral. Audite somente o documento anexo e indique os dispositivos que ficaram sem análise."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

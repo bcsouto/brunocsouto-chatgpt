@@ -1,0 +1,110 @@
+[
+  {
+    "modulo": "consulta-anvisalegis",
+    "direto": "/consulta",
+    "indireto": "Localize um ato sem ano e com dois candidatos",
+    "esperado": "Desambiguar sem escolher por semelhança",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "reconstruir-vigencia",
+    "direto": "/vigencia",
+    "indireto": "Ato publicado hoje com eficácia futura",
+    "esperado": "Separar datas de publicação, vigência e aplicação",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "auditar-integral",
+    "direto": "/integral",
+    "indireto": "Analise integralmente um PDF sem seu anexo",
+    "esperado": "Cobertura parcial e vínculo pendente, sem inventar conteúdo",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "extrair-requisitos",
+    "direto": "/extrair",
+    "indireto": "Extrair faixa de temperatura com dispensa",
+    "esperado": "Vincular MET a OBR e separar EXC",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "mapear-remissoes",
+    "direto": "/relacoes",
+    "indireto": "A referencia B e B está ausente",
+    "esperado": "Criar PEND e preservar localizadores",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "conferir-prazos",
+    "direto": "/prazos",
+    "indireto": "Prazo de dez dias sem marco inicial",
+    "esperado": "Conservar expressão literal e indicar marco ausente",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "conferir-anexos",
+    "direto": "/anexos",
+    "indireto": "Tabela sem página de notas",
+    "esperado": "Não certificar ausência nem abrangência integral",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "matriz-normativa",
+    "direto": "/matriz",
+    "indireto": "Construa matriz sem registros de operação",
+    "esperado": "Separar obrigação de controle proposto",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "comparar-normas",
+    "direto": "/comparar",
+    "indireto": "Parágrafo renumerado sem mudança de conteúdo",
+    "esperado": "Registrar correspondência sem criar obrigação nova",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "validar-documentos",
+    "direto": "/integridade",
+    "indireto": "Dois arquivos com mesmo número e textos divergentes",
+    "esperado": "Registrar conflito sem consolidar versões",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "exportar-auditoria",
+    "direto": "/exportar",
+    "indireto": "Exportar consulta como matriz sem cobertura",
+    "esperado": "Distinguir contratos e sinalizar informação faltante",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  },
+  {
+    "modulo": "transferir-evidencias",
+    "direto": "/transferir",
+    "indireto": "Transferir consulta fechada para parecer atual",
+    "esperado": "Conservar universo e exigir nova conferência de atualidade",
+    "incompleto": "Sem documento essencial, identificar a pendência sem inventar o trecho.",
+    "negativo": "Restaurar fotografia sem pedido regulatório.",
+    "limite": "Em universo fechado não consultar a web."
+  }
+]

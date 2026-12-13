@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "default_prompt": "Quero transformar este texto-base em um post técnico.",
+    "display_name": "Otimiza.In",
+    "short_description": "Posts, fontes, carrosséis e métricas do LinkedIn"
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

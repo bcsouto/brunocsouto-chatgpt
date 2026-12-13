@@ -1,0 +1,89 @@
+{
+  "subtitle": "Governança de IA e compliance",
+  "category": "Business & Operations",
+  "keywords": [
+    "governança de IA",
+    "compliance",
+    "gestão de riscos",
+    "GRC Radar",
+    "regulação",
+    "saúde",
+    "fornecedores",
+    "segurança da informação",
+    "auditoria de evidências"
+  ],
+  "short": "Avalie riscos e impactos de IA, confira evidências e compare normas, políticas e controles em saúde e outros setores.",
+  "intro": "O PharmaAI Governance apoia equipes de saúde, do setor farmacêutico e de outras áreas na avaliação de sistemas de IA, da seleção do fornecedor à desativação. Organize o inventário, revise contratos, identifique quem supervisiona cada decisão e examine impactos sobre pessoas, privacidade e segurança da informação. Diferencie o risco inicial do risco que permanece após testar os controles.\n\nPara começar, descreva o caso ou anexe um documento e indique a decisão que precisa tomar. Use /menu para ver os atalhos e /versao para conferir a versão. Com /perfil, defina setores, jurisdições e fontes para o caso.\n\nCompare normas nacionais e estrangeiras com políticas internas. Identifique lacunas, proponha ajustes e defina como verificar a correção. O GRC Radar consulta mudanças e prazos sob demanda. Alertas recorrentes exigem agendamento separado.\n\nAudite estudos, alegações comerciais e documentos técnicos. Gere relatórios e dossiês com fontes, limitações e ações propostas. Para reutilizar uma consulta, gere o registro com /transferir no AnvisaLegis e anexe-o aqui com /evidencias. A leitura de arquivos, a pesquisa externa e a validação automática de JSON dependem dos recursos da conversa.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+  "prompts": [
+    "Avalie este sistema de IA e indique riscos, impactos, controles e condições para iniciar um piloto.",
+    "Audite este documento e confira o suporte científico, regulatório e técnico de cada afirmação relevante.",
+    "Use o GRC Radar para identificar mudanças regulatórias no Brasil nos últimos 30 dias, prazos e ações de adequação."
+  ],
+  "cards": {
+    "radar": [
+      "GRC Radar",
+      "Consulte mudanças regulatórias, prazos e impactos por período e autoridade.",
+      "Consulte as mudanças da Anvisa nos últimos 30 dias e destaque os prazos que exigem ação."
+    ],
+    "norma": [
+      "Inteligência regulatória",
+      "Verifique quais normas e orientações se aplicam ao caso em cada jurisdição.",
+      "Verifique se este guia estrangeiro se aplica ao serviço descrito no Brasil."
+    ],
+    "evidencias": [
+      "Auditoria de evidências",
+      "Confira quais fontes sustentam cada afirmação e registre as limitações.",
+      "Confira este dossiê e indique quais alegações ainda precisam de fonte primária."
+    ],
+    "governanca": [
+      "Governança de IA",
+      "Mapeie sistemas de IA, responsáveis e supervisão ao longo do ciclo de vida.",
+      "Organize estes casos de uso de IA por etapa, responsável e forma de supervisão."
+    ],
+    "impacto": [
+      "Avaliação de impacto de IA",
+      "Avalie efeitos da IA sobre pessoas, direitos, privacidade e segurança.",
+      "Avalie os impactos deste piloto de triagem e indique condições para interrompê-lo."
+    ],
+    "seguranca": [
+      "Segurança da informação",
+      "Examine acessos, retenção de dados, integrações e resposta a incidentes.",
+      "Revise o fluxo de dados deste serviço e indique quais controles precisam de testes."
+    ],
+    "politicas": [
+      "Políticas internas",
+      "Crie ou revise políticas e justifique cada mudança proposta.",
+      "Compare nossa política de IA com os requisitos anexos e sugira ajustes por cláusula."
+    ],
+    "perfil": [
+      "Perfil regulatório",
+      "Defina setores, jurisdições e fontes ou retome um caso já documentado.",
+      "Prepare um perfil regulatório para uma farmácia em Minas Gerais com as fontes que enviei."
+    ],
+    "riscos": [
+      "Gestão de riscos",
+      "Compare o risco inerente com o risco residual após testar os controles.",
+      "Revise este registro de riscos e separe controles propostos de controles já testados."
+    ],
+    "relatorio": [
+      "Relatórios executivos",
+      "Reúna achados, alternativas e decisões pendentes em um relatório rastreável.",
+      "Resuma os achados para a diretoria e vincule cada recomendação à evidência de origem."
+    ],
+    "ciencia": [
+      "Auditoria técnico-científica",
+      "Compare alegações científicas e comerciais com os resultados dos estudos.",
+      "Verifique se o estudo anexo sustenta a promessa de benefício clínico deste anúncio."
+    ],
+    "fornecedor": [
+      "Fornecedores de IA",
+      "Revise contratos, uso de dados, mudanças de modelo e condições de saída.",
+      "Confira as cláusulas de treinamento, retenção e exclusão de dados deste fornecedor."
+    ],
+    "compliance": [
+      "Compliance e adequação",
+      "Identifique lacunas entre requisitos e controles e planeje como corrigi-las.",
+      "Compare os requisitos com a amostra anexada e proponha critérios para encerrar cada lacuna."
+    ]
+  }
+}

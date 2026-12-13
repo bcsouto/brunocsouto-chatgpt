@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.3.0",
+  "character_count": 144,
+  "count_mode": "EXACT",
+  "checks": [
+    {
+      "criterion": "Limite de caracteres",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Fidelidade a fatos e fontes",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Abertura mobile",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Clareza e densidade",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Voz autoral",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Substância e sinais de AI slop",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "URLs e formatação indevida",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Travessão tipográfico",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Engagement bait",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Hashtags",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    },
+    {
+      "criterion": "Tom e sensibilidade",
+      "status": "OK",
+      "evidence": "Exemplo fictício para teste do contrato."
+    }
+  ],
+  "verdict": "APROVADO",
+  "priority_actions": []
+}

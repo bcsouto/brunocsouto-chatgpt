@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Segurança da informação",
+    "short_description": "Examine acessos, retenção de dados, integrações e resposta a incidentes.",
+    "default_prompt": "Use $avaliar-seguranca. Revise o fluxo de dados deste serviço e indique quais controles precisam de testes."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

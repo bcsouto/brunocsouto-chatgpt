@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Comparação normativa",
+    "short_description": "Compare redações e diferencie renumerações de mudanças nos requisitos.",
+    "default_prompt": "Use $comparar-normas. Compare as duas versões e mostre o que mudou para os destinatários da norma."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Matriz de compliance",
+    "short_description": "Relacione cada requisito ao destinatário, ao fundamento e ao controle proposto.",
+    "default_prompt": "Use $matriz-normativa. Monte uma matriz de requisitos aplicáveis à farmácia e separe as propostas de controle."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

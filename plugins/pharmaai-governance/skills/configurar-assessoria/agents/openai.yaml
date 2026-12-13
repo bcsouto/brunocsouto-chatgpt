@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Perfil regulatório",
+    "short_description": "Defina setores, jurisdições e fontes ou retome um caso já documentado.",
+    "default_prompt": "Use $configurar-assessoria. Prepare um perfil regulatório para uma farmácia em Minas Gerais com as fontes que enviei."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Documento e lupa">
+<rect width="256" height="256" rx="56" fill="#133E4B"/>
+<path d="M65 45h83l32 32v116H65z" fill="#FFFFFF"/><path d="M148 45v33h32" fill="#CBE3E3"/>
+<path d="M85 101h65M85 121h51M85 141h30" stroke="#23766E" stroke-width="9" stroke-linecap="round"/>
+<circle cx="163" cy="163" r="34" fill="#133E4B" stroke="#83D5B5" stroke-width="10"/>
+<path d="m187 187 25 25" stroke="#83D5B5" stroke-width="13" stroke-linecap="round"/>
+<path d="m148 163 10 10 21-23" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

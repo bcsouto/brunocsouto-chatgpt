@@ -1,0 +1,38 @@
+# Instalação e manutenção
+
+## ChatGPT na web
+
+1. Baixe o ZIP do plugin na [página de versões](https://github.com/bcsouto/brunocsouto-chatgpt/releases). O arquivo de código-fonte do GitHub contém o catálogo inteiro e não serve como ZIP individual.
+2. Confira o nome e compare a soma com SHA256SUMS.txt. No PowerShell, use `Get-FileHash -Algorithm SHA256 .\*.zip`. No Linux, com os quatro arquivos e a lista juntos, use `sha256sum -c SHA256SUMS.txt`. A soma detecta alteração do arquivo. Verifique também a origem do download.
+3. Se o recurso de upload estiver disponível, abra Plugins no ChatGPT, selecione o envio de ZIP e escolha o arquivo individual. Confira o nome e a versão. O envio cria uma cópia na conta ou no espaço escolhido. Uma cópia pessoal não acompanha automaticamente as atualizações do repositório.
+4. Para atualizar, selecione o plugin existente e a opção de atualização por ZIP quando disponível. Confira o destino antes de confirmar. Evite substituir um plugin pessoal de mesmo identificador sem uma cópia de segurança.
+
+Consulte os [recursos e limites no ChatGPT](https://help.openai.com/pt-br/articles/20001256-plugins-in-chatgpt). Alguns recursos variam por plano, plataforma e permissão do espaço.
+
+## Importação administrada do GitHub
+
+Na gestão de plugins, use a importação de marketplace do GitHub. Informe apenas a URL do repositório, deixe Path vazio e selecione a branch main, quando solicitado. O catálogo usa `.agents/plugins/marketplace.json`. O administrador controla instalação e autenticação. A [documentação de sincronização](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github) descreve a sincronização diária, a atualização manual e a gestão de permissões. Não exclua a origem para tentar atualizá-la.
+
+## Codex
+
+Veja os [comandos de instalação](../README.md#como-adicionar). Use `codex plugin list -m brunocsouto-chatgpt` para conferir versões e `codex plugin marketplace upgrade brunocsouto-chatgpt` para atualizar a origem. Para remover uma cópia instalada por esse catálogo, use por exemplo `codex plugin remove otimiza-in@brunocsouto-chatgpt`. Confira a origem antes de remover.
+
+## Primeiro teste
+
+Escolha o plugin nominalmente. Para Otimiza.In, peça a revisão de um post fictício. Para Coyote Photos, compare cópias de uma paisagem autorizada. Para PharmaAI Governance, avalie uma política fictícia. Para AnvisaLegis, extraia prazos de um trecho público. Use uma conversa por caso e revise os dados da saída. Não envie informações de pacientes, credenciais, documentos de identidade ou anexos privados.
+
+## Construir e testar
+
+Em uma cópia limpa, use Python 3.12 em ambiente virtual fora da pasta do projeto. O empacotamento usa apenas a biblioteca padrão. O Coyote requer Pillow. A validação opcional de esquemas no AnvisaLegis pode usar jsonschema. Leia a origem das dependências antes da instalação.
+
+```bash
+python -B tools/pacotes.py
+python -B tools/pacotes.py --verificar
+python -B tools/test_seguranca.py
+python -m pip install --only-binary=:all: -r requirements.txt
+python -m pip check
+python -B tools/test_convivencia.py
+python -B tools/testar.py
+```
+
+A pasta dist recebe os quatro ZIPs e SHA256SUMS.txt. Use uma pasta de saída nova para cada versão. A automação não publica no diretório da OpenAI.

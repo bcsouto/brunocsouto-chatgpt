@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Inteligência regulatória",
+    "short_description": "Verifique quais normas e orientações se aplicam ao caso em cada jurisdição.",
+    "default_prompt": "Use $analisar-regulacao. Verifique se este guia estrangeiro se aplica ao serviço descrito no Brasil."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

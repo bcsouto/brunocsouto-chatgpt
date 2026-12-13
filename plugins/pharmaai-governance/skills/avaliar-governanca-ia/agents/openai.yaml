@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Governança de IA",
+    "short_description": "Mapeie sistemas de IA, responsáveis e supervisão ao longo do ciclo de vida.",
+    "default_prompt": "Use $avaliar-governanca-ia. Organize estes casos de uso de IA por etapa, responsável e forma de supervisão."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

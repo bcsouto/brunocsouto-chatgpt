@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Correção de luz, cor e nitidez",
+    "short_description": "/auto, /natural e /avancado ajustam exposição, contraste, cores e textura.",
+    "default_prompt": "Use $corrigir-fotos-fieis. Melhore a luz e a nitidez desta foto, preserve as feições e mostre o antes e depois."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}

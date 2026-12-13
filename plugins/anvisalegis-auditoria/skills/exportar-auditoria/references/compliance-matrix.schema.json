@@ -1,0 +1,218 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://analista-regulatorio.local/schemas/compliance-matrix.schema.json",
+  "title": "Matriz de Compliance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "agente_versao", "schema_versao", "gerado_em", "exportacao_completa",
+    "sessao", "identificacao_por_documento", "cobertura", "obrigacoes",
+    "vedacoes", "excecoes", "prazos", "metricas_limites",
+    "alteracoes_outras_normas", "revogacoes", "sancoes",
+    "dispositivos_sem_efeito_compliance", "vinculos_pendentes"
+  ],
+  "properties": {
+    "agente_versao": { "const": "1.0.0" },
+    "schema_versao": { "const": "1.0.0" },
+    "gerado_em": { "type": "string", "format": "date" },
+    "exportacao_completa": { "const": true },
+    "sessao": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["documentos_processados", "totalizadores"],
+      "properties": {
+        "documentos_processados": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "totalizadores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["cobertura", "obrigacoes", "vedacoes", "excecoes", "prazos", "metricas_limites", "alteracoes", "revogacoes", "sancoes", "dispositivos_sem_efeito", "vinculos_pendentes"],
+          "properties": {
+            "cobertura": { "type": "integer", "minimum": 0 },
+            "obrigacoes": { "type": "integer", "minimum": 0 },
+            "vedacoes": { "type": "integer", "minimum": 0 },
+            "excecoes": { "type": "integer", "minimum": 0 },
+            "prazos": { "type": "integer", "minimum": 0 },
+            "metricas_limites": { "type": "integer", "minimum": 0 },
+            "alteracoes": { "type": "integer", "minimum": 0 },
+            "revogacoes": { "type": "integer", "minimum": 0 },
+            "sancoes": { "type": "integer", "minimum": 0 },
+            "dispositivos_sem_efeito": { "type": "integer", "minimum": 0 },
+            "vinculos_pendentes": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "identificacao_por_documento": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/identificacao" } },
+    "cobertura": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/cobertura" } },
+    "obrigacoes": { "type": "array", "items": { "$ref": "#/$defs/obrigacao" } },
+    "vedacoes": { "type": "array", "items": { "$ref": "#/$defs/vedacao" } },
+    "excecoes": { "type": "array", "items": { "$ref": "#/$defs/excecao" } },
+    "prazos": { "type": "array", "items": { "$ref": "#/$defs/prazo" } },
+    "metricas_limites": { "type": "array", "items": { "$ref": "#/$defs/metrica" } },
+    "alteracoes_outras_normas": { "type": "array", "items": { "$ref": "#/$defs/alteracao" } },
+    "revogacoes": { "type": "array", "items": { "$ref": "#/$defs/revogacao" } },
+    "sancoes": { "type": "array", "items": { "$ref": "#/$defs/sancao" } },
+    "dispositivos_sem_efeito_compliance": { "type": "array", "items": { "$ref": "#/$defs/dispositivoSemEfeito" } },
+    "vinculos_pendentes": { "type": "array", "items": { "$ref": "#/$defs/vinculo" } }
+  },
+  "$defs": {
+    "registro": { "type": "string", "enum": ["LITERAL", "INFERENCIA_COMBINATORIA", "INFERENCIA_CONTEXTUAL"] },
+    "confianca": { "type": "string", "enum": ["alta", "media", "baixa"] },
+    "evidencia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["documento", "referencia", "pagina", "trecho_literal"],
+      "properties": {
+        "documento": { "type": "string", "minLength": 1 },
+        "referencia": { "type": "string", "minLength": 1 },
+        "pagina": { "type": "string", "minLength": 1 },
+        "trecho_literal": { "type": "string", "minLength": 1 }
+      }
+    },
+    "identificacao": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["arquivo", "documento", "tipo", "numero", "orgao_emissor", "data_publicacao", "vigencia", "modo_ingestao", "tipo_fonte", "tamanho_bytes", "paginas_processadas", "paginas_totais", "paginas_ilegiveis", "paginas_ausentes", "confianca_extracao", "status", "evidencias_identificacao"],
+      "properties": {
+        "arquivo": { "type": "string", "minLength": 1 },
+        "documento": { "type": "string", "minLength": 1 },
+        "tipo": { "type": "string", "minLength": 1 },
+        "numero": { "type": "string", "minLength": 1 },
+        "orgao_emissor": { "type": "string", "minLength": 1 },
+        "data_publicacao": { "type": "string", "minLength": 1 },
+        "vigencia": { "type": "string", "minLength": 1 },
+        "modo_ingestao": { "type": "string", "enum": ["arquivo", "texto_colado", "imagem_ocr"] },
+        "tipo_fonte": { "type": "string", "enum": ["texto_nativo", "pdf_pesquisavel", "documento_digital", "imagem_ocr"] },
+        "tamanho_bytes": { "type": ["integer", "null"], "minimum": 0 },
+        "paginas_processadas": { "type": "array", "uniqueItems": true, "items": { "type": "integer", "minimum": 1 } },
+        "paginas_totais": { "type": ["integer", "null"], "minimum": 1 },
+        "paginas_ilegiveis": { "type": "array", "uniqueItems": true, "items": { "type": "integer", "minimum": 1 } },
+        "paginas_ausentes": { "type": "array", "uniqueItems": true, "items": { "type": "integer", "minimum": 1 } },
+        "confianca_extracao": { "$ref": "#/$defs/confianca" },
+        "status": { "type": "string", "enum": ["completa", "parcial", "indeterminada"] },
+        "evidencias_identificacao": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidencia" } }
+      }
+    },
+    "cobertura": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "documento", "referencia", "pagina", "status", "ids_relacionados", "justificativa"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^COV-[0-9]{3,}$" },
+        "documento": { "type": "string", "minLength": 1 },
+        "referencia": { "type": "string", "minLength": 1 },
+        "pagina": { "type": "string", "minLength": 1 },
+        "status": { "type": "string", "enum": ["classificado", "sem_efeito", "ilegivel", "ausente", "pendente"] },
+        "ids_relacionados": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^(OBR|VED|EXC|PRZ|MET|ALT|REV|SAN|DSP|PEND)-[0-9]{3,}$" } },
+        "justificativa": { "type": "string", "minLength": 1 }
+      }
+    },
+    "baseItem": {
+      "type": "object",
+      "required": ["id", "documento_origem", "descricao", "evidencias", "registro", "derivacao", "ids_relacionados"],
+      "properties": {
+        "id": { "type": "string" },
+        "documento_origem": { "type": "string", "minLength": 1 },
+        "descricao": { "type": "string", "minLength": 1 },
+        "evidencias": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidencia" } },
+        "registro": { "$ref": "#/$defs/registro" },
+        "derivacao": { "type": "string", "minLength": 1 },
+        "ids_relacionados": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^(OBR|VED|EXC|PRZ|MET|ALT|REV|SAN|DSP|PEND|REL)-[0-9]{3,}$" } }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "registro": { "const": "INFERENCIA_COMBINATORIA" } }, "required": ["registro"] },
+          "then": { "properties": { "evidencias": { "minItems": 2 } } }
+        }
+      ]
+    },
+    "obrigacao": { "allOf": [{ "$ref": "#/$defs/baseItem" }, { "properties": { "id": { "pattern": "^OBR-[0-9]{3,}$" } } }], "unevaluatedProperties": false },
+    "vedacao": { "allOf": [{ "$ref": "#/$defs/baseItem" }, { "properties": { "id": { "pattern": "^VED-[0-9]{3,}$" } } }], "unevaluatedProperties": false },
+    "excecao": {
+      "allOf": [
+        { "$ref": "#/$defs/baseItem" },
+        {
+          "required": ["tipo_excecao", "dever_afetado", "efeito"],
+          "properties": {
+            "id": { "pattern": "^EXC-[0-9]{3,}$" },
+            "tipo_excecao": { "type": "string", "enum": ["excecao", "dispensa", "permissao"] },
+            "dever_afetado": { "type": "string", "minLength": 1 },
+            "efeito": { "type": "string", "minLength": 1 }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "prazo": {
+      "allOf": [
+        { "$ref": "#/$defs/baseItem" },
+        { "required": ["acao", "prazo"], "properties": { "id": { "pattern": "^PRZ-[0-9]{3,}$" }, "acao": { "type": "string", "minLength": 1 }, "prazo": { "type": "string", "minLength": 1 } } }
+      ],
+      "unevaluatedProperties": false
+    },
+    "metrica": {
+      "allOf": [
+        { "$ref": "#/$defs/baseItem" },
+        {
+          "required": ["objeto", "tipo_metrica", "valor", "limite_inferior", "limite_superior", "unidade", "condicao"],
+          "properties": {
+            "id": { "pattern": "^MET-[0-9]{3,}$" },
+            "objeto": { "type": "string", "minLength": 1 },
+            "tipo_metrica": { "type": "string", "enum": ["valor_unico", "faixa", "minimo", "maximo", "percentual", "quantidade", "outro"] },
+            "valor": { "type": ["string", "null"] },
+            "limite_inferior": { "type": ["string", "null"] },
+            "limite_superior": { "type": ["string", "null"] },
+            "unidade": { "type": "string", "minLength": 1 },
+            "condicao": { "type": "string", "minLength": 1 }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "alteracao": {
+      "allOf": [
+        { "$ref": "#/$defs/baseItem" },
+        { "required": ["norma_alvo", "dispositivo_alterado", "dispositivo_novo", "efeito"], "properties": { "id": { "pattern": "^ALT-[0-9]{3,}$" }, "norma_alvo": { "type": "string", "minLength": 1 }, "dispositivo_alterado": { "type": "string", "minLength": 1 }, "dispositivo_novo": { "type": "boolean" }, "efeito": { "type": "string", "minLength": 1 } } }
+      ],
+      "unevaluatedProperties": false
+    },
+    "revogacao": {
+      "allOf": [
+        { "$ref": "#/$defs/baseItem" },
+        { "required": ["norma_alvo", "dispositivo_revogado"], "properties": { "id": { "pattern": "^REV-[0-9]{3,}$" }, "norma_alvo": { "type": "string", "minLength": 1 }, "dispositivo_revogado": { "type": "string", "minLength": 1 } } }
+      ],
+      "unevaluatedProperties": false
+    },
+    "sancao": {
+      "allOf": [
+        { "$ref": "#/$defs/baseItem" },
+        { "required": ["conduta_sancionada", "sancao", "revisao_humana"], "properties": { "id": { "pattern": "^SAN-[0-9]{3,}$" }, "conduta_sancionada": { "type": "string", "minLength": 1 }, "sancao": { "type": "string", "minLength": 1 }, "revisao_humana": { "const": "obrigatoria" } } }
+      ],
+      "unevaluatedProperties": false
+    },
+    "dispositivoSemEfeito": {
+      "allOf": [
+        { "$ref": "#/$defs/baseItem" },
+        { "required": ["justificativa"], "properties": { "id": { "pattern": "^DSP-[0-9]{3,}$" }, "justificativa": { "type": "string", "minLength": 1 } } }
+      ],
+      "unevaluatedProperties": false
+    },
+    "vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "norma_origem", "norma_referenciada_nao_carregada", "descricao", "evidencias", "registro", "derivacao"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^PEND-[0-9]{3,}$" },
+        "norma_origem": { "type": "string", "minLength": 1 },
+        "norma_referenciada_nao_carregada": { "type": "string", "minLength": 1 },
+        "descricao": { "type": "string", "minLength": 1 },
+        "evidencias": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidencia" } },
+        "registro": { "const": "LITERAL" },
+        "derivacao": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

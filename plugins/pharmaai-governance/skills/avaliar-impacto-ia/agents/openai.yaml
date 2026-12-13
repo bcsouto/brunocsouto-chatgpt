@@ -1,0 +1,10 @@
+{
+  "interface": {
+    "display_name": "Avaliação de impacto de IA",
+    "short_description": "Avalie efeitos da IA sobre pessoas, direitos, privacidade e segurança.",
+    "default_prompt": "Use $avaliar-impacto-ia. Avalie os impactos deste piloto de triagem e indique condições para interrompê-lo."
+  },
+  "policy": {
+    "allow_implicit_invocation": false
+  }
+}
