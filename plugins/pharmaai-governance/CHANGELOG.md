@@ -1,3 +1,13 @@
+# 2.2.0 · 17/12/2026
+
+Inclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência. Revisão de supervisão, risco no varejo e cronograma europeu.
+
+# 2.1.0 · 17/12/2026
+
+- Aplique as 72 perguntas do perfil NIST AI RMF 1.0, examine o AI Act por finalidade e avalie evidências no ciclo de vida de medicamentos. Revise riscos de modelos de linguagem, integridade de dossiês e indicadores com supervisão humana.
+- Conferência opcional de cobertura documental por ID.
+- Referências por tarefa, testes sintéticos e preservação dos contratos de intercâmbio.
+
 ## 2.0.3 · 13/12/2026
 
 Edição de distribuição com licença por componente, política de privacidade, seleção explícita e instruções de uso seguro.

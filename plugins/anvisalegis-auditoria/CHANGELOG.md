@@ -1,3 +1,13 @@
+# 2.2.0 · 17/12/2026
+
+Inclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência. Conferência de transição do SNCR e numeração de listas.
+
+# 2.1.0 · 17/12/2026
+
+- Audite controlados, retenção e escrituração por evento. Diferencie SNCR e SNGPC, confira transições, listas e adendos e investigue o enquadramento de software como dispositivo médico. Os roteiros indicam o que verificar na fonte oficial vigente.
+- Conferência cronológica opcional, sem decisão automática.
+- Referências por tarefa, testes sintéticos e preservação dos contratos de intercâmbio.
+
 ## 2.0.3 · 13/12/2026
 
 Edição de distribuição com licença por componente, política de privacidade, seleção explícita e instruções de uso seguro.

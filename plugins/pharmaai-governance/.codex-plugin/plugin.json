@@ -2,7 +2,7 @@
   "interface": {
     "displayName": "PharmaAI Governance",
     "shortDescription": "Governança de IA e compliance",
-    "longDescription": "O PharmaAI Governance apoia equipes de saúde, do setor farmacêutico e de outras áreas na avaliação de sistemas de IA, da seleção do fornecedor à desativação. Organize o inventário, revise contratos, identifique quem supervisiona cada decisão e examine impactos sobre pessoas, privacidade e segurança da informação. Diferencie o risco inicial do risco que permanece após testar os controles.\n\nPara começar, descreva o caso ou anexe um documento e indique a decisão que precisa tomar. Use /menu para ver os atalhos e /versao para conferir a versão. Com /perfil, defina setores, jurisdições e fontes para o caso.\n\nCompare normas nacionais e estrangeiras com políticas internas. Identifique lacunas, proponha ajustes e defina como verificar a correção. O GRC Radar consulta mudanças e prazos sob demanda. Alertas recorrentes exigem agendamento separado.\n\nAudite estudos, alegações comerciais e documentos técnicos. Gere relatórios e dossiês com fontes, limitações e ações propostas. Para reutilizar uma consulta, gere o registro com /transferir no AnvisaLegis e anexe-o aqui com /evidencias. A leitura de arquivos, a pesquisa externa e a validação automática de JSON dependem dos recursos da conversa.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+    "longDescription": "O PharmaAI Governance apoia equipes de saúde, do setor farmacêutico e de outras áreas na avaliação de sistemas de IA, da seleção do fornecedor à desativação. Organize o inventário, revise contratos, identifique quem supervisiona cada decisão e examine impactos sobre pessoas, privacidade e segurança da informação. Diferencie o risco inicial do risco que permanece após testar os controles.\n\nPara começar, descreva o caso ou anexe um documento e indique a decisão que precisa tomar. Use /menu para ver os atalhos e /versao para conferir a versão. Com /perfil, defina setores, jurisdições e fontes para o caso.\n\nCompare normas nacionais e estrangeiras com políticas internas. Identifique lacunas, proponha ajustes e defina como verificar a correção. O GRC Radar consulta mudanças e prazos sob demanda. Alertas recorrentes exigem agendamento separado.\n\nAudite estudos, alegações comerciais e documentos técnicos. Gere relatórios e dossiês com fontes, limitações e ações propostas. Para reutilizar uma consulta, gere o registro com /transferir no AnvisaLegis e anexe-o aqui com /evidencias. A leitura de arquivos, a pesquisa externa e a validação automática de JSON dependem dos recursos da conversa.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto\n\nAplique as 72 perguntas do perfil NIST AI RMF 1.0, examine o AI Act por finalidade e avalie evidências no ciclo de vida de medicamentos. Revise riscos de modelos de linguagem, integridade de dossiês e indicadores com supervisão humana.\n\nInclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência.",
     "developerName": "Bruno Corrêa Souto",
     "category": "Business & Operations",
     "capabilities": [
@@ -37,7 +37,7 @@
     }
   },
   "name": "pharmaai-governance",
-  "version": "2.0.3",
+  "version": "2.2.0",
   "description": "Avalie riscos e impactos de IA, confira evidências e compare normas, políticas e controles em saúde e outros setores.",
   "author": {
     "name": "Bruno Corrêa Souto",

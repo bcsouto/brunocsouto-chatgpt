@@ -1,4 +1,4 @@
-# AnvisaLegis | Auditoria 2.0.3
+# AnvisaLegis | Auditoria 2.2.0
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -16,6 +16,12 @@ Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu par
 - /integridade — **Integridade documental**. Detecte páginas ausentes, duplicatas e falhas na leitura do documento.
 
 Informe a data de referência e o ato ou anexe os documentos. Escolha consulta em fontes oficiais ou análise restrita aos anexos. Para continuar no PharmaAI Governance, use /transferir e anexe o registro ao pedido de /evidencias no outro plugin. A transferência é manual.
+
+## Aplicações guiadas
+
+Para controlados, comece com /consulta e use /integral para conciliar receituário e escrituração. Use /prazos para testar datas de transição, /anexos para listas e /extrair para software como dispositivo médico (SaMD).
+
+Em /integridade, confira um arquivo da base 2.0.0 e identifique lacunas de evidência.
 
 ## Como começar
 

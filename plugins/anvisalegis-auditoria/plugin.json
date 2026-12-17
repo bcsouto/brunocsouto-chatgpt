@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "anvisalegis-auditoria",
-  "version": "2.0.3",
+  "version": "2.2.0",
   "description": "Consulte atos da Anvisa, reconstrua a redação aplicável e audite documentos artigo por artigo. Plugin independente, sem vínculo oficial com a Anvisa.",
   "author": {
     "name": "Bruno Corrêa Souto",
@@ -12,7 +12,7 @@
       "interface": {
         "displayName": "AnvisaLegis | Auditoria",
         "shortDescription": "Auditoria de normas da Anvisa",
-        "longDescription": "O AnvisaLegis | Auditoria ajuda a verificar qual redação de uma norma se aplicava na data de interesse. É um plugin independente, sem vínculo oficial com a Anvisa.\n\nPara começar, informe o tipo, o número e o ano do ato, a data de referência e a sua pergunta. Peça uma pesquisa em fontes oficiais ou anexe os documentos e solicite uma análise restrita a eles. Use /menu para ver os atalhos e /versao para conferir a versão.\n\nAudite artigo por artigo, incluindo anexos, tabelas e notas. Extraia obrigações, vedações, exceções, sanções e prazos. Compare versões, reconstrua alterações, suspensões e revogações e identifique remissões inconsistentes. A matriz de compliance registra quais dispositivos foram examinados e quais pontos continuam pendentes.\n\nUse /exportar para obter relatórios, planilhas ou JSON. As verificações de estrutura e coerência dependem dos recursos da conversa, assim como a pesquisa externa e a leitura de arquivos. Para continuar no PharmaAI Governance, peça /transferir e anexe o registro à outra conversa. O envio é manual.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto",
+        "longDescription": "O AnvisaLegis | Auditoria ajuda a verificar qual redação de uma norma se aplicava na data de interesse. É um plugin independente, sem vínculo oficial com a Anvisa.\n\nPara começar, informe o tipo, o número e o ano do ato, a data de referência e a sua pergunta. Peça uma pesquisa em fontes oficiais ou anexe os documentos e solicite uma análise restrita a eles. Use /menu para ver os atalhos e /versao para conferir a versão.\n\nAudite artigo por artigo, incluindo anexos, tabelas e notas. Extraia obrigações, vedações, exceções, sanções e prazos. Compare versões, reconstrua alterações, suspensões e revogações e identifique remissões inconsistentes. A matriz de compliance registra quais dispositivos foram examinados e quais pontos continuam pendentes.\n\nUse /exportar para obter relatórios, planilhas ou JSON. As verificações de estrutura e coerência dependem dos recursos da conversa, assim como a pesquisa externa e a leitura de arquivos. Para continuar no PharmaAI Governance, peça /transferir e anexe o registro à outra conversa. O envio é manual.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto\n\nAudite controlados, retenção e escrituração por evento. Diferencie SNCR e SNGPC, confira transições, listas e adendos e investigue o enquadramento de software como dispositivo médico. Os roteiros indicam o que verificar na fonte oficial vigente.\n\nInclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência.",
         "developerName": "Bruno Corrêa Souto",
         "category": "Healthcare",
         "capabilities": [

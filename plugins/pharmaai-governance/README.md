@@ -1,4 +1,4 @@
-# PharmaAI Governance 2.0.3
+# PharmaAI Governance 2.2.0
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -17,6 +17,12 @@ Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu par
 - /compliance — **Compliance e adequação**. Identifique lacunas entre requisitos e controles e planeje como corrigi-las.
 
 Para receber dados do AnvisaLegis, anexe o registro gerado com /transferir e peça /evidencias. Indique a data da consulta e preserve as limitações do material. O GRC Radar funciona sob demanda. A criação de alertas recorrentes requer um agendamento separado.
+
+## Aplicações guiadas
+
+Use /governanca para um perfil NIST AI RMF 1.0, /norma para o AI Act, /ciencia para comparadores e criticidade GxP, /seguranca para falhas de LLMs e /relatorio para indicadores.
+
+Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidência.
 
 ## Como começar
 

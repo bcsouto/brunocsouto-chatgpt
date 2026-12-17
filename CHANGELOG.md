@@ -1,5 +1,9 @@
 # Histórico do marketplace
 
+## 1.2.0 · 17/12/2026
+
+PharmaAI Governance e AnvisaLegis Auditoria 2.2.0 acrescentam roteiros de avaliação e verificações locais opcionais. O primeiro inclui o perfil NIST AI RMF 1.0 e o segundo compara datas de transição. A base documental de trabalho permanece privada. As permissões e licenças continuam iguais.
+
 ## 1.1.0 · 16/12/2026
 
 O [Otimiza.In 0.23.0](plugins/otimiza-in) acrescenta `/estilo`, `/autenticidade`, `/comparar` e `/atualizar`. Diferencia o teto editorial do limite do feed, amplia a análise de métricas e permite retomar rascunhos com público e objetivo. Mantém seleção explícita e licenças por componente.
