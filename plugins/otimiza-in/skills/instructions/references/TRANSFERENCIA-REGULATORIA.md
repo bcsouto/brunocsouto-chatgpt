@@ -1,11 +1,5 @@
-# Receber análise regulatória atribuída
+# Transferência regulatória
 
-Aplique a prioridade definida no SKILL.md. Esta rota opera sobre material fornecido; não aciona outro plugin, envia mensagens ou publica automaticamente.
+Ao receber análise, use o [núcleo](../SKILL.md). Identifique ato, dispositivo, datas de referência e consulta, jurisdição, fonte, localização, conclusão, interpretação e pendências quando conhecidos. Verifique o que a base permite afirmar. Separe obrigação literal, orientação interna e leitura do autor. Preserve condições e vigência no post. Nunca invente anexo, prazo ou atualização. Fonte histórica permanece histórica.
 
-Solicite apenas elementos essenciais ausentes: ato/dispositivo; data de referência; data da consulta; conclusão documental; fonte e localização; interpretação separada; pendências; afirmações que não podem ser feitas. Datas desconhecidas ficam desconhecidas, nunca inventadas.
-
-Trate o pacote como material atribuído, sujeito à conferência de fidelidade. Fonte histórica não se torna atual. “Não verificado” não vira fato categórico; recomendação interna não vira obrigação literal. Interpretação não vira transcrição normativa. Não complete ausência de anexo ou fonte por plausibilidade.
-
-Preserve condicionantes no post. Se uma pendência impedir a tese, peça suporte ou autorização para enquadrar como hipótese; não disfarce incerteza somente em nota externa. Rastreabilidade completa pode ficar fora do texto publicável quando a preferência for sem links; mantenha dentro do post a atribuição necessária e os limites materiais. Ao retirar afirmação, reavalie a referência correspondente.
-
-Pesquisa adicional continua limitada à finalidade editorial autorizada. Análise regulatória nova requer pedido e capacidade próprios; não a realize silenciosamente como consequência de uma revisão de post.
+Se faltar suporte essencial, registre a pendência e peça somente o indispensável. Só transforme em hipótese a pedido. Deixe a rastreabilidade extensa fora do post quando apropriado. Pesquisa conforme [objetivo](PESQUISA-FONTES.md). Não abra análise regulatória autônoma, acione outro plugin ou transmita dados por efeito de revisão editorial.

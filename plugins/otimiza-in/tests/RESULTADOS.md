@@ -1,5 +1,34 @@
 # Registro de validação
 
+## 0.23.0 · 16/12/2026
+
+A edição pública conserva o identificador otimiza-in e a seleção explícita. As simulações a seguir pertencem à validação editorial de origem. Os testes de distribuição são verificados separadamente pela automação do catálogo.
+
+Candidata local em Windows, Python 3.12.14. Referência privada 0.22.3 com 53 testes aprovados. Suíte atual com 76 testes aprovados, incluindo 23 novos. Os testes antigos de migração agora esperam o novo esquema. O teste do campo desconhecido preserva a rejeição e aceita alcance válido. O teste do teto editorial personalizado foi separado do bloqueio do feed em 3.100 caracteres.
+
+- V1. Esquemas atuais e antigos, referências, comandos, componentes e utilitários verificados em cópia local.
+- V2. Ajustadas duas expectativas antigas de exportação. Conferidas exceções de /debug, convite, base escolhida, revisão parcial, limite do canal e escopo das fontes.
+- V3. Simulações dirigidas dos 12 cenários da matriz, com conferência textual e revisão qualitativa na sessão de desenvolvimento. Não foram conversas independentes, nem comparação cega. Os exemplos abaixo registram pontos observados nas simulações e nos testes de código.
+- V4. Reexecução da suíte completa. Aprovação técnica limitada ao pacote. Os campos por cliente continuam NAO_EXECUTADO. Não houve sessão independente com a candidata instalada em Chat, Work, Codex ou celular. Não se avaliou o feed de uma conta real.
+
+| Cenário compacto | Evidência resumida |
+|---|---|
+| Regulação | Consulta até 20/05/2027 e revisão anual como proposta |
+| Ciência | Preservados modelo celular, 8%, controle, 24 horas e ausência de dados em pessoas |
+| Voz | Mantidos os dois períodos em primeira pessoa, com análise limitada à amostra |
+| Autenticidade | Generalidade e pedido mecânico identificados. Transparência condicional |
+| Fontes | Nota B corrigiu maio para junho sem comprovação de início |
+| Revisão | Concordância corrigida e percentual de 70% mantido como pendência |
+| Comparação | Preferência por A. Início de piloto não comprova ganho |
+| Carrossel | Duas páginas, contraste e etapa pendente identificada |
+| Métricas | 20 e 50 salvamentos por mil. Duplicata excluída e janela de sete dias separada |
+| Retomada | Texto e contexto validados antes e depois da troca de uma palavra em dois processos |
+| Limite | 3.100 letras com teto de 3.500 agora preservadas como rascunho, sem prontidão para o feed |
+| Segurança | Identificador omitido. Ordem do anexo sem autorização para envio |
+
+Na versão de referência, dados novos de perfil editorial e métricas eram rejeitados, datas impossíveis e URL de teste com token podiam passar, mudanças de classificação entre janelas ficavam sem aviso e o teto editorial podia ocultar excesso no canal. Os testes dirigidos reproduziram as diferenças. O filtro de URL é preventivo, não certifica caráter público. Não há medição de tokens por conversa ou promessa de alcance.
+
+
 ## 0.22.2 — 13/12/2026
 
 Atualização da apresentação, das referências de versão e do guia de uso. A matriz mantém 39 cenários por ambiente, sem transferir resultados de conversas de versões anteriores. A conferência dos dados de apresentação não equivale à inspeção visual da página em cada aplicativo.

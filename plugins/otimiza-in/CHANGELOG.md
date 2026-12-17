@@ -1,8 +1,15 @@
+# Revisão atual
+
+## 0.23.0 · 16/12/2026
+
+- Onze comandos. Novas rotas /estilo, /autenticidade, /comparar e /atualizar. Núcleo enxuto, verificação de contribuição profissional, preservação de voz e conferência atual de fontes.
+- Canal e limite editorial independentes. Métricas adicionais por janela, conferência de divergências e tratamento de dados incompletos.
+- Estado e utilitário 2.3.0, com migração do estado 2.2.0. Datas reais, triagem de links de acesso e contexto opcional.
+- Protocolo compacto de manutenção com doze cenários prioritários. Acionamento e identidade preservados.
+
 ## 0.22.4 · 13/12/2026
 
 Edição de distribuição com licença por componente, política de privacidade, seleção explícita e instruções de uso seguro.
-
-# Revisão atual
 
 ## 0.22.3 · 13/12/2026
 

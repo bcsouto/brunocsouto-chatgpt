@@ -1,5 +1,11 @@
 # Histórico do marketplace
 
+## 1.1.0 · 16/12/2026
+
+O [Otimiza.In 0.23.0](plugins/otimiza-in) acrescenta `/estilo`, `/autenticidade`, `/comparar` e `/atualizar`. Diferencia o teto editorial do limite do feed, amplia a análise de métricas e permite retomar rascunhos com público e objetivo. Mantém seleção explícita e licenças por componente.
+
+Coyote Photos 0.7.3, PharmaAI Governance 2.0.3 e AnvisaLegis · Auditoria 2.0.3 permanecem inalterados.
+
 ## 1.0.0 · 13/12/2026
 
 Primeira edição de distribuição no GitHub. Reúne Otimiza.In 0.22.4, Coyote Photos 0.7.3, PharmaAI Governance 2.0.3 e AnvisaLegis · Auditoria 2.0.3.

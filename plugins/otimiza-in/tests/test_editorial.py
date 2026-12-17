@@ -86,13 +86,13 @@ class Contracts(unittest.TestCase):
 
     def test_length_default_and_user_limit(self):
         a = audit()
-        post = "a" * 3100
+        post = "a" * 2950
         a["character_count"] = len(post)
         a["sha256_utf8"] = h.count_receipt(post)["sha256_utf8"]
         self.assertFalse(h.validate_export("audit", a, post)["valido"])
         a["editorial_limit"] = {"max_characters":3500,"source":"PEDIDO_USUARIO","reason":"Usuário pediu até 3500."}
         self.assertTrue(h.validate_export("audit", a, post)["valido"])
-        a["editorial_limit"]["max_characters"] = 3000
+        a["editorial_limit"]["max_characters"] = 2949
         self.assertFalse(h.validate_export("audit", a, post)["valido"])
         a["editorial_limit"]["max_characters"] = None
         a["editorial_limit"]["reason"] = "Usuário pediu texto longo sem teto numérico."
@@ -290,7 +290,7 @@ class Contracts(unittest.TestCase):
                    limite_editorial={"max_characters": 3500, "source": "PEDIDO_USUARIO",
                                      "reason": "Solicitados até 3500 caracteres."})
         result = h.migrate_state(old)
-        self.assertEqual(result, {**old, "schema_version": "2.2.0"})
+        self.assertEqual(result, {**old, "schema_version": "2.3.0"})
         old.update(fase="POS_GERACAO", estado_editorial="PRONTO_NO_ESCOPO",
                    pendencias_essenciais=[], status_fontes="FORNECIDAS")
         self.assertEqual(h.migrate_state(old)["estado_editorial"], "RASCUNHO")

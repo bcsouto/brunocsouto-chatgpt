@@ -1,89 +1,52 @@
-# Otimiza.In
+# Otimiza.In 0.23.0
 
-**Editor técnico para LinkedIn · 0.22.4**
+O Otimiza.In transforma notícias, normas, estudos, projetos e opiniões em posts técnicos para profissionais de farmácia, assuntos regulatórios, tecnologia em saúde, governança, riscos, compliance e segurança da informação.
 
-O Otimiza.In transforma textos, estudos, normas, notícias e observações autorais em publicações técnicas em português do Brasil. Atende especialmente a quem escreve sobre farmácia, assuntos regulatórios, tecnologia em saúde, governança de IA, riscos, compliance e segurança da informação.
+Selecione o plugin. Cole o texto, anexe o material ou indique um link, o público e o objetivo. Escreva em linguagem natural ou combine comandos. Você pode restringir as fontes, ajustar o tom e pedir referências, links, siglas ou hashtags conforme sua preferência.
 
-## Como começar
+## Onze comandos
 
-Selecione o Otimiza.In no Chat ou no Work. Cole o texto ou envie um anexo legível. Se usar um link, indique o que quer fazer com ele. Você pode escolher o público, o recorte e o tipo de intervenção em linguagem natural.
-
-- “Transforme esta nota em uma notícia para farmacêuticos. Abra pela decisão e preserve as condições de aplicação.”
-- “Use somente o documento anexado. Diferencie a obrigação expressa da interpretação do autor.”
-- “Compare estas duas aberturas. Recomende a mais clara e mantenha o restante do post.”
-
-## Comandos e entregas
-
-| Comando | O que você recebe |
+| Comando | Entrega |
 |---|---|
-| `/revisar` | Post revisado e três seções de acompanhamento. **Corrigido** distingue ajustes editoriais de correções factuais. **Pendências** indica o que falta resolver. **Verificado** delimita as conferências realizadas. |
-| `/debug` | Diagnóstico do original em texto ou tabela, com evidências, pendências, prontidão e ações prioritárias. Se pedir também uma alternativa, o diagnóstico vem primeiro e a nova redação fica separada. |
-| `/variar` | Outra estrutura para o mesmo argumento. É possível variar apenas a abertura, a ordem ou o nível de detalhe. Para trocar a base de trabalho, indique a versão escolhida. |
-| `/fontes` | Referências e procedência das informações, distinção entre fonte mencionada e consultada, correções sustentadas e limites de acesso. |
-| `/carrossel` | Roteiro com cinco slides por padrão, título, corpo e sugestão visual por slide. Quantidade ajustável e legenda sob pedido. |
-| `/desempenho` | Leitura de capturas, dados e exportações fornecidos. Compara métricas compatíveis, aponta limites e sugere um teste editorial. |
-| `/versao` ou `/versão` | Número da versão carregada na conversa atual. |
+| `/revisar` | Revisa conservando sua voz. Mostra o post, o que mudou, as pendências e o que foi conferido. Aceita ajustes pontuais, revisão ampla ou reescrita. |
+| `/debug` | Examina o original em 11 critérios, indica evidências e prontidão para o destino. Só reescreve se você pedir. |
+| `/variar` | Cria outra redação do mesmo argumento ou altera apenas o trecho indicado. |
+| `/comparar` | Compara alternativas, aponta ganhos e perdas e recomenda uma opção quando houver base. |
+| `/estilo` | Examina vocabulário, ritmo, estrutura e repetições nos exemplos disponíveis. |
+| `/autenticidade` | Mostra o que o texto acrescenta, onde soa genérico e como melhorar, sem inferir autoria por IA. |
+| `/fontes` | Relaciona afirmações às fontes da versão escolhida e distingue material recebido, citação indireta e consulta efetiva. |
+| `/atualizar` | Confere informações na origem, identifica mudanças e atualiza a redação conforme as fontes permitidas. |
+| `/carrossel` | Prepara roteiro com uma ideia por página, títulos, textos e sugestões visuais. Cinco páginas por padrão e legenda sob pedido. |
+| `/desempenho` | Analisa capturas ou dados fornecidos. Compara janelas equivalentes, alcance, impressões, salvamentos, envios e outros resultados disponíveis. |
+| `/versao ou /versão` | Informa a versão carregada na conversa. |
 
-## Oito formatos editoriais
+## Exemplos
 
-| Assunto | Foco da redação |
-|---|---|
-| Aprovação de medicamento | Autoridade, produto, indicação, população e jurisdição. |
-| Atualização regulatória | Ato, mudança, destinatários, vigência e transição. |
-| Resultado de estudo | Achados, delineamento, população, magnitude e limitações. |
-| Comparação técnica | Objetos comparados, base comum, diferenças e ressalvas. |
-| Tecnologia em saúde | Capacidade anunciada, uso estudado e validação pendente. |
-| Governança, riscos e compliance | Decisão, evidência e controles propostos, separados das obrigações. |
-| Projeto próprio | Autoria, finalidade e limites. Distingue teste, implantação e impacto medido. |
-| Opinião fundamentada | Posição do autor, argumento, evidência e consequência. |
+- “Transforme esta nota em notícia para farmacêuticos. Diferencie proposta, prazo e obrigação vigente.”
+- “/estilo compare os três exemplos. /revisar somente a introdução do terceiro.”
+- “/atualizar e /fontes. Verifique a retificação na fonte oficial, mantendo a versão B como base.”
+- “/desempenho compare apenas os posts orgânicos após 24 horas. Há diferença nos salvamentos por mil impressões?”
 
-A escolha segue o objetivo do leitor. Em notícia, o fato vem primeiro. A revisão conservadora mantém a voz e as aberturas eficazes. Você pode pedir uma revisão ampla, uma reescrita ou apenas um ajuste pontual. Para comparar sua escrita ao longo do tempo, forneça exemplos de textos ou de uma série.
+## Escopo e continuidade
 
-## Pesquisa, revisão e publicação
+As oito abordagens cobrem aprovação, atualização regulatória, estudo, comparação, tecnologia em saúde, governança e riscos, projeto e opinião. Diferencie notícia de interpretação e teste de implantação. A escolha acompanha o objetivo do leitor.
 
-Você pode limitar a redação ao material fornecido ou solicitar atualização e complementação com fontes acessíveis. A leitura de um anexo não comprova a consulta de todas as referências citadas nele. Ao receber uma análise regulatória, o Otimiza.In preserva a origem, a data, as condições, as pendências e a distinção entre obrigação, orientação e interpretação.
+A postagem vem em um bloco para copiar. O padrão editorial é de 2.900 caracteres. O limite do feed é conferido em separado e a contagem pode ser estimada. Revise antes de publicar. Para continuar em outra conversa, peça o estado em JSON e forneça-o na retomada.
 
-A auditoria considera 11 critérios. A lista inclui extensão, fidelidade às fontes, abertura no celular, clareza e densidade, voz autoral, substância e fórmulas repetitivas, links e formatação, uso de travessão, pedidos artificiais de interação, hashtags e adequação do tom. A análise de estilo não determina autoria por IA. Pendências essenciais impedem a aprovação. Uma conferência parcial não aprova o texto inteiro.
-
-Por padrão, a postagem completa vem em um bloco para copiar e o relatório fica fora dele. O limite editorial é de 2.900 pontos de código Unicode, com espaços, quebras, referências e hashtags. Sem cálculo exato, o valor informado é uma estimativa. O contador da plataforma pode divergir.
-
-## Preferências e retomada
-
-Defina o tom, o uso de travessão, a exibição de links, a expansão de siglas, a intensidade da revisão e os idiomas e a quantidade de hashtags. Se quiser continuar em outra conversa, peça uma cópia do trabalho antes de sair.
-
-> Exporte o estado editorial em JSON com o texto completo, as fontes registradas, minhas preferências e as pendências.
-
-Na nova conversa, selecione o plugin, envie o estado e peça a retomada. A exportação também preserva rascunhos longos e textos pendentes. Uma nova verificação pode ser necessária. A continuidade depende do conteúdo disponível na conversa ou no arquivo importado.
-
-## Desempenho e limites
-
-Envie os dados com período, filtros e unidade de análise. Para comparar publicações, prefira o mesmo tempo de exposição, tema e formato. O Otimiza.In distingue impressões, alcance e engajamento, identifica capturas repetidas e separa os destaques de um ranking dos totais da conta. Quando os dados permitem, calcula medianas e taxas por mil impressões. Um teste em pares ajuda a avaliar mudanças de redação sem atribuir automaticamente uma queda ao estilo.
-
-A leitura de anexos e a pesquisa dependem dos recursos da sessão. É possível redigir e revisar no computador ou no celular sem instalar Python. Não há login automático no LinkedIn, monitoramento em segundo plano, envio de mensagens, publicação automática ou garantia de alcance.
-
-## Documentação e verificação
-
-- [Instruções principais](skills/instructions/SKILL.md) · [Estilo](skills/instructions/references/ESTILO.md) · [Revisão](skills/instructions/references/CRIACAO-REVISAO.md) · [Auditoria](skills/instructions/references/AUDITORIA.md)
-- [Fontes](skills/instructions/references/PESQUISA-FONTES.md) · [Anexos](skills/instructions/references/ANEXOS-EDITORIAIS.md) · [Análise regulatória fornecida](skills/instructions/references/TRANSFERENCIA-REGULATORIA.md)
-- [Formato](skills/instructions/references/FORMATO-POSTAGEM.md) · [Carrossel](skills/instructions/references/CARROSSEL.md) · [Métricas](skills/instructions/references/DESEMPENHO.md)
-- [Estado e migração](skills/instructions/references/ESTADO-EXPORTACAO.md) · [Contagem](skills/instructions/references/CONTAGEM-VALIDACAO.md) · [Ativação e testes](skills/instructions/references/ATIVACAO-TESTES.md)
-
-O estado 2.2.0 admite migração de 1.3.0, 2.0.0 e 2.1.0. A auditoria interna usa 2.1.0 e o utilitário opcional usa 2.2.1. Para reproduzir os testes automatizados na raiz do pacote, execute `python -B -m unittest discover -s tests -v`. A [matriz de cenários](tests/behavioral-cases.json) é verificada separadamente em cada ambiente.
-
-## Autoria
-
-Autor: Bruno Corrêa Souto  
-Site/Página: [www.linkedin.com/in/brunocsouto](https://www.linkedin.com/in/brunocsouto)
+No computador ou celular, pesquisa, anexos e cálculos dependem da sessão. O plugin não acessa automaticamente o LinkedIn, não publica e não garante alcance.
 
 
-## Privacidade e uso seguro
 
-Selecione o plugin explicitamente. Use dados fictícios ou previamente anonimizados. Remova informações identificáveis de clientes e trechos internos dos rascunhos. Use métricas agregadas. Entregue texto para revisão humana e não publique na conta do usuário.
+Uma exceção editorial não remove o limite nominal de 3.000 caracteres do feed e das legendas. A contagem local usa pontos de código Unicode. Rascunhos acima do teto continuam exportáveis. Uma autorização para redigir não autoriza envio. Ao usar IA substancialmente sem que isso seja evidente, considere informar a participação conforme o contexto. Verifique privacidade e direitos antes de publicar.
 
-Consulte [condições da distribuição](DISTRIBUICAO.md).
+Para retomar, peça “Exporte a versão escolhida com público, objetivo, fontes, preferências e pendências”. Em nova conversa selecione o plugin e forneça o estado. O esquema 2.3.0 e o utilitário 2.3.0 aceitam migração de 1.3.0, 2.0.0, 2.1.0 e 2.2.0. A auditoria técnica 2.1.0 é interna.
+
+## Documentação
+
+[Fluxo e rotas](skills/instructions/SKILL.md) · [Critérios editoriais](skills/instructions/references/AUDITORIA.md) · [Métricas](skills/instructions/references/DESEMPENHO.md) · [Retomada](skills/instructions/references/ESTADO-EXPORTACAO.md) · [Fontes do LinkedIn](skills/instructions/references/LINKEDIN.md) · [Protocolo de validação](tests/PROTOCOLO.md) · [Resultados](tests/RESULTADOS.md)
 
 ## Edição do catálogo
 
-**Bruno Corrêa Souto** · [LinkedIn](https://www.linkedin.com/in/brunocsouto) · [Licenças](LICENSE) · [Privacidade](PRIVACY.md)
+Selecione explicitamente o Otimiza.In antes de usar um comando. Use cópias anonimizadas e métricas agregadas. Revise o conteúdo antes de compartilhar ou publicar. A instalação não conecta contas do LinkedIn ou do GitHub.
 
-Selecione Otimiza.In pelo nome antes de usar um atalho. Use uma cópia anonimizada dos dados. Revise os resultados antes de compartilhar. A instalação não inclui conexão com o GitHub nem autorização para publicar.
+**Bruno Corrêa Souto** · [LinkedIn](https://www.linkedin.com/in/brunocsouto) · [Distribuição](DISTRIBUICAO.md) · [Licenças](LICENSE) · [Privacidade](PRIVACY.md)

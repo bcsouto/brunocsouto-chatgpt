@@ -47,7 +47,7 @@ class UpdateTests(unittest.TestCase):
                "status_fontes":"PENDENTE","fontes_nomeadas":[{"nome":"Alfa","data":None,
                "procedencias":["CITADA_NO_MATERIAL"],"identificador":"a"}]}
         self.assertTrue(h.validate_export("state", old)["aviso_compatibilidade"])
-        self.assertEqual(h.migrate_state(old), {**old,"schema_version":"2.2.0"})
+        self.assertEqual(h.migrate_state(old), {**old,"schema_version":"2.3.0"})
 
     def test_210_no_inherited_approval(self):
         old = {**state(),"schema_version":"2.1.0"}
@@ -82,7 +82,7 @@ class UpdateTests(unittest.TestCase):
     def test_reject_bad_observations(self):
         for rows in ([],[{}],[sample(horas=0)],[sample(impressoes=True)],
                      [sample(impressoes=-1)],[sample(data="2026-02-31")],[sample(id=" ")],
-                     [sample(alcance=200)],[sample(engajamentos=-1)]):
+                     [sample(campo_desconhecido=200)],[sample(alcance=-1)],[sample(engajamentos=-1)]):
             with self.assertRaises(ValueError):
                 summarize(rows)
 

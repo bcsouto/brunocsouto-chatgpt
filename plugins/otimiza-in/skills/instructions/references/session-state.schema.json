@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://otimiza.in/schemas/session-state-2.2.0.json",
+  "$id": "https://otimiza.in/schemas/session-state-2.3.0.json",
   "title": "Estado de sessão Otimiza.In",
   "type": "object",
   "additionalProperties": false,
@@ -20,7 +20,7 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "2.2.0"
+      "const": "2.3.0"
     },
     "fase": {
       "enum": [
@@ -229,6 +229,15 @@
             "ampla",
             "reescrita"
           ]
+        },
+        "tracos_autorais": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
         }
       }
     },
@@ -313,6 +322,48 @@
             }
           }
         }
+      ]
+    },
+    "publico": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "objetivo": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "versao_plugin": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "versao_base": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "formato_editorial": {
+      "enum": [
+        "aprovacao",
+        "atualizacao_regulatoria",
+        "estudo",
+        "comparacao",
+        "tecnologia",
+        "governanca",
+        "projeto",
+        "opiniao",
+        "noticia"
+      ]
+    },
+    "destino": {
+      "enum": [
+        "feed",
+        "legenda",
+        "artigo",
+        "roteiro",
+        "outro"
       ]
     }
   },

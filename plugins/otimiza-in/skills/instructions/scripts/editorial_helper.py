@@ -5,6 +5,8 @@ Standard library only. No network, mutations, inference of truth or generic
 JSON Schema support. Only keywords used by the bundled schemas are supported.
 """
 import argparse
+from datetime import date
+from urllib.parse import urlsplit, parse_qsl, unquote
 import hashlib
 import json
 import math
@@ -12,8 +14,9 @@ import re
 import sys
 from pathlib import Path
 
-VERSION = "2.2.1"
-STATE_VERSION = "2.2.0"
+VERSION = "2.3.0"
+STATE_VERSION = "2.3.0"
+FEED_LIMIT = 3000
 AUDIT_VERSION = "2.1.0"
 HISTORICAL_VERSIONS = ("1.3.0", "2.0.0")
 SKILL = Path(__file__).resolve().parent.parent
@@ -24,7 +27,7 @@ KEYWORDS = {"$schema", "$id", "title", "description", "type", "properties",
             "minItems", "maxItems", "uniqueItems", "contains", "minContains",
             "maxContains", "pattern", "allOf", "anyOf", "if", "then", "else"}
 
-OLD_STATES = HISTORICAL_VERSIONS + ("2.1.0",)
+OLD_STATES = HISTORICAL_VERSIONS + ("2.1.0", "2.2.0")
 
 def read_text(path):
     # Decode bytes directly: Path.read_text would normalize CRLF on Windows.
@@ -140,10 +143,43 @@ def validate_schema(value, schema, path="$"):
             errors.extend(validate_schema(value, schema[branch], path))
     return errors
 
-def count_receipt(text, max_characters=2900):
+def check_source(source, index):
+    errors = []
+    for key in ("data_consulta", "data_publicacao"):
+        if key not in source:
+            continue
+        try:
+            if date.fromisoformat(source[key]).isoformat() != source[key]:
+                raise ValueError
+        except ValueError:
+            errors.append(f"Fonte {index}: {key} exige data real AAAA-MM-DD. Preserve data literal em data.")
+    if "url" in source:
+        try:
+            raw = source["url"]
+            parts = urlsplit(raw)
+            _ = parts.port
+            params = parse_qsl(parts.query, keep_blank_values=True) + parse_qsl(parts.fragment, keep_blank_values=True)
+            sensitive = {"access_token","refresh_token","token","auth","authorization","api_key","apikey",
+                         "key","secret","signature","sig","expires","exp","se","sas","password","sessionid",
+                         "jwt","policy","key_pair_id","code_verifier","credential","security_token"}
+            keys = [unquote(k).lower().replace("-", "_") for k, v in params]
+            if (not parts.hostname or parts.username is not None or "\\" in raw
+                    or any(ord(c) < 32 for c in raw)
+                    or any(k in sensitive or k.startswith(("x_amz_", "x_goog_"))
+                           or k.endswith(("_token","_signature")) for k in keys)):
+                raise ValueError
+        except ValueError:
+            errors.append(f"Fonte {index}: revise URL inválida, credenciais ou possível acesso temporário. Use endereço público ou omita a URL.")
+    return errors
+
+
+def count_receipt(text, max_characters=2900, destination="feed"):
     # Surrogates are not Unicode scalar values and cannot be encoded as UTF-8.
     encoded = text.encode("utf-8", errors="strict")
-    return {"helper_version": VERSION, "character_count": len(text),
+    return {"destination": destination,
+            "feed_limit": FEED_LIMIT if destination in ("feed", "legenda") else None,
+            "within_feed_limit": len(text) <= FEED_LIMIT if destination in ("feed","legenda") else None,
+            "helper_version": VERSION, "character_count": len(text),
             "count_mode": "EXACT", "unit": UNIT,
             "sha256_utf8": hashlib.sha256(encoded).hexdigest(),
             "within_editorial_limit": None if max_characters is None else len(text) <= max_characters,
@@ -195,13 +231,16 @@ def validate_export(kind, data, post=None):
                 errors.append("sha256_utf8 não corresponde ao texto auditado")
         scope = "contrato_e_texto" if post is not None else "contrato_da_estimativa"
     else:
+        if version == STATE_VERSION:
+            for index, source in enumerate(data["fontes_nomeadas"], 1):
+                errors.extend(check_source(source, index))
         prefs = data.get("preferencias_editoriais", {})
         languages = prefs.get("idiomas_hashtags")
         quantity = prefs.get("quantidade_hashtags")
         if languages is not None and quantity is not None and len(languages) != quantity:
             errors.append("idiomas_hashtags exige um idioma por hashtag solicitada")
         if isinstance(data["ultimo_post"], str):
-            receipt = count_receipt(data["ultimo_post"], data["limite_editorial"]["max_characters"] if version != "1.3.0" else 2900)
+            receipt = count_receipt(data["ultimo_post"], data["limite_editorial"]["max_characters"] if version != "1.3.0" else 2900, data.get("destino","feed"))
             if not data["ultimo_post"].strip():
                 errors.append("ultimo_post não pode conter apenas espaços")
         scope = "contrato_e_ultimo_post"
@@ -210,10 +249,14 @@ def validate_export(kind, data, post=None):
             maximum = data["editorial_limit"]["max_characters"]
             length_check = next(x for x in data["checks"] if x["criterion"] == "Limite de caracteres")
             length_assessed = length_check["status"] != "NAO_AVALIADO"
+            if version == AUDIT_VERSION and length_assessed and data["character_count"] > FEED_LIMIT and length_check["status"] != "FALHA":
+                errors.append("Auditoria interna do feed: acima de 3000 exige FALHA no canal")
             if length_assessed and maximum is not None and data["character_count"] > maximum and length_check["status"] != "FALHA":
                 errors.append("Contagem acima do limite aplicável exige FALHA no limite de caracteres")
         elif data["estado_editorial"] == "PRONTO_NO_ESCOPO":
             maximum = data["limite_editorial"]["max_characters"]
+            if version == STATE_VERSION and receipt["within_feed_limit"] is False:
+                errors.append("Acima de 3000 para o feed ou legenda. Preserve o rascunho integral e prepare versão compatível.")
             if maximum is not None and len(data["ultimo_post"]) > maximum:
                 errors.append("Texto acima do limite aplicável deve permanecer rascunho, sem perda do conteúdo")
     warning = (f"Contrato histórico {version}: não comprova prontidão atual nem identidade do texto auditado."
@@ -226,7 +269,7 @@ def validate_export(kind, data, post=None):
 def migrate_state(data):
     """Preserve legacy content without manufacturing a new editorial assessment."""
     if not isinstance(data, dict) or data.get("schema_version") not in OLD_STATES:
-        raise ValueError("migrate-state aceita estados 1.3.0, 2.0.0 ou 2.1.0")
+        raise ValueError("migrate-state aceita estados 1.3.0, 2.0.0, 2.1.0 ou 2.2.0")
     result = validate_export("state", data)
     if not result["valido"]:
         raise ValueError("Estado legado inválido: " + "; ".join(result["erros"]))
@@ -255,6 +298,7 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     count = sub.add_parser("count")
     count.add_argument("post", type=Path)
+    count.add_argument("--destino", choices=("feed","legenda","artigo","roteiro","outro"), default="feed")
     limits = count.add_mutually_exclusive_group()
     limits.add_argument("--limit", type=int, default=2900)
     limits.add_argument("--no-limit", action="store_true")
@@ -274,8 +318,8 @@ def main():
             code = 0
         elif args.command == "count":
             if args.limit < 1:
-                raise ValueError("O limite deve ser um inteiro positivo.")
-            result = count_receipt(read_text(args.post), None if args.no_limit else args.limit)
+                raise ValueError("O limite editorial deve ser um inteiro positivo.")
+            result = count_receipt(read_text(args.post), None if args.no_limit else args.limit, args.destino)
             code = 0
         else:
             kind = "audit" if args.command == "validate-audit" else "state"
