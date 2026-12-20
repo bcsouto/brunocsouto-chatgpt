@@ -1,4 +1,4 @@
-# PharmaAI Governance 2.2.0
+# PharmaAI Governance 2.2.1
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -22,7 +22,15 @@ Para receber dados do AnvisaLegis, anexe o registro gerado com /transferir e pe�
 
 Use /governanca para um perfil NIST AI RMF 1.0, /norma para o AI Act, /ciencia para comparadores e criticidade GxP, /seguranca para falhas de LLMs e /relatorio para indicadores.
 
-Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidência.
+Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidência. Para revisar um boletim do Ecossistema Regulatório, anexe o JSON de triagem e indique a data de corte.
+
+## Ecossistema Regulatório
+
+Selecione **PharmaAI Governance**, anexe o registro anonimizado de um boletim encerrado e peça uma conferência.
+
+> /evidencias Confira este registro do Ecossistema Regulatório. Separe os alertas por prioridade, identifique as fontes pendentes e indique o que exige revisão humana. Use somente o anexo.
+
+O [procedimento de recepção](skills/auditar-evidencias/references/INTERCAMBIO.md) descreve a conferência local. Para comparar rodadas, use /radar. Para apresentar decisões e pendências, use /relatorio. O intercâmbio depende da entrega do arquivo pelo usuário. O plugin funciona sem instalar o Ecossistema e sem acesso ao estado do Radar.
 
 ## Como começar
 

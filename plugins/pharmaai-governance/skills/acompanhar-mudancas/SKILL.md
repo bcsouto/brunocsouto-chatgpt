@@ -9,6 +9,8 @@ Só por seleção explícita. Leia [privacidade](references/PRIVACIDADE.md) ante
 
 Consulte mudanças regulatórias, prazos e impactos por período e autoridade.
 
+Se o usuário indicar uma triagem do Ecossistema Regulatório, leia o [protocolo de intercâmbio](references/INTERCAMBIO.md). Antes de comparar rodadas, confira o resultado da recepção por /evidencias. Destaque mudanças de prioridade e diferenças nas janelas. Não altere agendamentos.
+
 **Como usar**
 
 Selecione PharmaAI Governance e descreva a tarefa ou comece com /radar.

@@ -1,4 +1,12 @@
-# Revisão técnica · Catálogo 1.0.0 · 13/12/2026
+# Revisão técnica do catálogo
+
+## 1.2.1 · 20/12/2026
+
+PharmaAI Governance 2.2.1 conserva a ponte compartilhada e acrescenta um leitor local para o perfil de triagem do Ecossistema Regulatório. Os testes sintéticos verificam limites temporais, referências, prioridades, arquivos indevidos, minimização e compatibilidade com as três cópias da ponte. Execute `python -B -m unittest discover -s tests` em `plugins/pharmaai-governance` com Python 3.12. Para repetir a validação conjunta, consulte [Instalação](INSTALACAO.md#construir-e-testar).
+
+O leitor não verifica a autenticidade do emissor, a vigência normativa ou a completude da fonte. A suíte local não mede a execução dos atalhos na interface do ChatGPT. Os resultados abaixo pertencem à revisão original.
+
+## Catálogo 1.0.0 · 13/12/2026
 
 ## Escopo e resultados
 

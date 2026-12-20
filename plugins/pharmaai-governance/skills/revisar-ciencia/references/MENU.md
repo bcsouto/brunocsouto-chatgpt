@@ -1,4 +1,4 @@
-# PharmaAI Governance 2.2.0
+# PharmaAI Governance 2.2.1
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -22,4 +22,4 @@ Para receber dados do AnvisaLegis, anexe o registro gerado com /transferir e pe�
 
 Use /governanca para um perfil NIST AI RMF 1.0, /norma para o AI Act, /ciencia para comparadores e criticidade GxP, /seguranca para falhas de LLMs e /relatorio para indicadores.
 
-Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidência.
+Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidência. Para revisar um boletim do Ecossistema Regulatório, anexe o JSON de triagem e indique a data de corte.

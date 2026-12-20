@@ -1,5 +1,11 @@
 # Instalação e manutenção
 
+## PharmaAI Governance 2.2.1
+
+Use o catálogo na branch `main` ou o arquivo `pharmaai-governance-2.2.1.zip` da edição correspondente. Se o ZIP ainda não estiver na página de versões, siga a seção [Construir e testar](#construir-e-testar) nesta revisão e use o arquivo em `dist`. A edição catalogo-v1.2.0 contém o PharmaAI 2.2.0.
+
+Selecione o plugin e envie `/versao`. Confira 2.2.1 e os 13 módulos em `/menu`. Para uma triagem, anexe um registro fictício compatível e peça `/evidencias Confira o corte e liste as hipóteses pendentes do Ecossistema Regulatório.` O resultado deve separar prioridade e confirmação. Consulte o [procedimento](../plugins/pharmaai-governance/skills/auditar-evidencias/references/INTERCAMBIO.md) para validação local.
+
 ## ChatGPT na web
 
 1. Baixe o ZIP do plugin na [página de versões](https://github.com/bcsouto/brunocsouto-chatgpt/releases). O arquivo de código-fonte do GitHub contém o catálogo inteiro e não serve como ZIP individual.

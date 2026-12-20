@@ -1,5 +1,9 @@
 # Histórico do marketplace
 
+## 1.2.1 · 20/12/2026
+
+[PharmaAI Governance 2.2.1](plugins/pharmaai-governance) recebe, sob demanda, registros de triagem do Ecossistema Regulatório. A conferência local cobre a janela de publicação, o corte e o vínculo com a evidência. Mantém 13 módulos, ativação explícita e compatibilidade com a ponte 2.0.0. Os outros três plugins permanecem inalterados.
+
 ## 1.2.0 · 17/12/2026
 
 PharmaAI Governance e AnvisaLegis Auditoria 2.2.0 acrescentam roteiros de avaliação e verificações locais opcionais. O primeiro inclui o perfil NIST AI RMF 1.0 e o segundo compara datas de transição. A base documental de trabalho permanece privada. As permissões e licenças continuam iguais.

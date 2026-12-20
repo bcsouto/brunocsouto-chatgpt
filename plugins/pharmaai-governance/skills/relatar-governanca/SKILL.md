@@ -9,6 +9,8 @@ Só por seleção explícita. Leia [privacidade](references/PRIVACIDADE.md) ante
 
 Reúna achados, alternativas e decisões pendentes em um relatório rastreável.
 
+Se o usuário indicar uma triagem do Ecossistema Regulatório, leia o [protocolo de intercâmbio](references/INTERCAMBIO.md). Separe alertas em triagem de achados confirmados. Inclua o corte, a prioridade original, a evidência necessária e a decisão pendente.
+
 **Como usar**
 
 Selecione PharmaAI Governance e descreva a tarefa ou comece com /relatorio.

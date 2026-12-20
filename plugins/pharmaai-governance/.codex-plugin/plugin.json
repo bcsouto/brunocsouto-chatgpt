@@ -32,12 +32,12 @@
         "countries": [
           "BR"
         ],
-        "release_notes": "Edição de distribuição com licença por componente, seleção explícita, links de privacidade e cuidados com documentos e anexos."
+        "release_notes": "Receba a triagem do Ecossistema Regulatório com /evidencias. Confira período, prioridades e fontes antes de decidir. A seleção continua explícita e a verificação local é opcional."
       }
     }
   },
   "name": "pharmaai-governance",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "Avalie riscos e impactos de IA, confira evidências e compare normas, políticas e controles em saúde e outros setores.",
   "author": {
     "name": "Bruno Corrêa Souto",

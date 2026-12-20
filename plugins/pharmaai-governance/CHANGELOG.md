@@ -1,3 +1,9 @@
+# 2.2.1 · 20/12/2026
+
+- A mesma edição reúne os 13 módulos, a seleção explícita, os avisos de privacidade, os termos por componente e a validação de dados minimizados.
+- /evidencias recebe a triagem do Ecossistema Regulatório. /radar compara rodadas e /relatorio separa pendências de decisões. A validação local não acessa a rede nem altera fontes.
+- Onze testes adicionais verificam a recepção e a compatibilidade com o intercâmbio 2.0.0. O conversor do AnvisaLegis continua independente.
+
 # 2.2.0 · 17/12/2026
 
 Inclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência. Revisão de supervisão, risco no varejo e cronograma europeu.

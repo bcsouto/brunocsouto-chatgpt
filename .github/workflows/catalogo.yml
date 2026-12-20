@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publicar:
-        description: Publicar os quatro ZIPs validados na versão catalogo-v1.2.0
+        description: Publicar os quatro ZIPs validados na versão catalogo-v1.2.1
         type: boolean
         default: false
         required: true
@@ -67,4 +67,4 @@ jobs:
           test "$(grep -Ec '^[0-9a-f]{64}  [a-z0-9-]+-[0-9]+\.[0-9]+\.[0-9]+\.zip$' SHA256SUMS.txt)" -eq 4
           test "$(wc -l < SHA256SUMS.txt)" -eq 4
           sha256sum --strict --check SHA256SUMS.txt
-          gh release create catalogo-v1.2.0 ./otimiza-in-0.23.0.zip ./coyote-photos-0.7.3.zip ./anvisalegis-auditoria-2.2.0.zip ./pharmaai-governance-2.2.0.zip SHA256SUMS.txt --target "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --title "Plugins para ChatGPT e Codex · 1.2.0" --notes "PharmaAI Governance e AnvisaLegis Auditoria 2.2.0 incluem conferência documental, perfil NIST e análise de transições. Otimiza.In e Coyote Photos permanecem nas versões anteriores. Baixe apenas o ZIP desejado. Confira SHA256SUMS.txt antes de instalar. Cada pacote inclui licenças e política de privacidade. Os arquivos de código-fonte contêm o catálogo completo."
+          gh release create catalogo-v1.2.1 ./otimiza-in-0.23.0.zip ./coyote-photos-0.7.3.zip ./anvisalegis-auditoria-2.2.0.zip ./pharmaai-governance-2.2.1.zip SHA256SUMS.txt --target "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --title "Plugins para ChatGPT e Codex · 1.2.1" --notes "PharmaAI Governance 2.2.1 recebe triagens do Ecossistema Regulatório e mantém a ponte de evidências. Os outros três plugins permanecem nas versões anteriores. Baixe apenas o ZIP desejado. Confira SHA256SUMS.txt antes de instalar. Cada pacote inclui licenças e política de privacidade. Os arquivos de código-fonte contêm o catálogo completo."
