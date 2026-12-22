@@ -1,6 +1,4 @@
-# AnvisaLegis | Auditoria 2.3.1
-
-Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
+## Funcionalidades · AnvisaLegis | Auditoria 2.3.1
 
 - /integral — **Auditoria integral**. Examine cada dispositivo e registre a cobertura da norma e dos anexos.
 - /comparar — **Comparação normativa**. Compare redações e diferencie renumerações de mudanças nos requisitos.
@@ -25,7 +23,7 @@ Em /integridade, confira um arquivo da base 2.0.0 e identifique lacunas de evid�
 
 ## Análise de dados sob demanda
 
-- /indicadores — calcular taxas, bases, exclusões e lacunas.
-- /dashboard — filtrar rodadas e conferir séries em painel local.
+- /indicadores — Calcule taxas, bases, exclusões e lacunas.
+- /dashboard — Filtre rodadas e confira séries em painel local.
 
 Use estes atalhos com /exportar. Anexe as rodadas e identifique o corte. Peça o exercício fictício Horizonte para praticar. Painéis e indicadores utilizam dados fornecidos ou validados. Nenhuma rotina recorrente é criada.
