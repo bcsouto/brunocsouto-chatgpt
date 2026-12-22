@@ -1,15 +1,14 @@
-# Privacidade dos quatro plugins
+# Privacidade dos plugins do catálogo
 
-**Catálogo público 1.0.0 · 13/12/2026 · Bruno Corrêa Souto**
+**Catálogo público 1.5.0 · 22/12/2026 · Bruno Corrêa Souto**
 
 Os pacotes reúnem instruções e scripts para a tarefa escolhida. Não incluem serviço do autor, telemetria própria, autenticação, cópia automática para o GitHub ou base compartilhada entre usuários. O autor não recebe automaticamente as conversas nem os arquivos.
 
 | Plugin | Entrada mínima e finalidade | O que verificar na saída |
 | --- | --- | --- |
-| Otimiza.In | Trecho autorizado e objetivo editorial | Rascunhos, fontes, métricas e preferências podem permanecer no JSON. |
 | Coyote Photos | Cópia autorizada da imagem necessária à edição | Rostos, placas, localização, reflexos e metadados podem identificar alguém. |
-| PharmaAI Governance | Trechos anonimizados de políticas e evidências | Remova segredos comerciais e nomes em anexos e citações. |
-| AnvisaLegis | Ato público ou recorte normativo sem dados pessoais | A origem integral pode acompanhar o JSON de transferência. |
+| PharmaAI Governance | Trechos anonimizados de políticas e evidências | Revise nomes, segredos comerciais e trechos integrais no JSON, no painel e nas planilhas. |
+| AnvisaLegis \| Auditoria | Ato público ou recorte normativo sem dados pessoais | O JSON de transferência pode incluir a fonte integral. Revise também matrizes, planilhas e painéis. |
 
 ## Antes da entrada
 

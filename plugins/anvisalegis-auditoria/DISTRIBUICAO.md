@@ -1,7 +1,15 @@
 # AnvisaLegis | Auditoria · Distribuição
 
-Baixe o ZIP individual na [página da versão](https://github.com/bcsouto/brunocsouto-chatgpt/releases/latest). Caso a página ainda não ofereça a edição 2.3.0, use a [construção local](https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/docs/INSTALACAO.md#construir-e-testar). Confira a soma SHA-256 e os [termos por componente](LICENSE) antes de instalar. A edição 2.3.0 usa MIT para o código e CC BY-NC-ND 4.0 para o conteúdo autoral. O pacote completo pode ser utilizado sem custo para fins não comerciais, respeitadas as licenças.
+## Instalação
 
-Consulte a [política de privacidade](PRIVACY.md). A importação depende da disponibilidade de plugins no seu cliente. O arquivo não exige autorização para a conta do GitHub. Se o aplicativo indicar que substituirá uma instalação, confira a versão de destino antes de confirmar.
+Procure `anvisalegis-auditoria-2.3.1.zip` nas [versões do catálogo](https://github.com/bcsouto/brunocsouto-chatgpt/releases). Baixe também o arquivo `SHA256SUMS.txt` da mesma edição e confira a soma antes de instalar. Se o pacote ainda não estiver disponível, siga o [guia de construção local](https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/docs/INSTALACAO.md#construir-e-testar).
 
-**Atribuição sugerida** · AnvisaLegis | Auditoria 2.3.0 · Bruno Corrêa Souto · [Fonte](https://github.com/bcsouto/brunocsouto-chatgpt/tree/main/plugins/anvisalegis-auditoria) · [MIT](LICENSES/MIT.txt) e [CC BY-NC-ND 4.0](LICENSES/CC-BY-NC-ND-4.0.txt).
+## Atualização
+
+Confira a origem e a versão da instalação existente antes de substituí-la. A importação do ZIP depende dos recursos da sua conta e dispensa conexão com o GitHub. Selecione **AnvisaLegis | Auditoria** e peça `/versao`. Para esta edição, o resultado esperado é **2.3.1**.
+
+## Uso e atribuição
+
+Consulte a [política de privacidade](PRIVACY.md) e os [termos por componente](LICENSE). A licença [MIT](LICENSES/MIT.txt) cobre o código. O conteúdo autoral segue a [CC BY-NC-ND 4.0](LICENSES/CC-BY-NC-ND-4.0.txt), que permite o compartilhamento sem alterações para fins não comerciais com atribuição.
+
+AnvisaLegis | Auditoria 2.3.1 · [Bruno Corrêa Souto](https://www.linkedin.com/in/brunocsouto) · [Código e documentação](https://github.com/bcsouto/brunocsouto-chatgpt/tree/main/plugins/anvisalegis-auditoria)

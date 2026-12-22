@@ -1,4 +1,4 @@
-# AnvisaLegis | Auditoria 2.3.0
+# AnvisaLegis | Auditoria 2.3.1
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 

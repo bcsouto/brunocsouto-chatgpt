@@ -75,20 +75,28 @@ class Convivencia(unittest.TestCase):
             nomes.append(path.parent.name.casefold())
             self.assertFalse(read(path.parent/'agents/openai.yaml')['policy']['allow_implicit_invocation'])
             self.assertIn('Só por seleção explícita',path.read_text('utf8'))
-        self.assertEqual(len(nomes),34)
+        self.assertEqual(len(nomes),33)
         self.assertEqual(len(set(nomes)),len(nomes))
 
-    def test_editor(self):
-        editor=next((self.apps/'otimiza-in').rglob('editorial_helper.py'))
-        for indice,txt in enumerate([TEXTO,'Caso B sem instruções']):
-            f=self.work/('post'+str(indice)+'.txt')
-            f.write_bytes(txt.encode())
-            antes=resumo(self.work)
-            out=self.executar(editor,'count',f)
-            self.assertNotIn(MARCADOR.encode(),out)
-            self.assertEqual(json.loads(out)['sha256_utf8'],hashlib.sha256(txt.encode()).hexdigest())
-            self.assertEqual(antes,resumo(self.work))
-        self.executar(editor,'validate-state',f,aceita=False)
+    def test_distribuicao_publica(self):
+        permitidos={'coyote-photos','pharmaai-governance','anvisalegis-auditoria'}
+        self.assertEqual(set(EXPECTED),permitidos)
+        self.assertEqual({p.name for p in self.apps.iterdir()},permitidos)
+        pacotes=set()
+        for slug in permitidos:
+            base=self.apps/slug
+            info=read(base/'plugin.json')
+            versao=info['version']
+            pacotes.add(f'{slug}-{versao}.zip')
+            self.assertIn(versao,(base/'README.md').read_text('utf8').splitlines()[0])
+            self.assertIn(f'{slug}-{versao}.zip',(base/'DISTRIBUICAO.md').read_text('utf8'))
+            self.assertIn(info['description'],(base/'README.md').read_text('utf8'))
+            for menu in base.glob('skills/*/references/MENU.md'):
+                self.assertIn(versao,menu.read_text('utf8').splitlines()[0])
+            for doc in base.rglob('*.md'):
+                self.assertNotRegex(doc.read_text('utf8').casefold(),r'otimiza[.-]in\b')
+        self.assertEqual({p.name for p in OUT.iterdir()},pacotes|{'SHA256SUMS.txt'})
+        self.assertEqual({s.split('  ',1)[1] for s in (OUT/'SHA256SUMS.txt').read_text('ascii').splitlines()},pacotes)
 
     def test_governanca(self):
         legis=next((self.apps/'anvisalegis-auditoria').rglob('bridge.py'))

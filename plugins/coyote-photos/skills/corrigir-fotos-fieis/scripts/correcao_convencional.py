@@ -25,7 +25,7 @@ from textura import regional_texture
 from iluminacao import balance_subjects
 from avaliacao_regional import evaluate
 from auditoria_processamento import audit
-VERSION = "0.8.0"
+VERSION = "0.8.1"
 LIMITS = {
     "conservador": {"exposure": (-1, 1), "contrast": (.9, 1.15),
         "saturation": (.9, 1.1), "gain": (.9, 1.1), "curve": (-.15, .15),

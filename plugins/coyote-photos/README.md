@@ -1,20 +1,35 @@
-# Coyote Photos 0.8.0
+# Coyote Photos 0.8.1
 
-## Luz seletiva e seleção regional
+Corrija a iluminação por região, proteja rostos e compare versões da foto antes de exportar uma cópia.
 
-Escolha Coyote Photos e peça /contraluz para clarear o assunto com o fundo preservado. O [guia de contraluz](skills/corrigir-fotos-fieis/references/contraluz.md) explica as áreas, as restrições e os testes. Os 15 comandos do processador são complementados por /menu e /versao na conversa. A escolha automática exige revisão visual.
+**8 habilidades** · [Instalação e atualização](DISTRIBUICAO.md) · [Histórico](CHANGELOG.md)
 
-O [fluxo de edição](skills/corrigir-fotos-fieis/SKILL.md) recebe uma fotografia, identifica o problema, delimita as áreas protegidas e produz uma cópia PNG e uma comparação. O original é preservado. Use as instruções abaixo como exemplos de pedidos.
+## Como começar
 
-- “Melhore esta foto de grupo com mais definição, mantendo as feições.” Usa tratamento avançado com detalhes limitados nos rostos.
-- “Não altere os rostos. Corrija a iluminação do restante.” Exige conferência das regiões marcadas contra o original decodificado.
-- “Use o modo híbrido para remover o risco no canto da foto.” Solicita candidato do editor de imagens e composição limitada ao risco.
-- “Compare estas versões sem favorecer o aplicativo que produziu cada uma.” Permite avaliação por letras e consulta posterior da chave.
-- “Amplie a versão aprovada para 3840 pixels no lado maior.” Produz uma cópia reamostrada com indicação de dimensões e método.
+Envie uma cópia autorizada da foto. Indique o que deseja melhorar e quais áreas devem permanecer intactas. Selecione **Coyote Photos** e use `/menu` para consultar os atalhos ou `/versao` para conferir a versão. Você também pode escrever o pedido em linguagem natural.
 
-## Implementação
+> /contraluz Clareie o assunto sem alterar o fundo nem clarear o cabelo. Mostre o antes e o depois.
 
-Python e Pillow executam a correção convencional em arquivos estáticos compatíveis. Sem serviço externo obrigatório. O programa não reconhece pessoas, não embute redes neurais e não envia fotos pela rede. O agente delimita as áreas por inspeção. As variantes com IA dependem de um editor disponível e de acesso ao candidato. Elementos reconstruídos são inferências.
+## Funcionalidades
+
+Use os [15 atalhos de edição e análise](skills/corrigir-fotos-fieis/references/comandos.md) conforme o objetivo. O [fluxo principal](skills/corrigir-fotos-fieis/SKILL.md) orienta a escolha das regiões e a comparação com o original.
+
+| Objetivo | Atalhos | O que conferir |
+|---|---|---|
+| Examinar a imagem ou o relatório | `/diagnostico`, `/debug` | Defeito dominante, regiões afetadas e ajustes efetivos. |
+| Escolher a intensidade | `/auto`, `/natural`, `/avancado`, `/maximo` | Ganho de definição sem halos, ruído excessivo ou perda de textura. |
+| Corrigir a iluminação | `/contraluz`, `/noturna` | Assunto, fundo, reflexos e [áreas excluídas](skills/corrigir-fotos-fieis/references/contraluz.md). |
+| Proteger pessoas | `/fiel`, `/retrato`, `/grupo` | Feições, tom da pele e limites de cada rosto. |
+| Restaurar danos | `/hibrido`, `/reconstruir` | Autorização, área de intervenção e detalhes inferidos. |
+| Selecionar e ampliar | `/comparar`, `/ampliar` | [Comparação das versões](skills/corrigir-fotos-fieis/references/selecao.md), dimensões e finalidade da cópia. |
+
+## Resultados e limites
+
+Confira a imagem em PNG, a comparação e o relatório de ajustes. Revise rostos, cabelo, textura da pele e fundo na escala original. Entre os seis níveis de proteção, F0 preserva os pixels das regiões marcadas na imagem decodificada. O modo geral usa F2+ convencional. A edição facial com IA exige autorização expressa. A edição convencional usa Python e Pillow para JPEG, PNG e WebP estáticos compatíveis. A restauração generativa depende de editor disponível e autorização. A reconstrução pode introduzir detalhes que não estavam visíveis no original.
+
+## Estrutura e validação
+
+Os scripts locais preservam o original e não identificam pessoas. A seleção automática exige revisão visual.
 
 - [Perfis e modalidades](skills/corrigir-fotos-fieis/references/modos.md)
 - [Parâmetros do processador](skills/corrigir-fotos-fieis/references/processador.md)
@@ -25,24 +40,10 @@ Python e Pillow executam a correção convencional em arquivos estáticos compat
 
 Os testes do código usam dados sintéticos. A revisão visual e o teste do editor no ambiente de destino são etapas separadas. Não inclua fotos de clientes, relatórios de sessão ou dados pessoais no pacote.
 
-## Versão 0.7.0
-
-Consulte os [15 comandos](skills/corrigir-fotos-fieis/references/comandos.md) e a [seleção de versões](skills/corrigir-fotos-fieis/references/selecao.md). O padrão de melhoria geral é F2+ convencional. F2G requer autorização facial explícita. O fluxo prioritário compara melhorias com a fonte e registra os motivos para inativar filtros. A seleção automática é uma recomendação sujeita à revisão visual.
-
-## Autoria
-
-Autor: Bruno Corrêa Souto  
-Site/Página: [www.linkedin.com/in/brunocsouto](https://www.linkedin.com/in/brunocsouto)
-
+Execute `python -B scripts/test_detalhes.py` e `python -B -m unittest discover -s tests` em `skills/corrigir-fotos-fieis` com Pillow disponível.
 
 ## Privacidade e uso seguro
 
-Selecione o plugin explicitamente. Use dados fictícios ou previamente anonimizados. Trabalhe somente com fotos autorizadas. Remova EXIF, GPS e comentários nas cópias de distribuição. Antes de usar um editor externo, confirme a finalidade e o destino da imagem. Não identifique pessoas, infira atributos sensíveis nem crie um banco biométrico.
+Use dados fictícios ou previamente anonimizados. Trabalhe somente com fotos autorizadas. Remova EXIF, GPS e comentários nas cópias de distribuição. Antes de usar um editor externo, confirme a finalidade e o destino da imagem. Não identifique pessoas, infira atributos sensíveis nem crie um banco biométrico.
 
-Consulte [condições da distribuição](DISTRIBUICAO.md).
-
-## Edição do catálogo
-
-**Bruno Corrêa Souto** · [LinkedIn](https://www.linkedin.com/in/brunocsouto) · [Licenças](LICENSE) · [Privacidade](PRIVACY.md)
-
-Selecione Coyote Photos pelo nome antes de usar um atalho. Use uma cópia anonimizada dos dados. Revise os resultados antes de compartilhar. A instalação não inclui conexão com o GitHub nem autorização para publicar.
+[Bruno Corrêa Souto](https://www.linkedin.com/in/brunocsouto) · [Licenças](LICENSE) · [Privacidade](PRIVACY.md) · [Distribuição](DISTRIBUICAO.md)
