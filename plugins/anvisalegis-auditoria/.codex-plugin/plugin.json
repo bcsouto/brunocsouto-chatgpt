@@ -1,8 +1,8 @@
 {
   "interface": {
     "displayName": "AnvisaLegis | Auditoria",
-    "shortDescription": "Auditoria de normas da Anvisa",
-    "longDescription": "O AnvisaLegis | Auditoria ajuda a verificar qual redação de uma norma se aplicava na data de interesse. É um plugin independente, sem vínculo oficial com a Anvisa.\n\nPara começar, informe o tipo, o número e o ano do ato, a data de referência e a sua pergunta. Peça uma pesquisa em fontes oficiais ou anexe os documentos e solicite uma análise restrita a eles. Use /menu para ver os atalhos e /versao para conferir a versão.\n\nAudite artigo por artigo, incluindo anexos, tabelas e notas. Extraia obrigações, vedações, exceções, sanções e prazos. Compare versões, reconstrua alterações, suspensões e revogações e identifique remissões inconsistentes. A matriz de compliance registra quais dispositivos foram examinados e quais pontos continuam pendentes.\n\nUse /exportar para obter relatórios, planilhas ou JSON. As verificações de estrutura e coerência dependem dos recursos da conversa, assim como a pesquisa externa e a leitura de arquivos. Para continuar no PharmaAI Governance, peça /transferir e anexe o registro à outra conversa. O envio é manual.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto\n\nAudite controlados, retenção e escrituração por evento. Diferencie SNCR e SNGPC, confira transições, listas e adendos e investigue o enquadramento de software como dispositivo médico. Os roteiros indicam o que verificar na fonte oficial vigente.\n\nInclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência.\n\nUse /indicadores e /dashboard para comparar rodadas, identificar lacunas e gerar painéis locais. A planilha opcional depende das bibliotecas disponíveis. Pratique com a organização fictícia Horizonte.",
+    "shortDescription": "Auditoria de atos da Anvisa",
+    "longDescription": "Consulte atos da Anvisa, reconstrua a redação aplicável em uma data e organize requisitos e prazos por dispositivo.\n\nInforme tipo, número e ano do ato, data de referência e pergunta. Escolha entre pesquisa em fontes oficiais e análise restrita aos documentos anexados.\n\nUse /vigencia para verificar alterações, suspensões e revogações. Com /integral, audite o ato artigo por artigo e examine dispositivos, anexos, listas, remissões e prazos. Use /comparar para distinguir mudanças de redação de mudanças nas obrigações.\n\nGere uma matriz com requisitos, destinatários, evidências e lacunas. Use /indicadores e /dashboard para comparar rodadas. Use /exportar para gerar o relatório e /transferir para preparar o registro JSON para revisão manual no PharmaAI Governance.\n\nO AnvisaLegis é independente e não tem vínculo oficial com a Anvisa. Confirme as conclusões nas fontes vigentes na data de referência. A consulta externa, a leitura de anexos e a exportação de planilhas dependem do ambiente.\n\nSelecione o plugin e use /menu para consultar os atalhos ou /versao para conferir a edição instalada.",
     "developerName": "Bruno Corrêa Souto",
     "category": "Healthcare",
     "capabilities": [
@@ -28,13 +28,13 @@
         "countries": [
           "BR"
         ],
-        "release_notes": "Indicadores, comparação de rodadas, painel local e exportação XLSX opcional. Preserva a seleção explícita e a ponte de evidências."
+        "release_notes": "Organiza as orientações sobre vigência, auditoria, matrizes e transferência manual de evidências. Mantém os formatos de intercâmbio."
       }
     }
   },
   "name": "anvisalegis-auditoria",
-  "version": "2.3.0",
-  "description": "Consulte atos da Anvisa, reconstrua a redação aplicável e audite documentos artigo por artigo. Plugin independente, sem vínculo oficial com a Anvisa.",
+  "version": "2.3.1",
+  "description": "Consulte atos da Anvisa, reconstrua a redação aplicável em uma data e organize requisitos e prazos por dispositivo.",
   "author": {
     "name": "Bruno Corrêa Souto",
     "url": "https://www.linkedin.com/in/brunocsouto"

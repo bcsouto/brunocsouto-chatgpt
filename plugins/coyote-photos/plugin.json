@@ -4,7 +4,7 @@
     "name": "Bruno Corrêa Souto",
     "url": "https://www.linkedin.com/in/brunocsouto"
   },
-  "description": "Corrija luz, cor e nitidez, proteja rostos e compare versões. Restaure fotos antigas, prepare cópias para impressão e confira o relatório de ajustes.",
+  "description": "Corrija a iluminação por região, proteja rostos e compare versões da foto antes de exportar uma cópia.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -25,8 +25,8 @@
         "developerName": "Bruno Corrêa Souto",
         "displayName": "Coyote Photos",
         "logo": "./assets/CPicone.png",
-        "longDescription": "Envie uma foto e diga o que quer melhorar. O Coyote Photos cria uma cópia e mostra o antes e depois. Use /maximo para comparar versões e escolher a melhor, com prioridade para as pessoas.\n\nEscolha a intensidade conservadora, equilibrada ou intensa. Ajuste luz, cor, contraste e nitidez por região. Reduza ruído, marcas de compressão JPEG e desfoque leve em selfies, grupos, cenas noturnas e fotos antigas.\n\nEscolha entre seis níveis de proteção facial. F0 mantém os pixels das áreas marcadas. F1 ajusta luz e cor. F2 e F2+ realçam detalhes existentes. F2G refina a textura com IA e F3 permite reconstrução. A edição facial com IA exige autorização expressa.\n\nCom um editor compatível, repare danos e colorize fotos antigas. Compare resultados, consulte o relatório ou amplie para impressão. O processamento convencional usa Python e Pillow. Aceita JPEG, PNG e WebP estáticos compatíveis e exporta em PNG.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto\n\nUse /contraluz para clarear apenas as áreas marcadas, conferir o fundo e excluir regiões de cabelo. A seleção considera alertas de todas as regiões. Use /menu para consultar os atalhos.",
-        "shortDescription": "Restauração e edição de fotos",
+        "longDescription": "Corrija a iluminação por região, proteja rostos e compare versões da foto antes de exportar uma cópia.\n\nEnvie uma cópia autorizada da foto. Indique o que deseja melhorar e quais áreas devem permanecer intactas.\n\nUse /diagnostico para examinar a foto sem editá-la. Com /contraluz, delimite o assunto e as áreas excluídas. Use /maximo para comparar alternativas e /ampliar para preparar uma cópia para impressão.\n\nConfira a imagem em PNG, a comparação e o relatório de ajustes. Revise rostos, cabelo, textura da pele e fundo na escala original. Entre os seis níveis de proteção, F0 preserva os pixels das regiões marcadas na imagem decodificada.\n\nA edição convencional usa Python e Pillow para JPEG, PNG e WebP estáticos compatíveis. A restauração generativa depende de editor disponível e autorização. A reconstrução pode introduzir detalhes que não estavam visíveis no original.\n\nSelecione o plugin e use /menu para consultar os atalhos ou /versao para conferir a edição instalada.",
+        "shortDescription": "Edição e restauração de fotos",
         "websiteURL": "https://www.linkedin.com/in/brunocsouto",
         "privacyPolicyURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/PRIVACY.md",
         "termsOfServiceURL": "https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/plugins/coyote-photos/LICENSE"
@@ -35,7 +35,7 @@
         "countries": [
           "BR"
         ],
-        "release_notes": "Luz local, verificação de áreas excluídas, seleção por riscos regionais e testes sintéticos."
+        "release_notes": "Esclarece como usar luz seletiva, proteger áreas e conferir a imagem final. Mantém os modos de edição e os critérios de seleção."
       }
     }
   },
@@ -59,7 +59,7 @@
     "antes e depois"
   ],
   "name": "coyote-photos",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "homepage": "https://www.linkedin.com/in/brunocsouto",
   "license": "MIT AND CC-BY-NC-ND-4.0",
   "repository": "https://github.com/bcsouto/brunocsouto-chatgpt"

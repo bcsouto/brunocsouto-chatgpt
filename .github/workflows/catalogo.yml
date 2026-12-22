@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publicar:
-        description: Publicar os quatro ZIPs validados na versão catalogo-v1.4.0
+        description: Publicar os três ZIPs validados na versão catalogo-v1.5.0
         type: boolean
         default: false
         required: true
@@ -56,15 +56,30 @@ jobs:
       contents: write
       actions: read
     steps:
-      - name: Publicar no GitHub os quatro arquivos validados
+      - name: Publicar no GitHub os três arquivos validados
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
           gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" -n pacotes -D dist
           cd dist
-          test "$(find . -type f | wc -l)" -eq 5
-          test "$(grep -Ec '^[0-9a-f]{64}  [a-z0-9-]+-[0-9]+\.[0-9]+\.[0-9]+\.zip$' SHA256SUMS.txt)" -eq 4
-          test "$(wc -l < SHA256SUMS.txt)" -eq 4
+          test "$(find . -type f | wc -l)" -eq 4
+          test "$(grep -Ec '^[0-9a-f]{64}  [a-z0-9-]+-[0-9]+\.[0-9]+\.[0-9]+\.zip$' SHA256SUMS.txt)" -eq 3
+          test "$(wc -l < SHA256SUMS.txt)" -eq 3
           sha256sum --strict --check SHA256SUMS.txt
-          gh release create catalogo-v1.4.0 ./otimiza-in-0.24.0.zip ./coyote-photos-0.8.0.zip ./anvisalegis-auditoria-2.3.0.zip ./pharmaai-governance-2.3.0.zip SHA256SUMS.txt --target "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" --title "Plugins para ChatGPT e Codex · 1.4.0" --notes "Otimiza.In 0.24.0 compara alterações editoriais e informa a cobertura das métricas. Coyote Photos 0.8.0 oferece luz seletiva e proteção regional. PharmaAI Governance e AnvisaLegis Auditoria permanecem em 2.3.0. Baixe apenas o ZIP desejado. Confira SHA256SUMS.txt antes de instalar. Cada pacote inclui licenças e política de privacidade. Os arquivos de código-fonte contêm o catálogo completo."
+          for pacote in coyote-photos-0.8.1.zip pharmaai-governance-2.3.1.zip anvisalegis-auditoria-2.3.1.zip; do
+            test -f "$pacote"
+            grep -Fqx "$(sha256sum "$pacote")" SHA256SUMS.txt
+          done
+          gh release create catalogo-v1.5.0 ./coyote-photos-0.8.1.zip ./pharmaai-governance-2.3.1.zip ./anvisalegis-auditoria-2.3.1.zip SHA256SUMS.txt \
+            --target "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY" \
+            --title "Plugins para ChatGPT e Codex · 1.5.0" --notes "$(cat <<'NOTAS'
+          O catálogo público reúne três plugins e 33 habilidades. Esta edição revisa as descrições, os exemplos, os limites de uso e as instruções de instalação. As versões anteriores permanecem acessíveis no histórico.
+
+          - **Coyote Photos 0.8.1** — Corrija a iluminação por região, proteja rostos e compare versões da foto.
+          - **PharmaAI Governance 2.3.1** — Avalie riscos de IA, revise evidências e acompanhe indicadores de governança.
+          - **AnvisaLegis | Auditoria 2.3.1** — Reconstrua a vigência de atos da Anvisa, compare redações e organize requisitos por dispositivo.
+
+          Baixe o ZIP do plugin desejado e confira sua soma em `SHA256SUMS.txt`. Os dois arquivos de código-fonte contêm o catálogo completo. Consulte o [guia de instalação](https://github.com/bcsouto/brunocsouto-chatgpt/blob/catalogo-v1.5.0/docs/INSTALACAO.md) para verificar dependências, licenças e privacidade.
+          NOTAS
+          )"

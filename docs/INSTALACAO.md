@@ -1,17 +1,36 @@
-# Instalação e manutenção
+# Instalação e atualização
 
-## Editor e fotografia
+## Pacotes do catálogo 1.5.0
 
-O catálogo 1.4.0 contém `otimiza-in-0.24.0.zip` e `coyote-photos-0.8.0.zip` quando distribuído por ZIP. Confira os arquivos na [página de versões](https://github.com/bcsouto/brunocsouto-chatgpt/releases). Se ainda não estiverem publicados, use o catálogo da branch main ou siga [Construir e testar](#construir-e-testar). Confira /versao com cada plugin selecionado.
+| Plugin | Arquivo individual | Primeiro teste |
+|---|---|---|
+| [Coyote Photos](../plugins/coyote-photos) | `coyote-photos-0.8.1.zip` | Peça `/diagnostico` em uma paisagem autorizada e confira se o original foi preservado. |
+| [PharmaAI Governance](../plugins/pharmaai-governance) | `pharmaai-governance-2.3.1.zip` | Use `/riscos` para separar controles propostos e testados em um caso fictício. |
+| [AnvisaLegis \| Auditoria](../plugins/anvisalegis-auditoria) | `anvisalegis-auditoria-2.3.1.zip` | Use `/extrair` em um ato público e confira o fundamento de cada requisito. |
 
-- No Otimiza.In, compare “Pode revisar até 10/01” e “Deve revisar até 11/01” com /diferencas. Confira modalidade, prazo e necessidade de validação.
-- No Coyote Photos, use /contraluz com uma foto autorizada e o assunto indicado. Confira o resultado nas áreas excluídas e na escala nativa. Não envie fotos pessoais ao repositório.
+## Verificar o download
 
-## Análise 2.3.0
+1. Abra as [versões do GitHub](https://github.com/bcsouto/brunocsouto-chatgpt/releases) e localize a edição desejada. Os arquivos **Source code** contêm o catálogo inteiro. Se o ZIP individual da tabela ainda não estiver disponível, siga [Construir e testar](#construir-e-testar).
+2. Baixe o ZIP e `SHA256SUMS.txt` da mesma edição em uma pasta separada. No PowerShell, execute `Get-FileHash -Algorithm SHA256 .\*.zip` e compare o resultado com a linha do mesmo arquivo. No Linux com GNU coreutils, use `sha256sum --check --strict --ignore-missing SHA256SUMS.txt` e confirme um resultado `OK` para **cada** ZIP escolhido.
+3. Se faltar a linha correspondente ou a soma divergir, interrompa a instalação. Confira a origem e repita o download.
 
-Use a branch `main` do catálogo ou procure `pharmaai-governance-2.3.0.zip` e `anvisalegis-auditoria-2.3.0.zip` nas [versões do GitHub](https://github.com/bcsouto/brunocsouto-chatgpt/releases). Se os ZIPs da versão 2.3.0 ainda não estiverem disponíveis, siga [Construir e testar](#construir-e-testar) nesta revisão. Não use um ZIP anterior para testar os atalhos novos.
+## ChatGPT
 
-Selecione cada plugin e envie `/versao` e `/menu`. Confira 2.3.0, 13 módulos no PharmaAI Governance e 12 no AnvisaLegis. Peça `/indicadores Compare as rodadas fictícias de Horizonte.` A proporção de sistemas avaliados passa de 50% para 100%. O painel não cria agendamentos.
+Na área de plugins, escolha a opção de enviar um ZIP, se disponível. Selecione o arquivo individual sem descompactá-lo e confira a conta ou o espaço de destino. Para atualizar uma cópia pessoal, abra o plugin existente e use a opção de edição ou atualização disponível na conta. Preserve uma cópia do que personalizou antes de substituir arquivos. Uma importação por ZIP não recebe atualizações automáticas do GitHub.
+
+Selecione o plugin, peça `/versao` e `/menu` e compare o resultado com o pacote escolhido. Os [recursos do ChatGPT](https://help.openai.com/pt-br/articles/20001256-plugins-in-chatgpt) variam conforme plano, cliente e permissões.
+
+## Importação administrada do GitHub
+
+Na gestão de plugins do espaço, informe `https://github.com/bcsouto/brunocsouto-chatgpt`, deixe o caminho vazio e escolha `main` quando solicitado. Confira os três nomes do [manifesto](../.agents/plugins/marketplace.json) e as permissões antes de importar. Use a sincronização manual para antecipar a próxima verificação. Retirar um item do catálogo não exclui uma cópia já importada no espaço. Consulte a [documentação da OpenAI](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github).
+
+## Codex
+
+Siga os [comandos de instalação](../README.md#como-instalar). Confira a sintaxe da versão local com `codex plugin --help` e `codex plugin marketplace --help`. Em clientes compatíveis, consulte o catálogo com `codex plugin list -m brunocsouto-chatgpt` e atualize a origem com `codex plugin marketplace upgrade brunocsouto-chatgpt`. Confira a versão efetivamente instalada após a atualização.
+
+## Exercício Horizonte
+
+Selecione PharmaAI Governance ou AnvisaLegis e peça `/indicadores Compare as duas rodadas fictícias de Horizonte.` Confira se a proporção de sistemas avaliados passa de 50% para 100%. Com `/dashboard`, examine as bases de cálculo e os itens indeterminados. Nenhum agendamento é criado.
 
 Para executar localmente, entre em `plugins/pharmaai-governance/skills/relatar-governanca` ou `plugins/anvisalegis-auditoria/skills/exportar-auditoria`. Use uma pasta nova fora do catálogo como destino.
 
@@ -19,30 +38,9 @@ Para executar localmente, entre em `plugins/pharmaai-governance/skills/relatar-g
 python -B scripts/analytics.py assets/rodada-1.json assets/rodada-2.json --saida ../../../../ensaio-horizonte
 ```
 
-A execução básica usa a biblioteca padrão. Para `--xlsx` use XlsxWriter e openpyxl. Para `--reconciliar` use pandas. As dependências da suíte completa estão em requirements.txt. Esses testes locais não comprovam a disponibilidade do executor na conta.
+A execução básica usa a biblioteca padrão. Para `--xlsx`, use XlsxWriter e openpyxl. Para `--reconciliar`, use pandas. As dependências da suíte completa estão em requirements.txt. Esses testes locais não comprovam a disponibilidade do executor na conta.
 
 Para uma triagem, anexe um registro fictício compatível e peça `/evidencias Confira o corte e liste as hipóteses pendentes do Ecossistema Regulatório.` O resultado deve separar prioridade e confirmação. Consulte o [procedimento](../plugins/pharmaai-governance/skills/auditar-evidencias/references/INTERCAMBIO.md) para validação local.
-
-## ChatGPT na web
-
-1. Baixe o ZIP do plugin na [página de versões](https://github.com/bcsouto/brunocsouto-chatgpt/releases). O arquivo de código-fonte do GitHub contém o catálogo inteiro e não serve como ZIP individual.
-2. Confira o nome e compare a soma com SHA256SUMS.txt. No PowerShell, use `Get-FileHash -Algorithm SHA256 .\*.zip`. No Linux, com os quatro arquivos e a lista juntos, use `sha256sum -c SHA256SUMS.txt`. A soma detecta alteração do arquivo. Verifique também a origem do download.
-3. Se o recurso de upload estiver disponível, abra Plugins no ChatGPT, selecione o envio de ZIP e escolha o arquivo individual. Confira o nome e a versão. O envio cria uma cópia na conta ou no espaço escolhido. Uma cópia pessoal não acompanha automaticamente as atualizações do repositório.
-4. Para atualizar, selecione o plugin existente e a opção de atualização por ZIP quando disponível. Confira o destino antes de confirmar. Evite substituir um plugin pessoal de mesmo identificador sem uma cópia de segurança.
-
-Consulte os [recursos e limites no ChatGPT](https://help.openai.com/pt-br/articles/20001256-plugins-in-chatgpt). Alguns recursos variam por plano, plataforma e permissão do espaço.
-
-## Importação administrada do GitHub
-
-Na gestão de plugins, use a importação de marketplace do GitHub. Informe apenas a URL do repositório, deixe Path vazio e selecione a branch main, quando solicitado. O catálogo usa `.agents/plugins/marketplace.json`. O administrador controla instalação e autenticação. A [documentação de sincronização](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github) descreve a sincronização diária, a atualização manual e a gestão de permissões. Não exclua a origem para tentar atualizá-la.
-
-## Codex
-
-Veja os [comandos de instalação](../README.md#como-adicionar). Use `codex plugin list -m brunocsouto-chatgpt` para conferir versões e `codex plugin marketplace upgrade brunocsouto-chatgpt` para atualizar a origem. Para remover uma cópia instalada por esse catálogo, use por exemplo `codex plugin remove otimiza-in@brunocsouto-chatgpt`. Confira a origem antes de remover.
-
-## Primeiro teste
-
-Escolha o plugin nominalmente. Para Otimiza.In, peça a revisão de um post fictício. Para Coyote Photos, compare cópias de uma paisagem autorizada. Para PharmaAI Governance, avalie uma política fictícia. Para AnvisaLegis, extraia prazos de um trecho público. Use uma conversa por caso e revise os dados da saída. Não envie informações de pacientes, credenciais, documentos de identidade ou anexos privados.
 
 ## Construir e testar
 
@@ -58,4 +56,9 @@ python -B tools/test_convivencia.py
 python -B tools/testar.py
 ```
 
-A pasta dist recebe os quatro ZIPs e SHA256SUMS.txt. Use uma pasta de saída nova para cada versão. A automação não publica no diretório da OpenAI.
+A pasta `dist` recebe os três ZIPs e `SHA256SUMS.txt`. Use uma pasta de saída nova para cada versão. A automação não publica no diretório da OpenAI.
+
+
+## Publicação pelo mantenedor
+
+Confira se os nomes da tabela coincidem com os manifestos, o fluxo de publicação e as somas. Após a validação da branch `main`, abra [Validação do catálogo](https://github.com/bcsouto/brunocsouto-chatgpt/actions/workflows/catalogo.yml) e confira a versão de destino antes de marcar a publicação manual. A opção desmarcada executa apenas os testes. Use uma nova tag para cada edição e mantenha os arquivos das anteriores.

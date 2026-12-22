@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 import argparse, json, re, ast, sys, struct
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'dist'
-EXPECTED={'otimiza-in':1,'coyote-photos':8,'pharmaai-governance':13,'anvisalegis-auditoria':12}
+EXPECTED={'coyote-photos':8,'pharmaai-governance':13,'anvisalegis-auditoria':12}
 SUFFIX={'.md','.txt','.py','.json','.yaml','.svg','.png'}
 BAD=[
 r'-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----',r'\b(?:gh[pousr]_|github_pat_|sk-(?:proj-)?)[A-Za-z0-9_-]{16,}',
@@ -125,6 +125,7 @@ def inspect_all():
         for obj in (a,b,ext):
             insist(not set(obj)&{'apps','hooks','mcpServers','mcp','servers','onboarding'},'Componente privilegiado')
         insist(b.get('skills','').rstrip('/')=='./skills','Caminho de habilidades')
+        insist(a['description']==b['description'] and a['description'].strip(),'Descrição divergente')
         insist(ui==b['interface'] and ui['category']==row['category'],'Interface divergente')
         insist(ui['websiteURL']==a['homepage']==a['author']['url'] and len(ui['shortDescription'])<=30 and len(ui['longDescription'])<=4000,'Página')
         repo='https://github.com/bcsouto/brunocsouto-chatgpt'

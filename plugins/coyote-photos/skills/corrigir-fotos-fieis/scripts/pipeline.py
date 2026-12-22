@@ -1,4 +1,4 @@
-"""Coyote Photos 0.8.0. Plan, run and review native candidates from one source."""
+"""Coyote Photos 0.8.1. Plan, run and review native candidates from one source."""
 from pathlib import Path
 import sys,json,argparse,subprocess
 from ampliacao_inteligente import recommend

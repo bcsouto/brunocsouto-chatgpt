@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pharmaai-governance",
-  "version": "2.3.0",
-  "description": "Avalie riscos e impactos de IA, confira evidências e compare normas, políticas e controles em saúde e outros setores.",
+  "version": "2.3.1",
+  "description": "Avalie riscos de IA, examine evidências e acompanhe indicadores de governança no setor farmacêutico e em outras áreas.",
   "author": {
     "name": "Bruno Corrêa Souto",
     "url": "https://www.linkedin.com/in/brunocsouto"
@@ -11,8 +11,8 @@
     "com.openai": {
       "interface": {
         "displayName": "PharmaAI Governance",
-        "shortDescription": "Governança de IA e compliance",
-        "longDescription": "O PharmaAI Governance apoia equipes de saúde, do setor farmacêutico e de outras áreas na avaliação de sistemas de IA, da seleção do fornecedor à desativação. Organize o inventário, revise contratos, identifique quem supervisiona cada decisão e examine impactos sobre pessoas, privacidade e segurança da informação. Diferencie o risco inicial do risco que permanece após testar os controles.\n\nPara começar, descreva o caso ou anexe um documento e indique a decisão que precisa tomar. Use /menu para ver os atalhos e /versao para conferir a versão. Com /perfil, defina setores, jurisdições e fontes para o caso.\n\nCompare normas nacionais e estrangeiras com políticas internas. Identifique lacunas, proponha ajustes e defina como verificar a correção. O GRC Radar consulta mudanças e prazos sob demanda. Alertas recorrentes exigem agendamento separado.\n\nAudite estudos, alegações comerciais e documentos técnicos. Gere relatórios e dossiês com fontes, limitações e ações propostas. Para reutilizar uma consulta, gere o registro com /transferir no AnvisaLegis e anexe-o aqui com /evidencias. A leitura de arquivos, a pesquisa externa e a validação automática de JSON dependem dos recursos da conversa.\n\nAutor: Bruno Corrêa Souto\nSite/Página: www.linkedin.com/in/brunocsouto\n\nAplique as 72 perguntas do perfil NIST AI RMF 1.0, examine o AI Act por finalidade e avalie evidências no ciclo de vida de medicamentos. Revise riscos de modelos de linguagem, integridade de dossiês e indicadores com supervisão humana.\n\nInclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência.\n\nUse /indicadores e /dashboard para comparar rodadas, identificar lacunas e gerar painéis locais. A planilha opcional depende das bibliotecas disponíveis. Pratique com a organização fictícia Horizonte.",
+        "shortDescription": "Governança e riscos de IA",
+        "longDescription": "Avalie riscos de IA, examine evidências e acompanhe indicadores de governança no setor farmacêutico e em outras áreas.\n\nDescreva o sistema de IA, a decisão em análise e o contexto de uso. Informe a jurisdição e a data de referência ou anexe documentos anonimizados.\n\nCom /perfil, defina o escopo do caso. Use /governanca para organizar o inventário de IA e aplicar o roteiro baseado no NIST AI RMF 1.0. Com /fornecedor e /riscos, examine contratos, impactos, supervisão e controles. Para revisar uma consulta, gere o JSON com /transferir no AnvisaLegis e anexe o arquivo ao PharmaAI Governance com /evidencias.\n\nGere uma matriz de riscos ou um relatório com fontes, limitações e ações propostas. Use /indicadores e /dashboard para comparar rodadas e conferir a cobertura dos dados. O exercício Horizonte usa uma organização fictícia.\n\nO GRC Radar opera sob demanda. Alertas recorrentes exigem agendamento separado. Confirme a aplicação das normas e a eficácia dos controles com evidências. A pesquisa, o processamento de dados e a exportação de planilhas dependem do ambiente.\n\nSelecione o plugin e use /menu para consultar os atalhos ou /versao para conferir a edição instalada.",
         "developerName": "Bruno Corrêa Souto",
         "category": "Business & Operations",
         "capabilities": [
@@ -37,7 +37,7 @@
         "countries": [
           "BR"
         ],
-        "release_notes": "Indicadores, comparação de rodadas, painel local e exportação XLSX opcional. Preserva a seleção explícita e a ponte de evidências."
+        "release_notes": "Organiza as orientações sobre riscos, fornecedores, evidências, indicadores e limites do Radar. Mantém os formatos de intercâmbio."
       },
       "review": {
         "commerce": false

@@ -10,7 +10,7 @@ Escolha a entrega pelo pedido, proporcional à tarefa:
 
 A matriz sugere: Afirmação | Estado | Fonte/localizador | Limitação | Ação. Use IDs quando ajudarem a reutilizar dados; não force tabela extensa em pergunta simples. Apresente somente referências realmente utilizadas e diferencie original consultado de atribuição por fonte intermediária.
 
-Material para Otimiza.In, e-book ou apresentação mantém contexto, público, afirmações sustentadas, condicionantes, datas, fontes e afirmações que não podem ser feitas. O destinatário recebe o conteúdo pelo usuário ou por ação explicitamente autorizada; não presuma integração automática.
+Material para revisão editorial, e-book ou apresentação mantém contexto, público, afirmações sustentadas, condicionantes, datas, fontes e afirmações que não podem ser feitas. O destinatário recebe o conteúdo pelo usuário ou por ação explicitamente autorizada; não presuma integração automática.
 
 O resumo não pode elevar suporte parcial a fato categórico nem retirar condição que altera o resultado. Recomendações ficam separadas do fato documental. Não publique nem envie o dossiê como consequência automática da criação.
 

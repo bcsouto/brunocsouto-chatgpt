@@ -1,4 +1,4 @@
-# Indicadores, análise comparativa e painéis · 2.3.0
+# Indicadores, análise comparativa e painéis · 2.3.1
 
 Use esta referência apenas para pedidos analíticos. Execute no diretório desta habilidade. O painel é uma visão derivada. Preserve o original e os contratos nativos. Nunca promova triagem, proposta ou exemplo a evidência de operação.
 

@@ -1,6 +1,4 @@
-# PharmaAI Governance 2.3.0
-
-Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
+## Funcionalidades · PharmaAI Governance 2.3.1
 
 - /radar — **GRC Radar**. Consulte mudanças regulatórias, prazos e impactos por período e autoridade.
 - /norma — **Inteligência regulatória**. Verifique quais normas e orientações se aplicam ao caso em cada jurisdição.
@@ -26,11 +24,11 @@ Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidê
 
 ## Análise de dados sob demanda
 
-- /indicadores — calcular taxas, bases, exclusões e lacunas.
-- /dashboard — filtrar rodadas e conferir séries em painel local.
-- /analise — reconciliar dados e explicar variações.
-- /exportar — gerar planilhas, JSON e CSV analíticos.
-- /inventario — estruturar o inventário de IA com /governanca.
-- /matriz — consolidar riscos e controles com /riscos.
+- /indicadores — Calcule taxas, bases, exclusões e lacunas.
+- /dashboard — Filtre rodadas e confira séries em painel local.
+- /analise — Reconcilie dados e explique variações.
+- /exportar — Gere planilhas, JSON e CSV analíticos.
+- /inventario — Estruture o inventário de IA com /governanca.
+- /matriz — Consolide riscos e controles com /riscos.
 
 Use estes atalhos com /relatorio. Anexe as rodadas e identifique o corte. Peça o exercício fictício Horizonte para praticar. Painéis e indicadores utilizam dados fornecidos ou validados. Nenhuma rotina recorrente é criada.

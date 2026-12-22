@@ -1,4 +1,4 @@
-# Processador convencional 0.8.0
+# Processador convencional 0.8.1
 
 Use [correcao_convencional.py](../scripts/correcao_convencional.py) com Python e Pillow disponíveis na sessão. Não requer NumPy, OpenCV, conta de serviço externo, chave de API ou computador pessoal ligado. Não é uma ferramenta MCP e não cria um ambiente de código onde ele não exista.
 

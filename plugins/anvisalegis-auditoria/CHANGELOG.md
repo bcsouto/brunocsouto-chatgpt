@@ -1,3 +1,8 @@
+# 2.3.1 · 22/12/2026
+
+- Organiza as orientações sobre vigência, auditoria, matrizes e transferência manual de evidências. Mantém os formatos de intercâmbio.
+- Atualiza a apresentação, a política de privacidade e as instruções do pacote público.
+
 # 2.3.0 · 21/12/2026
 
 - Indicadores por corte, painel local, série do Radar, matriz e exportação de dados com verificação opcional. Inclui exercício fictício e testes de paridade. Mantém as rotas e os contratos anteriores.

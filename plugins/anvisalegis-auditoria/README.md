@@ -1,6 +1,16 @@
-# AnvisaLegis | Auditoria 2.3.0
+# AnvisaLegis | Auditoria 2.3.1
 
-Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
+Consulte atos da Anvisa, reconstrua a redação aplicável em uma data e organize requisitos e prazos por dispositivo.
+
+**12 habilidades** · [Instalação e atualização](DISTRIBUICAO.md) · [Histórico](CHANGELOG.md)
+
+## Como começar
+
+Informe tipo, número e ano do ato, data de referência e pergunta. Escolha entre pesquisa em fontes oficiais e análise restrita aos documentos anexados. Selecione **AnvisaLegis | Auditoria** e use `/menu` para consultar os atalhos ou `/versao` para conferir a versão. Você também pode escrever o pedido em linguagem natural.
+
+> /vigencia Reconstrua a redação deste artigo na data indicada. Cite os atos que o alteraram e destaque as fontes pendentes.
+
+## Funcionalidades · AnvisaLegis | Auditoria 2.3.1
 
 - /integral — **Auditoria integral**. Examine cada dispositivo e registre a cobertura da norma e dos anexos.
 - /comparar — **Comparação normativa**. Compare redações e diferencie renumerações de mudanças nos requisitos.
@@ -25,20 +35,16 @@ Em /integridade, confira um arquivo da base 2.0.0 e identifique lacunas de evid�
 
 ## Análise de dados sob demanda
 
-- /indicadores — calcular taxas, bases, exclusões e lacunas.
-- /dashboard — filtrar rodadas e conferir séries em painel local.
+- /indicadores — Calcule taxas, bases, exclusões e lacunas.
+- /dashboard — Filtre rodadas e confira séries em painel local.
 
 Use estes atalhos com /exportar. Anexe as rodadas e identifique o corte. Peça o exercício fictício Horizonte para praticar. Painéis e indicadores utilizam dados fornecidos ou validados. Nenhuma rotina recorrente é criada.
 
-## Como começar
+## Resultados e limites
 
-O AnvisaLegis | Auditoria ajuda a verificar qual redação de uma norma se aplicava na data de interesse. É um plugin independente, sem vínculo oficial com a Anvisa.
+Gere uma matriz com requisitos, destinatários, evidências e lacunas. Use /indicadores e /dashboard para comparar rodadas. Com /transferir, prepare o registro para revisão manual no PharmaAI Governance. O plugin é independente e não tem vínculo oficial com a Anvisa. Confirme as conclusões nas fontes vigentes na data de referência. A consulta externa, a leitura de anexos e a exportação de planilhas dependem do ambiente.
 
-Para começar, informe o tipo, o número e o ano do ato, a data de referência e a sua pergunta. Peça uma pesquisa em fontes oficiais ou anexe os documentos e solicite uma análise restrita a eles. Use /menu para ver os atalhos e /versao para conferir a versão.
-
-Audite artigo por artigo, incluindo anexos, tabelas e notas. Extraia obrigações, vedações, exceções, sanções e prazos. Compare versões, reconstrua alterações, suspensões e revogações e identifique remissões inconsistentes. A matriz de compliance registra quais dispositivos foram examinados e quais pontos continuam pendentes.
-
-Use /exportar para obter relatórios, planilhas ou JSON. As verificações de estrutura e coerência dependem dos recursos da conversa, assim como a pesquisa externa e a leitura de arquivos. Para continuar no PharmaAI Governance, peça /transferir e anexe o registro à outra conversa. O envio é manual.
+Consulte o [guia de indicadores e o exercício Horizonte](skills/exportar-auditoria/references/ANALISE.md). O painel HTML é local. A exportação XLSX requer XlsxWriter e openpyxl. A reconciliação opcional usa pandas.
 
 ## Exemplos para iniciar uma conversa
 
@@ -48,49 +54,31 @@ Use /exportar para obter relatórios, planilhas ou JSON. As verificações de es
 
 ## Exemplos por habilidade
 
-- /integral — Audite somente o documento anexo e indique os dispositivos que ficaram sem análise.
-- /comparar — Compare as duas versões e mostre o que mudou para os destinatários da norma.
-- /anexos — Confira se a substância consta da lista e examine as exceções dos adendos anexos.
-- /prazos — Identifique os prazos de transição e indique o que falta para calcular cada vencimento.
-- /consulta — Localize o texto oficial da RDC nº 1.000/2025 e indique a fonte de cada conclusão.
-- /exportar — Exporte a matriz em JSON, confira os vínculos e informe quais testes foram realizados.
-- /extrair — Extraia os deveres e as dispensas desta norma e cite os trechos que os fundamentam.
-- /relacoes — Confira as remissões deste ato e sinalize referências a dispositivos ausentes.
-- /matriz — Monte uma matriz de requisitos aplicáveis à farmácia e separe as propostas de controle.
-- /vigencia — Mostre a redação deste artigo antes e depois da alteração e indique quando passou a valer.
-- /transferir — Prepare esta consulta para o PharmaAI e preserve as fontes, os trechos e as pendências.
-- /integridade — Verifique a integridade dos arquivos e identifique falhas que possam mudar a conclusão.
+- `/integral` — Audite somente o documento anexo e indique os dispositivos que ficaram sem análise.
+- `/comparar` — Compare as duas versões e mostre o que mudou para os destinatários da norma.
+- `/anexos` — Confira se a substância consta da lista e examine as exceções dos adendos anexos.
+- `/prazos` — Identifique os prazos de transição e indique o que falta para calcular cada vencimento.
+- `/consulta` — Localize o texto oficial da RDC nº 1.000/2025 e indique a fonte de cada conclusão.
+- `/exportar` — Exporte a matriz em JSON, confira os vínculos e informe quais testes foram realizados.
+- `/extrair` — Extraia os deveres e as dispensas desta norma e cite os trechos que os fundamentam.
+- `/relacoes` — Confira as remissões deste ato e sinalize referências a dispositivos ausentes.
+- `/matriz` — Monte uma matriz de requisitos aplicáveis à farmácia e separe as propostas de controle.
+- `/vigencia` — Mostre a redação deste artigo antes e depois da alteração e indique quando passou a valer.
+- `/transferir` — Prepare esta consulta para o PharmaAI e preserve as fontes, os trechos e as pendências.
+- `/integridade` — Verifique a integridade dos arquivos e identifique falhas que possam mudar a conclusão.
 
 ## Estrutura e validação
 
-O manifesto portátil e o manifesto de compatibilidade mantêm a mesma identidade e apresentação. Cada módulo tem instruções e recursos locais. Os atalhos são pedidos em linguagem natural após selecionar o plugin. Não criam comandos globais. Acesso à web, leitura de anexos, geração de arquivos e execução dependem do ambiente. Não há servidor próprio, vigilância automática, envio externo ou memória garantida.
+Execute `python -B -m unittest discover -s tests` na raiz deste pacote. Para testar o comportamento em conversa, use [os casos de avaliação](evals/rotas.json). Confira a seleção explícita, a resposta a dados ausentes e os limites de cada pedido. Registre a versão, o resultado e os desvios. A suíte automatizada não valida o mérito de uma conclusão regulatória.
 
-As referências técnicas consultadas em 13/12/2026 foram [Package your plugin](https://developers.openai.com/plugins/build/plugins), [Build skills](https://developers.openai.com/plugins/build/skills) e [Plugins no ChatGPT](https://help.openai.com/pt-br/articles/20001256-plugins-in-chatgpt).
-
-Execute `python -B -m unittest discover -s tests` na raiz do pacote. Para avaliar o comportamento em chat novo, use evals/rotas.json. Em cada módulo, confira o atalho e a formulação indireta, a resposta com dados ausentes, a não ativação fora de escopo e o critério indicado. Registre versão, pedido, resultado observado e desvio. Verificação de arquivos e testes de código não demonstram por si sós a qualidade das conclusões.
-
-## Compatibilidade
+### Compatibilidade
 
 Consulta 1.1.0 com leitura de 1.0.0. A matriz, o mapa, o registro de sessão e as partes do Analista usam seus contratos 1.0.0. O registro de intercâmbio tem versão independente 2.0.0.
 
-## Autoria
-
-Autor: Bruno Corrêa Souto  
-Site/Página: [www.linkedin.com/in/brunocsouto](https://www.linkedin.com/in/brunocsouto)
-
-
 ## Privacidade e uso seguro
 
-Selecione o plugin explicitamente. Use dados fictícios ou previamente anonimizados. Para o modo fechado use apenas os documentos escolhidos. Para o modo aberto pesquise o número do ato e a autoridade em vez do conteúdo de um caso. Evite dados pessoais em trechos de diários e anexos. Entregue registros de intercâmbio apenas com fonte previamente saneada.
+Use dados fictícios ou previamente anonimizados. Para o modo fechado use apenas os documentos escolhidos. Para o modo aberto pesquise o número do ato e a autoridade em vez do conteúdo de um caso. Evite dados pessoais em trechos de diários e anexos. Entregue registros de intercâmbio apenas com fonte previamente saneada.
 
-Consulte [condições da distribuição](DISTRIBUICAO.md).
+O JSON de transferência pode conservar a fonte integral. O conversor recusa alguns padrões de identificação e entradas acima de 10 MiB. Confira trechos, links, campos livres e arquivos exportados antes de compartilhar.
 
-## Edição do catálogo
-
-**Bruno Corrêa Souto** · [LinkedIn](https://www.linkedin.com/in/brunocsouto) · [Licenças](LICENSE) · [Privacidade](PRIVACY.md)
-
-Selecione AnvisaLegis | Auditoria pelo nome antes de usar um atalho. Use uma cópia anonimizada dos dados. Revise os resultados antes de compartilhar. A instalação não inclui conexão com o GitHub nem autorização para publicar.
-
-**Transferência de evidências** · O JSON convertido conserva a origem integral. Remova informações restritas antes de usar. O conversor recusa alguns padrões de identificação e entradas acima de 10 MiB. Revise também trechos, links, campos livres e o CSV.
-
-Consulte o [guia de indicadores e exercício Horizonte](skills/exportar-auditoria/references/ANALISE.md). Execute os testes na raiz com `python -B -m unittest discover -s tests`. Os testes estendidos requerem pandas, XlsxWriter e openpyxl.
+[Bruno Corrêa Souto](https://www.linkedin.com/in/brunocsouto) · [Licenças](LICENSE) · [Privacidade](PRIVACY.md) · [Distribuição](DISTRIBUICAO.md)
