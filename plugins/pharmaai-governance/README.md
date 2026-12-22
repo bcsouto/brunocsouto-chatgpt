@@ -1,4 +1,4 @@
-# PharmaAI Governance 2.2.1
+# PharmaAI Governance 2.3.0
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -23,6 +23,17 @@ Para receber dados do AnvisaLegis, anexe o registro gerado com /transferir e pe�
 Use /governanca para um perfil NIST AI RMF 1.0, /norma para o AI Act, /ciencia para comparadores e criticidade GxP, /seguranca para falhas de LLMs e /relatorio para indicadores.
 
 Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidência. Para revisar um boletim do Ecossistema Regulatório, anexe o JSON de triagem e indique a data de corte.
+
+## Análise de dados sob demanda
+
+- /indicadores — calcular taxas, bases, exclusões e lacunas.
+- /dashboard — filtrar rodadas e conferir séries em painel local.
+- /analise — reconciliar dados e explicar variações.
+- /exportar — gerar planilhas, JSON e CSV analíticos.
+- /inventario — estruturar o inventário de IA com /governanca.
+- /matriz — consolidar riscos e controles com /riscos.
+
+Use estes atalhos com /relatorio. Anexe as rodadas e identifique o corte. Peça o exercício fictício Horizonte para praticar. Painéis e indicadores utilizam dados fornecidos ou validados. Nenhuma rotina recorrente é criada.
 
 ## Ecossistema Regulatório
 
@@ -95,3 +106,5 @@ Consulte [condições da distribuição](DISTRIBUICAO.md).
 Selecione PharmaAI Governance pelo nome antes de usar um atalho. Use uma cópia anonimizada dos dados. Revise os resultados antes de compartilhar. A instalação não inclui conexão com o GitHub nem autorização para publicar.
 
 **Transferência de evidências** · O JSON convertido conserva a origem integral. Remova informações restritas antes de usar. O conversor recusa alguns padrões de identificação e entradas acima de 10 MiB. Revise também trechos, links, campos livres e o CSV.
+
+Consulte o [guia de indicadores e exercício Horizonte](skills/relatar-governanca/references/ANALISE.md). Execute os testes na raiz com `python -B -m unittest discover -s tests`. Os testes estendidos requerem pandas, XlsxWriter e openpyxl.

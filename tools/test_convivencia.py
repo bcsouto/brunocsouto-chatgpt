@@ -44,6 +44,20 @@ class Convivencia(unittest.TestCase):
                         PYTHONDONTWRITEBYTECODE='1',PYTHONUTF8='1')
         self.outros={p:resumo(p) for p in self.base.iterdir() if p!=self.work}
 
+    def test_indicadores_entre_pacotes(self):
+        gov=self.apps/'pharmaai-governance/skills/relatar-governanca'
+        reg=self.apps/'anvisalegis-auditoria/skills/exportar-auditoria'
+        for caso,entradas in [('serie',[gov/'assets/rodada-1.json',reg/'assets/rodada-2.json']),
+                              ('ponte',[reg/'assets/caso.json'])]:
+            for raiz in (gov,reg):
+                destino=self.work/caso/raiz.name
+                destino.parent.mkdir(exist_ok=True)
+                self.executar(raiz/'scripts/analytics.py',*entradas,'--saida',destino)
+            self.assertEqual(resumo(self.work/caso/gov.name),resumo(self.work/caso/reg.name))
+        tabela=read(self.work/'serie'/gov.name/'resultado.json')['Indicadores']
+        self.assertEqual(len(tabela)-1,28)
+        self.assertEqual([r[4] for r in tabela[1:] if r[-1]=='sistema'],[0.5,1.0])
+
     def tearDown(self):
         self.assertEqual(resumo(self.apps),self.antes)
         self.assertEqual(self.outros,{p:resumo(p) for p in self.base.iterdir() if p!=self.work})

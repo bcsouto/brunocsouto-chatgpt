@@ -1,3 +1,7 @@
+# 2.3.0 · 21/12/2026
+
+- Indicadores por corte, painel local, série do Radar, matriz e exportação de dados com verificação opcional. Inclui exercício fictício e testes de paridade. Mantém as rotas e os contratos anteriores.
+
 # 2.2.1 · 20/12/2026
 
 - A mesma edição reúne os 13 módulos, a seleção explícita, os avisos de privacidade, os termos por componente e a validação de dados minimizados.

@@ -1,0 +1,133 @@
+{
+  "versao": "1.0.0",
+  "caso": "Horizonte · fictício",
+  "corte": "2026-11-30",
+  "escopo": "Piloto fictício mensal · mesma coorte",
+  "completo": true,
+  "limites": [
+    "Exercício sem validade normativa"
+  ],
+  "registros": [
+    {
+      "tipo": "sistema",
+      "id": "H-01",
+      "estado": "avaliado",
+      "fonte": "Simulação Horizonte, rodada 2, linha 1",
+      "objeto": "Triagem documental",
+      "responsavel": "Qualidade",
+      "versao": "1.0",
+      "evidencia": "ATA-01"
+    },
+    {
+      "tipo": "sistema",
+      "id": "H-02",
+      "estado": "avaliado",
+      "fonte": "Simulação Horizonte, rodada 2, linha 2",
+      "objeto": "Busca de normas",
+      "responsavel": "Regulatório",
+      "versao": "1.1",
+      "evidencia": "ATA-02"
+    },
+    {
+      "tipo": "fornecedor",
+      "id": "H-03",
+      "estado": "avaliado",
+      "fonte": "Simulação Horizonte, rodada 2, linha 3",
+      "objeto": "Exemplo Tecnologia"
+    },
+    {
+      "tipo": "controle",
+      "id": "H-04",
+      "estado": "eficaz",
+      "fonte": "Simulação Horizonte, rodada 2, linha 4",
+      "objeto": "Revisão humana",
+      "evidencia": "Teste T2"
+    },
+    {
+      "tipo": "risco",
+      "id": "H-05",
+      "estado": "acima",
+      "fonte": "Simulação Horizonte, rodada 2, linha 5",
+      "controle": "H-04",
+      "nota": "Inerente 4, residual 3, escala 1 a 5, tolerância 2. Revisar cobertura.",
+      "evidencia": "Teste T2 e política fictícia P1"
+    },
+    {
+      "tipo": "reavaliacao",
+      "id": "H-06",
+      "estado": "pendente",
+      "fonte": "Simulação Horizonte, rodada 2, linha 6"
+    },
+    {
+      "tipo": "pendencia",
+      "id": "H-07",
+      "estado": "aberta",
+      "fonte": "Simulação Horizonte, rodada 2, linha 7",
+      "prazo": "2026-10-10",
+      "responsavel": "Qualidade"
+    },
+    {
+      "tipo": "evidencia",
+      "id": "H-08",
+      "estado": "sustentada",
+      "fonte": "Simulação Horizonte, rodada 2, linha 8",
+      "evidencia": "ATA-01"
+    },
+    {
+      "tipo": "dispositivo",
+      "id": "H-09",
+      "estado": "analisado",
+      "fonte": "Simulação Horizonte, rodada 2, linha 9",
+      "dispositivo": "Art. 1º"
+    },
+    {
+      "tipo": "requisito",
+      "id": "H-10",
+      "estado": "aplicavel",
+      "fonte": "Simulação Horizonte, rodada 2, linha 10",
+      "dispositivo": "Art. 1º",
+      "controle": "H-04",
+      "objeto": "Registrar revisão"
+    },
+    {
+      "tipo": "comprovacao",
+      "id": "H-11",
+      "estado": "sem_evidencia",
+      "fonte": "Simulação Horizonte, rodada 2, linha 11",
+      "relacao": "H-10"
+    },
+    {
+      "tipo": "obrigacao",
+      "id": "H-12",
+      "estado": "aberta",
+      "fonte": "Simulação Horizonte, rodada 2, linha 12",
+      "prazo": "2026-12-15",
+      "relacao": "H-10"
+    },
+    {
+      "tipo": "remissao",
+      "id": "H-13",
+      "estado": "verificada",
+      "fonte": "Simulação Horizonte, rodada 2, linha 13",
+      "relacao": "Anexo I, edição 1"
+    },
+    {
+      "tipo": "anexo",
+      "id": "H-14",
+      "estado": "pendente",
+      "fonte": "Simulação Horizonte, rodada 2, linha 14",
+      "objeto": "Anexo I"
+    },
+    {
+      "tipo": "evento",
+      "id": "H-15",
+      "estado": "retificado",
+      "fonte": "Simulação Horizonte, rodada 2, linha 15",
+      "jurisdicao": "Simulação",
+      "autoridade": "Agência fictícia",
+      "instrumento": "Ato H",
+      "dispositivo": "Art. 1º",
+      "versao": "2"
+    }
+  ]
+}

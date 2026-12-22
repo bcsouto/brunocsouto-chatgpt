@@ -1,3 +1,7 @@
+# 2.3.0 · 21/12/2026
+
+- Indicadores por corte, painel local, série do Radar, matriz e exportação de dados com verificação opcional. Inclui exercício fictício e testes de paridade. Mantém as rotas e os contratos anteriores.
+
 # 2.2.0 · 17/12/2026
 
 Inclui conferência local opcional da base 2.0.0 e separação entre evidência parcial, proposta e pendência. Conferência de transição do SNCR e numeração de listas.

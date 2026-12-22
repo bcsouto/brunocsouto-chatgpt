@@ -1,10 +1,20 @@
 # Instalação e manutenção
 
-## PharmaAI Governance 2.2.1
+## Análise 2.3.0
 
-Use o catálogo na branch `main` ou o arquivo `pharmaai-governance-2.2.1.zip` da edição correspondente. Se o ZIP ainda não estiver na página de versões, siga a seção [Construir e testar](#construir-e-testar) nesta revisão e use o arquivo em `dist`. A edição catalogo-v1.2.0 contém o PharmaAI 2.2.0.
+Use a branch `main` do catálogo ou procure `pharmaai-governance-2.3.0.zip` e `anvisalegis-auditoria-2.3.0.zip` nas [versões do GitHub](https://github.com/bcsouto/brunocsouto-chatgpt/releases). Se a edição catalogo-v1.3.0 ainda não estiver disponível, siga [Construir e testar](#construir-e-testar) nesta revisão. Não use um ZIP anterior para testar os atalhos novos.
 
-Selecione o plugin e envie `/versao`. Confira 2.2.1 e os 13 módulos em `/menu`. Para uma triagem, anexe um registro fictício compatível e peça `/evidencias Confira o corte e liste as hipóteses pendentes do Ecossistema Regulatório.` O resultado deve separar prioridade e confirmação. Consulte o [procedimento](../plugins/pharmaai-governance/skills/auditar-evidencias/references/INTERCAMBIO.md) para validação local.
+Selecione cada plugin e envie `/versao` e `/menu`. Confira 2.3.0, 13 módulos no PharmaAI Governance e 12 no AnvisaLegis. Peça `/indicadores Compare as rodadas fictícias de Horizonte.` A proporção de sistemas avaliados passa de 50% para 100%. O painel não cria agendamentos.
+
+Para executar localmente, entre em `plugins/pharmaai-governance/skills/relatar-governanca` ou `plugins/anvisalegis-auditoria/skills/exportar-auditoria`. Use uma pasta nova fora do catálogo como destino.
+
+```bash
+python -B scripts/analytics.py assets/rodada-1.json assets/rodada-2.json --saida ../../../../ensaio-horizonte
+```
+
+A execução básica usa a biblioteca padrão. Para `--xlsx` use XlsxWriter e openpyxl. Para `--reconciliar` use pandas. As dependências da suíte completa estão em requirements.txt. Esses testes locais não comprovam a disponibilidade do executor na conta.
+
+Para uma triagem, anexe um registro fictício compatível e peça `/evidencias Confira o corte e liste as hipóteses pendentes do Ecossistema Regulatório.` O resultado deve separar prioridade e confirmação. Consulte o [procedimento](../plugins/pharmaai-governance/skills/auditar-evidencias/references/INTERCAMBIO.md) para validação local.
 
 ## ChatGPT na web
 

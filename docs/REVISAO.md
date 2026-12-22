@@ -1,5 +1,13 @@
 # Revisão técnica do catálogo
 
+## 1.3.0 · 21/12/2026
+
+PharmaAI Governance e AnvisaLegis · Auditoria 2.3.0 compartilham 14 indicadores, comparações por corte, painel HTML local, exportação e exercício fictício Horizonte. Mantêm a seleção explícita, as licenças e a ponte 2.0.0. Otimiza.In e Coyote Photos permanecem inalterados.
+
+A suíte compara as saídas dos ZIPs extraídos nos dois sentidos. Verifique também o caso de base zero, cobertura parcial, fórmulas e texto externo. Os testes de paridade com pandas, XlsxWriter e openpyxl são opcionais para uso local e fazem parte da validação do catálogo. A análise não comprova vigência, eficácia de controles ou ativação automática de outros plugins.
+
+Referências de manutenção · [Pacotes OpenAI](https://developers.openai.com/plugins/build/plugins), [habilidades](https://developers.openai.com/plugins/build/skills), [importação do GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github) e [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow).
+
 ## 1.2.1 · 20/12/2026
 
 PharmaAI Governance 2.2.1 conserva a ponte compartilhada e acrescenta um leitor local para o perfil de triagem do Ecossistema Regulatório. Os testes sintéticos verificam limites temporais, referências, prioridades, arquivos indevidos, minimização e compatibilidade com as três cópias da ponte. Execute `python -B -m unittest discover -s tests` em `plugins/pharmaai-governance` com Python 3.12. Para repetir a validação conjunta, consulte [Instalação](INSTALACAO.md#construir-e-testar).

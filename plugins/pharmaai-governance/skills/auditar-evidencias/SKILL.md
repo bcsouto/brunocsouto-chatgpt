@@ -85,3 +85,5 @@ Critério — Apoio limitado ao trecho acessível.
 ## Rastreabilidade de alegações e integridade de dossiês
 
 Quando o pedido envolver esse tema, consulte o [roteiro específico](references/GUIA.md) e aplique as verificações pertinentes. Separe evidência, interpretação e pendência. Preserve as regras de escopo, os formatos de saída e os limites do procedimento principal.
+
+Para indicadores ou painel, conclua primeiro esta análise. Preserve IDs, fontes, corte, estados incertos e limites. Use /relatorio (relatar-governanca) para a visão analítica se disponível. Não assuma execução ou transferência automática.
