@@ -1,8 +1,15 @@
 # Instalação e manutenção
 
+## Editor e fotografia
+
+O catálogo 1.4.0 contém `otimiza-in-0.24.0.zip` e `coyote-photos-0.8.0.zip` quando distribuído por ZIP. Confira os arquivos na [página de versões](https://github.com/bcsouto/brunocsouto-chatgpt/releases). Se ainda não estiverem publicados, use o catálogo da branch main ou siga [Construir e testar](#construir-e-testar). Confira /versao com cada plugin selecionado.
+
+- No Otimiza.In, compare “Pode revisar até 10/01” e “Deve revisar até 11/01” com /diferencas. Confira modalidade, prazo e necessidade de validação.
+- No Coyote Photos, use /contraluz com uma foto autorizada e o assunto indicado. Confira o resultado nas áreas excluídas e na escala nativa. Não envie fotos pessoais ao repositório.
+
 ## Análise 2.3.0
 
-Use a branch `main` do catálogo ou procure `pharmaai-governance-2.3.0.zip` e `anvisalegis-auditoria-2.3.0.zip` nas [versões do GitHub](https://github.com/bcsouto/brunocsouto-chatgpt/releases). Se a edição catalogo-v1.3.0 ainda não estiver disponível, siga [Construir e testar](#construir-e-testar) nesta revisão. Não use um ZIP anterior para testar os atalhos novos.
+Use a branch `main` do catálogo ou procure `pharmaai-governance-2.3.0.zip` e `anvisalegis-auditoria-2.3.0.zip` nas [versões do GitHub](https://github.com/bcsouto/brunocsouto-chatgpt/releases). Se os ZIPs da versão 2.3.0 ainda não estiverem disponíveis, siga [Construir e testar](#construir-e-testar) nesta revisão. Não use um ZIP anterior para testar os atalhos novos.
 
 Selecione cada plugin e envie `/versao` e `/menu`. Confira 2.3.0, 13 módulos no PharmaAI Governance e 12 no AnvisaLegis. Peça `/indicadores Compare as rodadas fictícias de Horizonte.` A proporção de sistemas avaliados passa de 50% para 100%. O painel não cria agendamentos.
 

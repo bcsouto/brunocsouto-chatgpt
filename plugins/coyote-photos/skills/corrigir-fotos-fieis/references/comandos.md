@@ -4,6 +4,7 @@ Os comandos são atalhos interpretados pelo agente com o Coyote ativo. Não exig
 
 | Atalho | Decisão inicial |
 | --- | --- |
+| /contraluz | [Luz localizada](contraluz.md) em F1 e assunto. Bloqueie cabelo e fundo indicados. |
 | /auto | Diagnosticar e aplicar a correção avançada equilibrada. Usar para “melhore”. |
 | /maximo | Comparar uma candidata natural e uma avançada. Rever a candidata fraca ou problemática a partir da origem. Candidata com IA somente sob autorização compatível. |
 | /fiel | Modalidade documental. --face aponta F0. Bloquear redimensionamento e síntese. |
@@ -32,6 +33,6 @@ python pipeline.py /comparar foto-a.png painel --images foto-b.png foto-c.png
 python pipeline.py /ampliar aprovada.png envio --edge 3840 --resample lanczos
 ~~~
 
---face é repetível e adota F2+ salvo em fiel e natural. Uma restrição explícita de proteção sempre prevalece. Nesse caso substitua --face pelo parâmetro do nível correto. Para F2G, use apenas /hibrido, --face-ai-authorized e --guided-region, seguindo [o procedimento](restauracao-generativa.md). O modo máximo sozinho não libera geração. Se a comparação máxima incluir uma candidata generativa solicitada, inicie com /hibrido e siga a seleção entre a base, a versão natural quando disponível e a variante verificada. Limite a três versões em avaliação. Quando F2G for solicitado, não relaxe seus limites para criar candidatas adicionais.
+--face é repetível e adota F2+ salvo em fiel (F0), natural e contraluz (F1). Uma restrição explícita de proteção sempre prevalece. Nesse caso substitua --face pelo parâmetro do nível correto. Para F2G, use apenas /hibrido, --face-ai-authorized e --guided-region, seguindo [o procedimento](restauracao-generativa.md). O modo máximo sozinho não libera geração. Se a comparação máxima incluir uma candidata generativa solicitada, inicie com /hibrido e siga a seleção entre a base, a versão natural quando disponível e a variante verificada. Limite a três versões em avaliação. Quando F2G for solicitado, não relaxe seus limites para criar candidatas adicionais.
 
 Para pedidos exclusivamente locais, use o processador com --manual. Para apenas luz global sem curva ou textura automática, use --manual e os parâmetros escolhidos. Confira o modo na saída em vez de inferi-lo da intensidade.

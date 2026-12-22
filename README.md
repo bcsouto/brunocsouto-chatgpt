@@ -6,18 +6,22 @@ Catálogo independente de plugins para ChatGPT e Codex. Os quatro plugins reúne
 
 | Plugin | Categoria | O que faz |
 |---|---|---|
-| [Otimiza.In](plugins/otimiza-in) · [ZIP 0.23.0](https://github.com/bcsouto/brunocsouto-chatgpt/releases/download/catalogo-v1.2.0/otimiza-in-0.23.0.zip) | Comunicação técnica | Onze comandos para criar, revisar e comparar posts técnicos no LinkedIn. Avalia estilo e autenticidade, atualiza fontes, verifica limites do feed, prepara carrosséis e analisa métricas fornecidas. A publicação fica a cargo do autor. |
-| [Coyote Photos](plugins/coyote-photos) · [ZIP 0.7.3](https://github.com/bcsouto/brunocsouto-chatgpt/releases/download/catalogo-v1.2.0/coyote-photos-0.7.3.zip) | Fotografia | Diagnostica ruído, iluminação e danos, ajusta regiões da foto e oferece proteção facial, ampliação e comparação de versões. Trabalha em cópias. O processamento local requer Python e Pillow. A restauração generativa depende de um editor de imagens disponível. |
+| [Otimiza.In 0.24.0](plugins/otimiza-in) · [Instalação](docs/INSTALACAO.md#editor-e-fotografia) | Comunicação técnica | Cria e revisa posts, compara números, datas e obrigações entre versões e indica cobertura e limitações das métricas. A publicação fica a cargo do autor. |
+| [Coyote Photos 0.8.0](plugins/coyote-photos) · [Instalação](docs/INSTALACAO.md#editor-e-fotografia) | Fotografia | Corrige contraluz em áreas selecionadas, protege rostos e cabelo, compara candidatas e prepara cópias para impressão. A edição convencional usa Python e Pillow. A geração depende de editor disponível e autorização. |
 | [PharmaAI Governance 2.3.0](plugins/pharmaai-governance) · [Instalação](docs/INSTALACAO.md#análise-230) | Regulatório e governança de IA | Apoia equipes de saúde e do setor farmacêutico na análise de normas, evidências e estudos. Inclui 72 perguntas do NIST AI RMF 1.0 e conferência de evidências. Avalia riscos, impacto de IA, segurança, fornecedores, políticas e controles. Recebe triagens do Ecossistema Regulatório e prepara relatórios com fontes e pendências. |
 | [AnvisaLegis · Auditoria 2.3.0](plugins/anvisalegis-auditoria) · [Instalação](docs/INSTALACAO.md#análise-230) | Auditoria regulatória | Consulta atos da Anvisa, reconstrói a vigência em uma data, compara versões, confere anexos, remissões e prazos e extrai requisitos. Confere transições do SNCR e divergências entre listas. Organiza matrizes e exporta evidências para revisão. A verificação de fontes atualizadas depende do acesso aos documentos oficiais. |
 
-### Indicadores e séries históricas · catálogo 1.3.0
+### Catálogo 1.4.0 · edição e fotografia
+
+Use `/diferencas` no [Otimiza.In](plugins/otimiza-in/skills/instructions/references/DIFERENCAS.md) para revisar mudanças sensíveis ou `/contraluz` no [Coyote Photos](plugins/coyote-photos/skills/corrigir-fotos-fieis/references/contraluz.md) para iluminar o assunto. Selecione o plugin antes do comando.
+
+### Indicadores e séries históricas
 
 Em PharmaAI Governance ou AnvisaLegis, selecione o plugin e peça `/dashboard Compare as duas rodadas fictícias de Horizonte e explique os itens indeterminados.` Os módulos oferecem 14 indicadores, exportação JSON e CSV e painel HTML local. O XLSX requer bibliotecas opcionais. Consulte os guias de [governança](plugins/pharmaai-governance/skills/relatar-governanca/references/ANALISE.md) e [auditoria](plugins/anvisalegis-auditoria/skills/exportar-auditoria/references/ANALISE.md).
 
 ## Como adicionar
 
-**ChatGPT na web** · Use o ZIP individual da versão desejada. Para os dois plugins 2.3.0, confira a [instalação](docs/INSTALACAO.md#análise-230). Em Plugins, escolha a opção de envio de arquivo ZIP, se estiver disponível para sua conta. Selecione o arquivo sem descompactá-lo. Use o nome do plugin antes de um atalho como `/menu` ou `/versao`. A disponibilidade de pesquisa, execução de código e edição de imagens varia por ambiente.
+**ChatGPT na web** · Use o ZIP individual da versão desejada. Confira a [instalação](docs/INSTALACAO.md#análise-230). Em Plugins, escolha a opção de envio de arquivo ZIP, se estiver disponível para sua conta. Selecione o arquivo sem descompactá-lo. Use o nome do plugin antes de um atalho como `/menu` ou `/versao`. A disponibilidade de pesquisa, execução de código e edição de imagens varia por ambiente.
 
 **Espaços de trabalho com importação do GitHub** · O administrador pode importar o marketplace pela URL `https://github.com/bcsouto/brunocsouto-chatgpt`, com o campo de caminho vazio. Confira os quatro plugins e configure as permissões de instalação do espaço.
 

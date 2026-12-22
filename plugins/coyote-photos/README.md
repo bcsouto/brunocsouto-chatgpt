@@ -1,4 +1,8 @@
-# Coyote Photos 0.7.3
+# Coyote Photos 0.8.0
+
+## Luz seletiva e seleção regional
+
+Escolha Coyote Photos e peça /contraluz para clarear o assunto com o fundo preservado. O [guia de contraluz](skills/corrigir-fotos-fieis/references/contraluz.md) explica as áreas, as restrições e os testes. Os 15 comandos do processador são complementados por /menu e /versao na conversa. A escolha automática exige revisão visual.
 
 O [fluxo de edição](skills/corrigir-fotos-fieis/SKILL.md) recebe uma fotografia, identifica o problema, delimita as áreas protegidas e produz uma cópia PNG e uma comparação. O original é preservado. Use as instruções abaixo como exemplos de pedidos.
 
@@ -23,7 +27,7 @@ Os testes do código usam dados sintéticos. A revisão visual e o teste do edit
 
 ## Versão 0.7.0
 
-Consulte os [14 comandos](skills/corrigir-fotos-fieis/references/comandos.md) e a [seleção de versões](skills/corrigir-fotos-fieis/references/selecao.md). O padrão de melhoria geral é F2+ convencional. F2G requer autorização facial explícita. O fluxo prioritário compara melhorias com a fonte e registra os motivos para inativar filtros. A seleção automática é uma recomendação sujeita à revisão visual.
+Consulte os [15 comandos](skills/corrigir-fotos-fieis/references/comandos.md) e a [seleção de versões](skills/corrigir-fotos-fieis/references/selecao.md). O padrão de melhoria geral é F2+ convencional. F2G requer autorização facial explícita. O fluxo prioritário compara melhorias com a fonte e registra os motivos para inativar filtros. A seleção automática é uma recomendação sujeita à revisão visual.
 
 ## Autoria
 

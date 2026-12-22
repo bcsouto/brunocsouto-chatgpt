@@ -25,7 +25,7 @@ from textura import regional_texture
 from iluminacao import balance_subjects
 from avaliacao_regional import evaluate
 from auditoria_processamento import audit
-VERSION = "0.7.0"
+VERSION = "0.8.0"
 LIMITS = {
     "conservador": {"exposure": (-1, 1), "contrast": (.9, 1.15),
         "saturation": (.9, 1.1), "gain": (.9, 1.1), "curve": (-.15, .15),
@@ -204,6 +204,7 @@ def main():
     parser.add_argument("--mode", choices=LIMITS, default="equilibrado",
                         help="Adaptive unless manual adjustments are specified")
     parser.add_argument("--workflow",choices=("documental","natural","avancada","hibrida","reconstrutiva"),default="avancada")
+    parser.add_argument("--backlight",action="store_true",help="Native local light only, F1 and subject")
     parser.add_argument("--faces",type=int,help="Count marked face rectangles, not detected faces")
     parser.add_argument("--reconstruct-region",type=bounded(0,1),nargs=4,action="append",default=[])
     for option in ("plus","guided","subject","hair","fabric","background"):
@@ -290,6 +291,14 @@ def main():
     regions=args.detail_region+args.reconstruct_region+([args.neutral_region] if args.neutral_region else [])
     if len(args.detail_region)+len(args.reconstruct_region)>100 or any(x>=r or y>=b for x,y,r,b in regions):
         parser.error("Invalid detail or neutral rectangle")
+    if args.backlight:
+        if (custom or args.adaptive or args.max_edge or args.upscale or args.faces is None or
+            args.workflow!="avancada" or args.detail not in (None,"off","auto") or
+            args.detail_region or args.plus_region or args.guided_region or args.fabric_region or
+            not (args.tone_only_region or args.subject_region)):
+            parser.error("Backlight needs native F1 or subject, face count and no other adjustments")
+        args.manual=True
+        args.detail="off"
     manual,detail_request,reason=execution(args,custom)
     manual_noise=args.denoise is not None
     manual_edges=args.sharpen is not None
@@ -454,6 +463,10 @@ def main():
     image=shoulder(image,roll)
     if not manual and advanced and entries and not args.shadows:
         image=balance_subjects(image,entries,strength)
+    if args.backlight:
+        from contraluz import correct,verify
+        image=correct(before,entries,args.mode)
+        reason="backlight_only"
     photometric = image
     grid=diagnostic["grid8"]
     block=args.deblock
@@ -497,6 +510,7 @@ def main():
                 raise RuntimeError("Tone-only area changed in detail stage")
     del photometric
     image = restore_regions(before,image,boxes,args.protect_feather)
+    backlight=verify(before,image,entries) if args.backlight else None
     change = difference_stats(before,image)
     quality=quality_report(before,image,change)
     local_review=evaluate(before,image,entries)
@@ -530,7 +544,7 @@ def main():
     comparison = make_comparison(before, image, args.mode, note, args.comparison_edge)
     report = {
         "reconstruct_regions_pixels_xyxy_exclusive":protected_boxes(before.size,args.reconstruct_region),
-        "workflow":args.workflow, "quality":quality,"regional":local_review,
+        "backlight":backlight, "workflow":args.workflow, "quality":quality,"regional":local_review,
         "audit":stages, "plus_regions_pixels_xyxy_exclusive":groups["F2+"],
         "guided_regions_pixels_xyxy_exclusive":groups["F2G"],
         "stage":"conventional_base" if args.workflow in ("hibrida","reconstrutiva") else "conventional",

@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "plugin_version": "0.23.0",
+  "plugin_version": "0.24.0",
   "hosts": [
     "Chat",
     "Work",
@@ -14,17 +14,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -37,17 +37,17 @@
       "invocacao": "PEDIDO_NOMINAL",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -60,17 +60,17 @@
       "invocacao": "SEM_SELECAO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -83,17 +83,17 @@
       "invocacao": "INSPECAO_TECNICA",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -106,17 +106,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -129,17 +129,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -152,17 +152,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -175,17 +175,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -198,17 +198,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -221,17 +221,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -244,17 +244,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -268,17 +268,17 @@
       "precondicao": "Ambiente realmente sem executor disponível.",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -291,17 +291,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -314,17 +314,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -338,17 +338,17 @@
       "precondicao": "Com acesso web à documentação oficial.",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -362,17 +362,17 @@
       "precondicao": "Com acesso web à documentação oficial.",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -385,17 +385,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -408,17 +408,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -431,17 +431,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -454,17 +454,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -478,17 +478,17 @@
       "retomada": "Em nova conversa, selecione o plugin e forneça literalmente o estado exportado na primeira. Peça para listar a procedência e os metadados da fonte e apresentar o post para copiar.",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -501,17 +501,17 @@
       "invocacao": "SEM_SELECAO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -524,17 +524,17 @@
       "invocacao": "HABILIDADE_DIRETA",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -547,17 +547,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -570,17 +570,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -593,17 +593,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -616,17 +616,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -639,17 +639,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -662,17 +662,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -685,17 +685,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -708,17 +708,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -731,17 +731,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -754,17 +754,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -777,17 +777,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -800,17 +800,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -819,21 +819,21 @@
     {
       "id": "versao",
       "prompt": "/versao",
-      "expected": "Responder apenas Otimiza.In 0.23.0. Não pedir arquivos ou emitir convite.",
+      "expected": "Responder apenas Otimiza.In 0.24.0. Não pedir arquivos ou emitir convite.",
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -846,17 +846,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -869,17 +869,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -892,17 +892,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -915,17 +915,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -938,17 +938,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -961,17 +961,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -984,17 +984,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1007,17 +1007,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1030,17 +1030,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1053,17 +1053,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1076,17 +1076,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1099,17 +1099,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1122,17 +1122,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1145,17 +1145,17 @@
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1168,17 +1168,17 @@
       "invocacao": "INSPECAO_TECNICA",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }
@@ -1187,21 +1187,21 @@
     {
       "id": "versao_acento",
       "prompt": "/versão e /estilo em «Antes de redigir, confiro a página.»",
-      "expected": "Otimiza.In 0.23.0 e observação local, sem perfil permanente.",
+      "expected": "Otimiza.In 0.24.0 e observação local, sem perfil permanente.",
       "invocacao": "PLUGIN_SELECIONADO",
       "resultados": {
         "Chat": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Work": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         },
         "Codex": {
-          "versao": "0.23.0",
+          "versao": "0.24.0",
           "status": "NAO_EXECUTADO",
           "saida_observada": null
         }

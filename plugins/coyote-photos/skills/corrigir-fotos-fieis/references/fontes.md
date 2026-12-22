@@ -1,4 +1,4 @@
-# Base técnica da versão 0.7.0
+# Base técnica do Coyote Photos
 
 Revisão de 12 de dezembro de 2026. Consulte a documentação atual ao alterar integração, formato ou parâmetros. Os níveis F0, F1, F2, F2+, F2G e F3, controles, perfis e pesos são escolhas do Coyote Photos.
 
@@ -10,3 +10,7 @@ Revisão de 12 de dezembro de 2026. Consulte a documentação atual ao alterar i
 - [Google | Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) distingue resolução nativa e ampliação. As opções de outro produto não implicam disponibilidade neste ambiente.
 
 Não afirme que o uso do inglês melhora obrigatoriamente a precisão, que o editor mantém pixels por promessa textual ou que detalhes gerados correspondem a informações históricas verificadas.
+
+## Atualização 0.8.0
+
+Os parâmetros de contraluz e alerta em cabelo são heurísticas do projeto verificadas com casos sintéticos. A validação local não certifica qualidade perceptiva, detecção de rostos ou identidade.
