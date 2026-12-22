@@ -16,3 +16,7 @@ python selecao_candidatos.py fonte.jpg rodada/A-natural.png rodada/B-base.png ro
 [metricas.py](../scripts/metricas.py) mede dispersão da luminância, média da saturação, entropia, proporção nas sombras e realces, resíduo em áreas planas, variância aproximada do laplaciano e magnitude de Sobel em duas direções. As convoluções usam aritmética de 8 bits. O SSIM é estimado em janelas de 8 × 8 sobre a luminância reduzida até 256 pixels por lado. Esses indicadores misturam textura e ruído. Serve como controle de deriva, sem equivalência garantida com bibliotecas científicas ou reconhecimento biométrico.
 
 [A auditoria](../scripts/auditoria_processamento.py) registra a curva efetiva, motivo de seleção, controles manuais, perfil e etapas regionais. Consulte regional para conferir cada marcação, metas, ajustes e alertas. O relatório é anterior à revisão humana. Não atribua um filtro automático desligado à intensidade nem descreva o ganho de um índice como melhora visual comprovada.
+
+## Proteção entre regiões
+
+A prioridade das pessoas ordena os ganhos. Um alerta de risco em qualquer região, inclusive hair_lift, retira a candidata da sugestão automática. Descarte da seleção também a versão sem alteração no alvo. A inspeção visual continua obrigatória.

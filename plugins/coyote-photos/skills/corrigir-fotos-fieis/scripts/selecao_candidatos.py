@@ -7,7 +7,7 @@ from pathlib import Path
 import json,hashlib
 
 
-RISK={"local_clipping","check_structure","check_color","possible_halo","texture_loss","noise_increase"}
+RISK={"hair_lift","local_clipping","check_structure","check_color","possible_halo","texture_loss","noise_increase"}
 WEAK={"weak_lift","weak_detail","unchanged_target"}
 
 
@@ -37,7 +37,8 @@ def rank(rows):
     score=.85*mean(primary)+.10*mean(other)+.05*mean(frame)
     if people:
         score-=.3*max(0,-min(regional_score(e) for e in people))
-    return dict(index=round(score,5),risk=sorted(set(flags)&RISK),
+    risks={f for row in rows for f in row["flags"] if f in RISK}
+    return dict(index=round(score,5),risk=sorted(risks),
                 weak=sorted(set(flags)&WEAK),priority="people" if people else "scene",
                 unchanged_priority=all(e["mean_absolute_difference"]==0 for e in primary))
 
@@ -80,7 +81,7 @@ def shortlist(original,paths,veto=()):
                 result["risk"].append("global_clipping")
             result.update(candidate=f.name,veto=f.name in veto)
             data.append(result)
-    eligible=[r for r in data if not r["veto"] and not r["risk"]]
+    eligible=[r for r in data if not r["veto"] and not r["risk"] and not r["unchanged_priority"]]
     best=max(eligible,key=lambda v:v["index"],default=None)
     if best and (best["unchanged_priority"] or best["index"]<=0):
         best=None

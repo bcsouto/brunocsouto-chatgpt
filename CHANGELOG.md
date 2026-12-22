@@ -1,5 +1,9 @@
 # Histórico do marketplace
 
+## 1.4.0 · 21/12/2026
+
+Otimiza.In 0.24.0 inclui /menu, /diferencas, conferência de endereços, cobertura por métrica e pendências de comparabilidade. Coyote Photos 0.8.0 inclui /contraluz, alerta para clareamento do cabelo, correção para tons de cinza e veto de riscos regionais. Os dois plugins regulatórios continuam em 2.3.0.
+
 ## 1.3.0 · 21/12/2026
 
 PharmaAI Governance e AnvisaLegis · Auditoria 2.3.0 compartilham 14 indicadores, comparações por corte, painel HTML local, exportação e exercício fictício Horizonte. Mantêm a seleção explícita, as licenças e a ponte 2.0.0. Otimiza.In e Coyote Photos permanecem inalterados.

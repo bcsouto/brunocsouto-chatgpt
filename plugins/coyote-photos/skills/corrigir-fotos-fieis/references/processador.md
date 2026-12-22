@@ -1,4 +1,4 @@
-# Processador convencional 0.7.0
+# Processador convencional 0.8.0
 
 Use [correcao_convencional.py](../scripts/correcao_convencional.py) com Python e Pillow disponíveis na sessão. Não requer NumPy, OpenCV, conta de serviço externo, chave de API ou computador pessoal ligado. Não é uma ferramenta MCP e não cria um ambiente de código onde ele não exista.
 
@@ -88,3 +88,5 @@ python correcao_convencional.py foto.jpg local.png --shadows 0.28 --shadow-regio
 Gerar um PNG novo e os arquivos .comparacao.png e .report.json. Sombras e realces manuais positivos produzem as respectivas máscaras .sombras.png e .realces.png. O script recusa sobrescrita. Para [ampliação](ampliacao.md) use uma derivada separada. Sem proteção, `--max-edge` apenas reduz proporcionalmente se necessário, por Lanczos. `--comparison-edge` afeta só a prévia (64 a 2048, padrão 960). Usar `--limit-note` para descrever em até 500 caracteres um limite observado.
 
 O relatório inclui parâmetros, curvas, mudança antes de qualquer redução, integridade, dimensões, perfil e saturação dos extremos. O limite de aumento da fração de preto ou branco em cada canal é de 0,5, 1 e 2 pontos percentuais nos modos conservador, equilibrado e intenso. Se excedido, recuar. A revisão visual fica pendente no relatório. Inspecionar a imagem mesmo quando os testes de integridade passam. Não oferecer arquivo que falhou.
+
+Para --backlight consulte [contraluz](contraluz.md). O relatório registra a versão do processador e as verificações espaciais.

@@ -120,7 +120,8 @@ class Release07(Case):
             if cmd in ("hibrido","reconstruir"):
                 self.assertTrue(r["bases"])
         self.pipe("grupo",self.src,self.root/"incomplete",fail=True)
-        self.assertEqual(len(COMMANDS),14)
+        self.assertEqual(len(set(COMMANDS)),15)
+        self.assertIn("contraluz",COMMANDS)
 
     def test_derivative(self):
         self.pipe("ampliar",self.src,self.root/"a","--edge",256)

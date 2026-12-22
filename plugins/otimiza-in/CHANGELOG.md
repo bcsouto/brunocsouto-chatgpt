@@ -1,3 +1,7 @@
+## 0.24.0 · 21/12/2026
+
+- Reorganiza rotas, inclui /menu e /diferencas, verifica URLs e separa cobertura de comparabilidade nas métricas. Mantém contratos de estado e auditoria.
+
 # Revisão atual
 
 ## 0.23.0 · 16/12/2026

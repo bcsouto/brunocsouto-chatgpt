@@ -26,3 +26,7 @@ Para cada plataforma anotar versão, recursos, formato da entrada, opções, arq
 [Casos adicionais](../tests/test_07.py) exercitam combinações numéricas que antes desligavam o perfil, prioridade F0, controles locais, F2+, bloqueio de F2G sem autorização, limite da máscara, deriva estrutural, métricas, veto, ampliação e os 14 atalhos pelo interpretador. O candidato do teste F2G é sintético. A validação de uma ferramenta generativa concreta permanece separada.
 
 Repita um caso de grupo com /maximo e F2+, registrando se o perfil de textura ficou ativo, a justificativa, o número de metas fracas e os controles efetivos. Rode /fiel separadamente e verifique os pixels protegidos na saída. Nunca publique imagem ou coordenadas pessoais nos testes.
+
+## Regressão 0.8.0
+
+Execute também [os casos de contraluz](../tests/test_08.py) com imagens sintéticas. Verifique F0, sobreposições, ausência de alvo, recusa de alteração externa, região de cabelo e luz seletiva. A aprovação técnica não substitui avaliação fotográfica humana.

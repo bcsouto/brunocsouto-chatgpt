@@ -18,6 +18,8 @@ def evaluate(before,after,entries):
             if changed:
                 raise ValueError("Protected pixels changed")
         else:
+            if e["kind"]=="hair" and (q["mean"]-p["mean"]>12 or q["highlights"]-p["highlights"]>.035):
+                flags.append("hair_lift")
             if q["clipped"]-p["clipped"]>.012:
                 flags.append("local_clipping")
             if similarity<.78:

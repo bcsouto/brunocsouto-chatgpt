@@ -25,3 +25,7 @@ O cálculo elimina duplicatas idênticas, rejeita divergências na mesma janela 
 ## Teste editorial
 
 Para avaliar preferência, mantenha material, fontes, configuração e critérios constantes. Alterne a ordem, oculte versões quando possível e registre precisão, voz, clareza, densidade e utilidade. Admita empate ou insuficiência. Repita decisões instáveis. Não publique duplicatas. Preferência de redação e resposta observada da audiência são medidas distintas.
+
+## Comparabilidade por indicador
+
+Mostre cobertura como observações disponíveis sobre n. Um zero observado conta, uma célula ausente não. Use cobertura e metricas_incompletas por grupo. Se engajamento_com_definicao_e_base for falso, não compare a taxa. O valor descritivo por_mil pode existir sem definição confirmada. engajamento_pendente resume essa limitação no conjunto. Além disso, verifique comparacao_pendente, diferenças de janela, definição, composição e método de coleta. Compare apenas grupos compatíveis e declare limites de amostra.

@@ -19,6 +19,6 @@ def enforce_limits(photo,im,entries):
         out.paste(bounded(photo.crop(b),out.crop(b),cap),b)
         checks.append((b,cap))
     for b,cap in checks:
-        if max(v for _,v in ImageChops.difference(photo.crop(b),out.crop(b)).getextrema())>cap:
+        if max(band.getextrema()[1] for band in ImageChops.difference(photo.crop(b),out.crop(b)).split())>cap:
             raise ValueError("Local texture limit exceeded")
     return out

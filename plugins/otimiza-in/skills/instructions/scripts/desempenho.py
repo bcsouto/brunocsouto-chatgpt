@@ -118,14 +118,20 @@ def summarize(rows):
             network[pct+"_estimado"] = exact is None and network[pct] is not None
         if engaged is not None and not group[-1]:
             warnings.append({"grupo":group[0],"situacao":"confirmar composição dos engajamentos antes de comparar"})
+        coverage = {k:sum(item[k] is not None for item in items) for k in ACTIONS + ("alcance","engajamentos")}
+        missing = [k for k,n in coverage.items() if n<len(items)]
+        comparable = bool(group[-1] and total and engaged is not None)
         results.append(dict(zip(GROUP, group), n=len(items), impressoes=total,
+                            cobertura=coverage, metricas_incompletas=missing,
+                            engajamento_com_definicao_e_base=comparable,
                             mediana=median(impressions), minimo=min(impressions),
                             maximo=max(impressions), engajamentos=engaged, por_mil=per_thousand(engaged,total),
                             versao_plugin=group[-2] or None, definicao_engajamentos=group[-1] or None,
                             n_alcance=len(reach), mediana_alcance=median(reach) if reach else None,
                             acoes=metrics, acoes_por_mil={k:per_thousand(v,total) for k,v in metrics.items()},
                             rede=network))
-    return {"duplicatas": len(rows) - len(seen), "grupos": results, "avisos":warnings,
+    return {"engajamento_pendente":any(not x["engajamento_com_definicao_e_base"] for x in results),
+            "duplicatas": len(rows) - len(seen), "grupos": results, "avisos":warnings,
             "comparacao_pendente": any(w["situacao"].startswith("conferir") for w in warnings)}
 
 

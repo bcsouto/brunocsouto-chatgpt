@@ -1,10 +1,10 @@
-# Otimiza.In 0.23.0
+# Otimiza.In 0.24.0
 
 O Otimiza.In transforma notícias, normas, estudos, projetos e opiniões em posts técnicos para profissionais de farmácia, assuntos regulatórios, tecnologia em saúde, governança, riscos, compliance e segurança da informação.
 
 Selecione o plugin. Cole o texto, anexe o material ou indique um link, o público e o objetivo. Escreva em linguagem natural ou combine comandos. Você pode restringir as fontes, ajustar o tom e pedir referências, links, siglas ou hashtags conforme sua preferência.
 
-## Onze comandos
+## Treze comandos
 
 | Comando | Entrega |
 |---|---|
@@ -50,3 +50,7 @@ Para retomar, peça “Exporte a versão escolhida com público, objetivo, fonte
 Selecione explicitamente o Otimiza.In antes de usar um comando. Use cópias anonimizadas e métricas agregadas. Revise o conteúdo antes de compartilhar ou publicar. A instalação não conecta contas do LinkedIn ou do GitHub.
 
 **Bruno Corrêa Souto** · [LinkedIn](https://www.linkedin.com/in/brunocsouto) · [Distribuição](DISTRIBUICAO.md) · [Licenças](LICENSE) · [Privacidade](PRIVACY.md)
+
+## Revisão entre versões
+
+Selecione Otimiza.In e use /menu. Para o [comparador](skills/instructions/references/DIFERENCAS.md), peça “/diferencas Compare as duas redações e confira se uma recomendação passou a obrigação”. A análise de desempenho informa a cobertura de cada métrica. Nenhuma função publica no LinkedIn.

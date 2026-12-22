@@ -163,7 +163,7 @@ def check_source(source, index):
                          "key","secret","signature","sig","expires","exp","se","sas","password","sessionid",
                          "jwt","policy","key_pair_id","code_verifier","credential","security_token"}
             keys = [unquote(k).lower().replace("-", "_") for k, v in params]
-            if (not parts.hostname or parts.username is not None or "\\" in raw
+            if (parts.scheme not in ("https","http") or any(ch.isspace() for ch in raw) or not parts.hostname or parts.username is not None or "\\" in raw
                     or any(ord(c) < 32 for c in raw)
                     or any(k in sensitive or k.startswith(("x_amz_", "x_goog_"))
                            or k.endswith(("_token","_signature")) for k in keys)):

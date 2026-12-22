@@ -1,18 +1,18 @@
-"""Coyote Photos 0.7.0. Plan, run and review native candidates from one source."""
+"""Coyote Photos 0.8.0. Plan, run and review native candidates from one source."""
 from pathlib import Path
 import sys,json,argparse,subprocess
 from ampliacao_inteligente import recommend
 from selecao_candidatos import shortlist
 
 COMMANDS=("auto","maximo","fiel","natural","avancado","hibrido","reconstruir",
-          "noturna","retrato","grupo","ampliar","comparar","diagnostico","debug")
+          "contraluz","noturna","retrato","grupo","ampliar","comparar","diagnostico","debug")
 S=Path(__file__).resolve().parent
 
 
 def invoke(script,*args):
     r=subprocess.run([sys.executable,str(S/script),*map(str,args)],capture_output=True)
     if r.returncode:
-        raise ValueError(r.stderr.decode("utf8","replace").strip().splitlines()[-1])
+        raise ValueError((r.stderr.decode("utf8","replace").strip().splitlines() or ["Processor failed"])[-1])
     return r.stdout.decode("utf8","replace")
 
 
@@ -42,7 +42,7 @@ def main():
         if not (str(r.get("processor","")).startswith("coyote-photos") or "mask_sha256" in r):
             p.error("Coyote report required")
         print(json.dumps({k:r.get(k) for k in ("processor","version","workflow","method","audit",
-              "controls","detail","quality","regional","size_pixels","generative","visual_review")},indent=2))
+              "controls","backlight","detail","quality","regional","size_pixels","generative","visual_review")},indent=2))
         return
     if not a.folder:
         p.error("Provide a new output folder")
@@ -59,11 +59,18 @@ def main():
         p.error("Count and mark faces first")
     if a.face_ai_authorized and cmd!="hibrido":
         p.error("Use hibrido with explicit guided rectangles")
-    default_tag={"fiel":"protect","natural":"tone-only"}.get(cmd,"plus")
+    if cmd=="contraluz":
+        if a.faces is None or not (a.face or a.tone_only_region or a.subject_region):
+            p.error("Count faces and mark an F1 face or subject")
+        if a.detail_region or a.plus_region or a.guided_region or a.reconstruct_region or a.fabric_region:
+            p.error("Use F0, F1 and subject only for backlight")
+    default_tag={"contraluz":"tone-only","fiel":"protect","natural":"tone-only"}.get(cmd,"plus")
     rects=[]
     for t in tags:
         for box in getattr(a,t.replace("-","_")+"_region")+(a.face if default_tag==t else []):
             rects+=["--"+t+"-region",*map(str,box)]
+    if cmd=="contraluz":
+        rects.append("--backlight")
     if a.faces is not None:
         rects+=["--faces",str(a.faces)]
     if a.face_ai_authorized:
@@ -107,7 +114,7 @@ def main():
         summary=shortlist(a.source,paths)
     retry=not ok or not summary.get("suggested") or any(
          x["weak"] or x["risk"] for x in summary.get("candidates",[])[-1:])
-    if retry and flow in ("avancada","hibrida") and len(paths)<(2 if cmd=="hibrido" else 3):
+    if cmd!="contraluz" and retry and flow in ("avancada","hibrida") and len(paths)<(2 if cmd=="hibrido" else 3):
         risky=not ok or any(x["risk"] for x in summary.get("candidates",[])[-1:])
         adjust=["--regional-strength",".62","--clarity",".34","--adaptive"] if risky else [
                   "--regional-strength","1.18","--clarity",".72","--adaptive"]

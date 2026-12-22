@@ -1,5 +1,11 @@
 # Revisão técnica do catálogo
 
+## 1.4.0 · 21/12/2026
+
+Otimiza.In 0.24.0 inclui /menu, /diferencas, conferência de endereços, cobertura por métrica e pendências de comparabilidade. Coyote Photos 0.8.0 inclui /contraluz, alerta para clareamento do cabelo, correção para tons de cinza e veto de riscos regionais. Os dois plugins regulatórios continuam em 2.3.0.
+
+A suíte usa textos e imagens sintéticos. No editor, confirme a preservação literal dos qualificadores e a revisão humana mesmo quando a diferença automática for vazia. Na fotografia, verifique limite de alteração, exclusões, sobreposições e efeitos em RGB e escala de cinza. Não extrapole esses testes para qualidade visual em pessoas reais, execução generativa ou comportamento de publicação no LinkedIn.
+
 ## 1.3.0 · 21/12/2026
 
 PharmaAI Governance e AnvisaLegis · Auditoria 2.3.0 compartilham 14 indicadores, comparações por corte, painel HTML local, exportação e exercício fictício Horizonte. Mantêm a seleção explícita, as licenças e a ponte 2.0.0. Otimiza.In e Coyote Photos permanecem inalterados.
