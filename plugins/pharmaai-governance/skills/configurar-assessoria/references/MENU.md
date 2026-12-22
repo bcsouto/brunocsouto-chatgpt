@@ -1,4 +1,4 @@
-# PharmaAI Governance 2.2.1
+# PharmaAI Governance 2.3.0
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -23,3 +23,14 @@ Para receber dados do AnvisaLegis, anexe o registro gerado com /transferir e pe�
 Use /governanca para um perfil NIST AI RMF 1.0, /norma para o AI Act, /ciencia para comparadores e criticidade GxP, /seguranca para falhas de LLMs e /relatorio para indicadores.
 
 Em /evidencias, confira um arquivo da base 2.0.0 e identifique lacunas de evidência. Para revisar um boletim do Ecossistema Regulatório, anexe o JSON de triagem e indique a data de corte.
+
+## Análise de dados sob demanda
+
+- /indicadores — calcular taxas, bases, exclusões e lacunas.
+- /dashboard — filtrar rodadas e conferir séries em painel local.
+- /analise — reconciliar dados e explicar variações.
+- /exportar — gerar planilhas, JSON e CSV analíticos.
+- /inventario — estruturar o inventário de IA com /governanca.
+- /matriz — consolidar riscos e controles com /riscos.
+
+Use estes atalhos com /relatorio. Anexe as rodadas e identifique o corte. Peça o exercício fictício Horizonte para praticar. Painéis e indicadores utilizam dados fornecidos ou validados. Nenhuma rotina recorrente é criada.

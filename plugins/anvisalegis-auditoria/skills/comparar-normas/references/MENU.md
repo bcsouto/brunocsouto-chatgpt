@@ -1,4 +1,4 @@
-# AnvisaLegis | Auditoria 2.2.0
+# AnvisaLegis | Auditoria 2.3.0
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -22,3 +22,10 @@ Informe a data de referência e o ato ou anexe os documentos. Escolha consulta e
 Para controlados, comece com /consulta e use /integral para conciliar receituário e escrituração. Use /prazos para testar datas de transição, /anexos para listas e /extrair para software como dispositivo médico (SaMD).
 
 Em /integridade, confira um arquivo da base 2.0.0 e identifique lacunas de evidência.
+
+## Análise de dados sob demanda
+
+- /indicadores — calcular taxas, bases, exclusões e lacunas.
+- /dashboard — filtrar rodadas e conferir séries em painel local.
+
+Use estes atalhos com /exportar. Anexe as rodadas e identifique o corte. Peça o exercício fictício Horizonte para praticar. Painéis e indicadores utilizam dados fornecidos ou validados. Nenhuma rotina recorrente é criada.

@@ -1,5 +1,9 @@
 # Histórico do marketplace
 
+## 1.3.0 · 21/12/2026
+
+PharmaAI Governance e AnvisaLegis · Auditoria 2.3.0 compartilham 14 indicadores, comparações por corte, painel HTML local, exportação e exercício fictício Horizonte. Mantêm a seleção explícita, as licenças e a ponte 2.0.0. Otimiza.In e Coyote Photos permanecem inalterados.
+
 ## 1.2.1 · 20/12/2026
 
 [PharmaAI Governance 2.2.1](plugins/pharmaai-governance) recebe, sob demanda, registros de triagem do Ecossistema Regulatório. A conferência local cobre a janela de publicação, o corte e o vínculo com a evidência. Mantém 13 módulos, ativação explícita e compatibilidade com a ponte 2.0.0. Os outros três plugins permanecem inalterados.

@@ -1,0 +1,133 @@
+{
+  "versao": "1.0.0",
+  "caso": "Horizonte · fictício",
+  "corte": "2026-10-31",
+  "escopo": "Piloto fictício mensal · mesma coorte",
+  "completo": true,
+  "limites": [
+    "Exercício sem validade normativa"
+  ],
+  "registros": [
+    {
+      "tipo": "sistema",
+      "id": "H-01",
+      "estado": "avaliado",
+      "fonte": "Simulação Horizonte, rodada 1, linha 1",
+      "objeto": "Triagem documental",
+      "responsavel": "Qualidade",
+      "versao": "1.0",
+      "evidencia": "ATA-01"
+    },
+    {
+      "tipo": "sistema",
+      "id": "H-02",
+      "estado": "pendente",
+      "fonte": "Simulação Horizonte, rodada 1, linha 2",
+      "objeto": "Busca de normas",
+      "responsavel": "Regulatório",
+      "versao": "1.1",
+      "evidencia": ""
+    },
+    {
+      "tipo": "fornecedor",
+      "id": "H-03",
+      "estado": "avaliado",
+      "fonte": "Simulação Horizonte, rodada 1, linha 3",
+      "objeto": "Exemplo Tecnologia"
+    },
+    {
+      "tipo": "controle",
+      "id": "H-04",
+      "estado": "sem_teste",
+      "fonte": "Simulação Horizonte, rodada 1, linha 4",
+      "objeto": "Revisão humana",
+      "evidencia": ""
+    },
+    {
+      "tipo": "risco",
+      "id": "H-05",
+      "estado": "incerto",
+      "fonte": "Simulação Horizonte, rodada 1, linha 5",
+      "controle": "H-04",
+      "nota": "Risco de omissão. Sem teste.",
+      "evidencia": ""
+    },
+    {
+      "tipo": "reavaliacao",
+      "id": "H-06",
+      "estado": "pendente",
+      "fonte": "Simulação Horizonte, rodada 1, linha 6"
+    },
+    {
+      "tipo": "pendencia",
+      "id": "H-07",
+      "estado": "aberta",
+      "fonte": "Simulação Horizonte, rodada 1, linha 7",
+      "prazo": "2026-10-10",
+      "responsavel": "Qualidade"
+    },
+    {
+      "tipo": "evidencia",
+      "id": "H-08",
+      "estado": "sustentada",
+      "fonte": "Simulação Horizonte, rodada 1, linha 8",
+      "evidencia": "ATA-01"
+    },
+    {
+      "tipo": "dispositivo",
+      "id": "H-09",
+      "estado": "analisado",
+      "fonte": "Simulação Horizonte, rodada 1, linha 9",
+      "dispositivo": "Art. 1º"
+    },
+    {
+      "tipo": "requisito",
+      "id": "H-10",
+      "estado": "aplicavel",
+      "fonte": "Simulação Horizonte, rodada 1, linha 10",
+      "dispositivo": "Art. 1º",
+      "controle": "H-04",
+      "objeto": "Registrar revisão"
+    },
+    {
+      "tipo": "comprovacao",
+      "id": "H-11",
+      "estado": "sem_evidencia",
+      "fonte": "Simulação Horizonte, rodada 1, linha 11",
+      "relacao": "H-10"
+    },
+    {
+      "tipo": "obrigacao",
+      "id": "H-12",
+      "estado": "aberta",
+      "fonte": "Simulação Horizonte, rodada 1, linha 12",
+      "prazo": "2026-12-15",
+      "relacao": "H-10"
+    },
+    {
+      "tipo": "remissao",
+      "id": "H-13",
+      "estado": "verificada",
+      "fonte": "Simulação Horizonte, rodada 1, linha 13",
+      "relacao": "Anexo I, edição 1"
+    },
+    {
+      "tipo": "anexo",
+      "id": "H-14",
+      "estado": "pendente",
+      "fonte": "Simulação Horizonte, rodada 1, linha 14",
+      "objeto": "Anexo I"
+    },
+    {
+      "tipo": "evento",
+      "id": "H-15",
+      "estado": "mantido",
+      "fonte": "Simulação Horizonte, rodada 1, linha 15",
+      "jurisdicao": "Simulação",
+      "autoridade": "Agência fictícia",
+      "instrumento": "Ato H",
+      "dispositivo": "Art. 1º",
+      "versao": "1"
+    }
+  ]
+}

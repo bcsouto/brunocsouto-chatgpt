@@ -1,4 +1,4 @@
-# AnvisaLegis | Auditoria 2.2.0
+# AnvisaLegis | Auditoria 2.3.0
 
 Selecione o plugin e descreva a tarefa. Os atalhos são opcionais. Use /menu para consultar esta lista e /versao para conferir a versão instalada.
 
@@ -22,6 +22,13 @@ Informe a data de referência e o ato ou anexe os documentos. Escolha consulta e
 Para controlados, comece com /consulta e use /integral para conciliar receituário e escrituração. Use /prazos para testar datas de transição, /anexos para listas e /extrair para software como dispositivo médico (SaMD).
 
 Em /integridade, confira um arquivo da base 2.0.0 e identifique lacunas de evidência.
+
+## Análise de dados sob demanda
+
+- /indicadores — calcular taxas, bases, exclusões e lacunas.
+- /dashboard — filtrar rodadas e conferir séries em painel local.
+
+Use estes atalhos com /exportar. Anexe as rodadas e identifique o corte. Peça o exercício fictício Horizonte para praticar. Painéis e indicadores utilizam dados fornecidos ou validados. Nenhuma rotina recorrente é criada.
 
 ## Como começar
 
@@ -85,3 +92,5 @@ Consulte [condições da distribuição](DISTRIBUICAO.md).
 Selecione AnvisaLegis | Auditoria pelo nome antes de usar um atalho. Use uma cópia anonimizada dos dados. Revise os resultados antes de compartilhar. A instalação não inclui conexão com o GitHub nem autorização para publicar.
 
 **Transferência de evidências** · O JSON convertido conserva a origem integral. Remova informações restritas antes de usar. O conversor recusa alguns padrões de identificação e entradas acima de 10 MiB. Revise também trechos, links, campos livres e o CSV.
+
+Consulte o [guia de indicadores e exercício Horizonte](skills/exportar-auditoria/references/ANALISE.md). Execute os testes na raiz com `python -B -m unittest discover -s tests`. Os testes estendidos requerem pandas, XlsxWriter e openpyxl.
