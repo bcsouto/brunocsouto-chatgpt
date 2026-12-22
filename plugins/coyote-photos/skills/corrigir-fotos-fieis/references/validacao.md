@@ -30,3 +30,7 @@ Repita um caso de grupo com /maximo e F2+, registrando se o perfil de textura fi
 ## Regressão 0.8.0
 
 Execute também [os casos de contraluz](../tests/test_08.py) com imagens sintéticas. Verifique F0, sobreposições, ausência de alvo, recusa de alteração externa, região de cabelo e luz seletiva. A aprovação técnica não substitui avaliação fotográfica humana.
+
+## Regressão 0.8.2
+
+Execute também `tests/test_arquivos.py` pela descoberta de testes. Confira os decodificadores permitidos, a recusa de formatos fora do escopo, a profundidade do PNG, a rejeição de atalhos e o limite de relatórios. Use imagens sintéticas. O teste estático dos imports diretos não é análise de componentes internos do Pillow.

@@ -1,5 +1,6 @@
 """Combine an explicitly authorized candidate with a verified native base."""
 import argparse
+from arquivos import regular, check_path, report, open_image, MIB
 import json
 from pathlib import Path
 from PIL import Image, ImageOps, ImageChops
@@ -10,13 +11,7 @@ from comparacao import make_comparison
 
 
 def read_native(path, size, mask=False):
-    if path.stat().st_size > 160*1024*1024:
-        raise ValueError("Oversized input")
-    with path.open("rb") as stream:
-        h=stream.read(25)
-    if h[:8]==b"\x89PNG\r\n\x1a\n" and (len(h)!=25 or h[24]!=8):
-        raise ValueError("Use 8-bit inputs")
-    with Image.open(path) as im:
+    with open_image(path, png_only=mask) as im:
         if (im.format not in ("PNG","JPEG","WEBP") or im.mode not in ("RGB","L")
                 or getattr(im,"n_frames",1)!=1 or "transparency" in im.info
                 or im.width*im.height>32_000_000 or im.getexif().get(274,1) not in range(1,9)):
@@ -34,7 +29,9 @@ def read_native(path, size, mask=False):
 
 def combine(basepath, candidatepath, maskpath, dst, operation):
     reportpath=basepath.with_suffix(".report.json")
-    record=json.loads(reportpath.read_text(encoding="utf8"))
+    check_path(dst)
+    regular(basepath, 160*MIB)
+    record=report(reportpath)
     if (record["processor"]!="coyote-photos-conventional-"+VERSION or
             record["stage"]!="conventional_base" or record["resized"] or
             record["output_sha256"]!=digest(basepath)):
@@ -87,7 +84,7 @@ def combine(basepath, candidatepath, maskpath, dst, operation):
     paths=[dst,dst.with_suffix(".report.json"),dst.with_suffix(".comparacao.png")]
     if dst.suffix.lower()!=".png" or any(p.exists() for p in paths):
         raise ValueError("Choose a new PNG and fresh companion paths")
-    with Image.open(basepath) as source:
+    with open_image(basepath, png_only=True) as source:
         icc=source.info.get("icc_profile")
     info=dict(regional=checks,version=VERSION,generative=True,method=operation,base_sha256=digest(basepath),
               source_sha256=record["source_sha256"],candidate_sha256=digest(candidatepath),
@@ -99,7 +96,7 @@ def combine(basepath, candidatepath, maskpath, dst, operation):
         with dst.open("xb") as file:
             created.append(dst)
             out.save(file,"PNG",icc_profile=icc)
-        with Image.open(dst) as check:
+        with Image.open(dst, formats=("PNG",)) as check:
             if (check.size!=out.size or check.mode!=out.mode or check.info.get("icc_profile")!=icc or
                     ImageChops.difference(check,out).getbbox() or check.getexif()):
                 raise ValueError("Export mismatch")

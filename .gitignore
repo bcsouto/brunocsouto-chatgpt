@@ -19,3 +19,21 @@ __pycache__/
 .DS_Store
 Thumbs.db
 node_modules/
+# Arquivos locais de trabalho e saídas dos plugins
+*.report.json
+**/selecao.json
+**/chave.json
+**/diagnostico.json
+**/painel.html
+/resultado.json
+*.tif
+*.tiff
+*.heic
+*.pfx
+*.p8
+*.crt
+*.kdbx
+*.sqlite*
+*.tar.gz
+*.png
+!plugins/*/assets/*.png

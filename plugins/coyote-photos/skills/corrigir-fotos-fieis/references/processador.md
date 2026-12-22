@@ -1,6 +1,16 @@
-# Processador convencional 0.8.1
+# Processador convencional 0.8.2
 
 Use [correcao_convencional.py](../scripts/correcao_convencional.py) com Python e Pillow disponíveis na sessão. Não requer NumPy, OpenCV, conta de serviço externo, chave de API ou computador pessoal ligado. Não é uma ferramenta MCP e não cria um ambiente de código onde ele não exista.
+
+## Limites de entrada
+
+Os decodificadores ficam restritos a JPEG, PNG e WebP. Use arquivos locais regulares, sem links simbólicos ou junções. Mantenha a pasta de trabalho fora de diretórios compartilhados com processos não confiáveis. A verificação de caminhos não substitui o isolamento do sistema.
+
+- A correção e a seleção do original aceitam até 50 MiB e 32 MP.
+- A comparação independente aceita até 160 MiB e 52 MP por imagem opaca RGB ou L.
+- A composição híbrida aceita até 160 MiB e 32 MP por imagem. Use máscaras PNG em escala de cinza de 8 bits e bases da mesma versão.
+- Relatórios JSON devem ser objetos de até 4 MiB. Não misture resultados de casos diferentes.
+- Não use ImageMath nas rotas de processamento. Confira o aviso [GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) ao atualizar o Pillow.
 
 ## Formatos e perfis
 

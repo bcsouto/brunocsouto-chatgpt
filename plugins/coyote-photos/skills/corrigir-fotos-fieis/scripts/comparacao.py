@@ -1,3 +1,4 @@
+from arquivos import check_path, open_image
 from PIL import Image, ImageDraw, ImageFont
 
 def font(size):
@@ -66,6 +67,7 @@ def blind(paths,folder,region=None):
     from PIL import ImageOps
     from protecao import protected_boxes
     from correcao_convencional import validate_srgb
+    check_path(folder)
     if not 2<=len(paths)<=12 or len({p.resolve() for p in paths})!=len(paths):
         raise ValueError("Choose 2 to 12 distinct files")
     if region and not (0<=region[0]<region[2]<=1 and 0<=region[1]<region[3]<=1):
@@ -77,7 +79,7 @@ def blind(paths,folder,region=None):
     mapping={}
     ratio=None
     for i,path in enumerate(paths):
-        with Image.open(path) as im:
+        with open_image(path, pixels=52_000_000) as im:
             if (im.width*im.height>52_000_000 or im.mode not in ("RGB","L") or
                 getattr(im,"n_frames",1)!=1 or "transparency" in im.info):
                 raise ValueError("Use comparable, opaque static images")
@@ -102,8 +104,10 @@ def blind(paths,folder,region=None):
         board.paste(thumb,(x+(500-thumb.width)//2,y+36+(640-thumb.height)//2))
         draw.text((x+12,y+5),chr(65+i),fill="black",font=font(22))
     folder.mkdir(exist_ok=False)
-    board.save(folder/"painel.png")
-    (folder/"chave.json").write_text(json.dumps(mapping,ensure_ascii=False,indent=2),encoding="utf8")
+    with (folder/"painel.png").open("xb") as file:
+        board.save(file, "PNG")
+    with (folder/"chave.json").open("x", encoding="utf8") as file:
+        json.dump(mapping, file, ensure_ascii=False, indent=2)
 
 
 if __name__=="__main__":

@@ -1,5 +1,6 @@
 """Coyote Photos: automatic tonal correction, manual controls and exact region protection."""
 import argparse
+from arquivos import regular, check_path, MIB, FORMATS
 from contextlib import ExitStack
 import hashlib
 import io
@@ -25,7 +26,7 @@ from textura import regional_texture
 from iluminacao import balance_subjects
 from avaliacao_regional import evaluate
 from auditoria_processamento import audit
-VERSION = "0.8.1"
+VERSION = "0.8.2"
 LIMITS = {
     "conservador": {"exposure": (-1, 1), "contrast": (.9, 1.15),
         "saturation": (.9, 1.1), "gain": (.9, 1.1), "curve": (-.15, .15),
@@ -342,7 +343,11 @@ def main():
     note = " ".join(args.limit_note.split())
     if not note or len(note) > 500:
         parser.error("--limit-note must contain 1 to 500 characters")
-    src, dst = args.source.resolve(), args.output.resolve()
+    try:
+        src = regular(args.source, 50*MIB).resolve()
+        dst = check_path(args.output).resolve()
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
     if not args.diagnose_only and dst.suffix.lower() != ".png":
         parser.error("Output must be a new PNG")
     report_path = dst.with_suffix(".report.json")
@@ -355,13 +360,18 @@ def main():
         parser.error("Refusing overwrite; choose new output/comparison/report/mask paths")
     if src.stat().st_size > 50 * 1024 * 1024:
         parser.error("Input exceeds 50 MiB")
-    raw = src.read_bytes()
+    with src.open("rb") as stream:
+        raw = stream.read(50*MIB + 1)
     if len(raw) > 50 * 1024 * 1024:
         parser.error("Input exceeds 50 MiB")
     if raw[:8] == b"\x89PNG\r\n\x1a\n" and (len(raw) < 25 or raw[24] != 8):
         parser.error("Only 8-bit PNG supported; no silent bit-depth conversion")
     before_hash = hashlib.sha256(raw).hexdigest()
-    with Image.open(src) as original:
+    try:
+        opened = Image.open(io.BytesIO(raw), formats=FORMATS)
+    except (OSError, ValueError, Image.DecompressionBombError):
+        parser.error("Use a supported JPEG, PNG or WebP image")
+    with opened as original:
         if original.format not in ("JPEG", "PNG", "WEBP") or original.mode not in ("RGB", "L", "RGBA", "LA"):
             parser.error("Only static 8-bit RGB/L or fully opaque RGBA/LA JPEG/PNG/WebP supported")
         if getattr(original, "n_frames", 1) != 1 or original.width * original.height > 32_000_000:
@@ -605,11 +615,11 @@ def main():
             os.fsync(streams[report_path].fileno())
         for p in paths:
             if p.suffix.lower() == ".png":
-                with Image.open(p) as check:
+                with Image.open(p, formats=("PNG",)) as check:
                     check.verify()
         if digest(dst) != report["output_sha256"]:
             raise RuntimeError("Output changed after writing")
-        with Image.open(dst) as check:
+        with Image.open(dst, formats=("PNG",)) as check:
             check.load()
             if ImageChops.difference(check,image).getbbox() is not None:
                 raise RuntimeError("Decoded pixels differ from processed copy")
@@ -621,7 +631,7 @@ def main():
             if (check.size != output_size or check.mode != before.mode
                     or check.info.get("icc_profile") != icc):
                 raise RuntimeError("Export invariant failed")
-        with Image.open(comparison_path) as check:
+        with Image.open(comparison_path, formats=("PNG",)) as check:
             check.load()
         if digest(src) != before_hash:
             raise RuntimeError("Original changed")

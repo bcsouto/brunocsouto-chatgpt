@@ -35,7 +35,7 @@
         "countries": [
           "BR"
         ],
-        "release_notes": "Esclarece como usar luz seletiva, proteger áreas e conferir a imagem final. Mantém os modos de edição e os critérios de seleção."
+        "release_notes": "Restringe a abertura de imagens aos formatos aceitos, verifica arquivos e caminhos e corrige o uso de UTF-8 no Windows."
       }
     }
   },
@@ -59,7 +59,7 @@
     "antes e depois"
   ],
   "name": "coyote-photos",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "homepage": "https://www.linkedin.com/in/brunocsouto",
   "license": "MIT AND CC-BY-NC-ND-4.0",
   "repository": "https://github.com/bcsouto/brunocsouto-chatgpt"

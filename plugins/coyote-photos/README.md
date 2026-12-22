@@ -1,4 +1,4 @@
-# Coyote Photos 0.8.1
+# Coyote Photos 0.8.2
 
 Corrija a iluminação por região, proteja rostos e compare versões da foto antes de exportar uma cópia.
 
@@ -43,6 +43,8 @@ Os testes do código usam dados sintéticos. A revisão visual e o teste do edit
 Execute `python -B scripts/test_detalhes.py` e `python -B -m unittest discover -s tests` em `skills/corrigir-fotos-fieis` com Pillow disponível.
 
 ## Privacidade e uso seguro
+
+Use arquivos locais regulares, sem atalhos ou links simbólicos. A edição convencional aceita até 50 MiB e 32 megapixels por entrada. Consulte os [limites das outras rotas](skills/corrigir-fotos-fieis/references/processador.md) e o [aviso de segurança sobre o Pillow](https://github.com/bcsouto/brunocsouto-chatgpt/blob/main/SECURITY.md#pillow). Para fluxos híbridos, gere a base e o relatório na mesma versão do processador.
 
 Use dados fictícios ou previamente anonimizados. Trabalhe somente com fotos autorizadas. Remova EXIF, GPS e comentários nas cópias de distribuição. Antes de usar um editor externo, confirme a finalidade e o destino da imagem. Não identifique pessoas, infira atributos sensíveis nem crie um banco biométrico.
 

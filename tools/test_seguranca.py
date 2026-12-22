@@ -12,8 +12,28 @@ class Seguranca(unittest.TestCase):
                   'password='+'"'+('x'*12)+'"','x?session'+'id='+'x'*8,'\u202e']:
             with self.subTest(tipo=len(s)),self.assertRaises(ValueError):p.clean(s,'teste')
     def test_caminho(self):
-        for k in ('../a.md','/a.md','x\\y.md','D:/a.md','a/.git/b.md','CON.md','.env','a.exe','a//b.py','hooks.json','mcp.json','apps.json'):
+        for k in ('../a.md','/a.md','x\\y.md','D:/a.md','a/.git/b.md','CON.md','.env','a.exe','a//b.py','a\nb.py','hooks.json','mcp.json','apps.json'):
             with self.subTest(caminho=k),self.assertRaises(ValueError):p.checkpath(k)
+    def test_icones_estaticos(self):
+        icon='<svg xmlns="http://www.w3.org/2000/svg"><rect fill="#ffffff"/></svg>'
+        p.svg(icon)
+        for attr in ('onclick="a"', 'style="fill:red"', 'fill="url(#externo)"'):
+            with self.assertRaises(ValueError):p.svg(icon.replace('fill="#ffffff"',attr))
+        with self.assertRaises(ValueError):p.png(b'\x89PNG\r\n\x1a\n')
+        for file in (p.ROOT/'plugins').rglob('*.png'):
+            data=file.read_bytes()
+            p.png(data)
+            for modified in (data[:-1],data+b'x',data[:19]+bytes([data[19]^1])+data[20:]):
+                with self.assertRaises(ValueError):p.png(modified)
+
+    def test_manifesto_sem_extensoes_nao_revisadas(self):
+        original=p.read
+        def alterado(path):
+            d=original(path)
+            if path.name=='marketplace.json':d['plugins'][0]['extra']=True
+            return d
+        with patch.object(p,'read',alterado),self.assertRaises(ValueError):list(p.inspect_all())
+
     def test_duplicata(self):
         with self.assertRaises(ValueError):p.loads('{"k":0,"k":1}')
     def test_codigo(self):

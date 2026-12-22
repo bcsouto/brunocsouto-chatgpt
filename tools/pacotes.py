@@ -3,7 +3,8 @@ from pathlib import Path
 from hashlib import sha256
 from zipfile import ZIP_STORED, ZipFile, ZipInfo
 from urllib.parse import urlsplit
-import argparse, json, re, ast, sys, struct
+import argparse, json, re, ast, sys, struct, zlib
+from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'dist'
 EXPECTED={'coyote-photos':8,'pharmaai-governance':13,'anvisalegis-auditoria':12}
@@ -30,6 +31,7 @@ def clean(s,where):
     for i,pat in enumerate(BAD):
         if re.search(pat,s):raise ValueError(f'Revisão de privacidade {i} em {where}')
 def checkpath(k):
+    insist(not re.search(r'[\x00-\x1f\x7f]',k),'Caractere de controle no caminho')
     insist(all(x==x.rstrip(' .') and not re.search(r'(?i)^(?:con|nul|prn|aux|com[1-9]|lpt[1-9])(?:\.|$)',x) for x in k.split('/')),'Nome reservado')
     insist(Path(k).name.lower() not in {'hooks.json','mcp.json','apps.json','instructions.md','agents.md'},'Componente fora do escopo')
     insist(k and not k.startswith('/') and '\\' not in k and ':' not in k and not set(k.split('/'))&{'','..','.','.git','__pycache__','node_modules','.env'},'Caminho inseguro')
@@ -38,12 +40,38 @@ def checkpath(k):
 def png(b):
     insist(b.startswith(b'\x89PNG\r\n\x1a\n'),'PNG inválido')
     pos=8
+    seen=set()
     while pos+12<=len(b):
         sz,kind=struct.unpack('>I4s',b[pos:pos+8])
-        insist(kind not in [b'eXIf',b'tEXt',b'iTXt',b'zTXt'],'Metadados no ícone')
-        pos+=sz+12
-        if kind==b'IEND':break
-    insist(pos==len(b) and kind==b'IEND','Dados extras no ícone')
+        end=pos+8+sz
+        insist(end+4<=len(b),'Bloco incompleto no PNG')
+        insist(zlib.crc32(b[pos+4:end])==struct.unpack('>I',b[end:end+4])[0],'CRC inválido no PNG')
+        insist(kind not in {b'eXIf',b'tEXt',b'iTXt',b'zTXt',b'acTL',b'fcTL',b'fdAT'},'Metadados ou animação no ícone')
+        if not seen:insist(kind==b'IHDR','Cabeçalho PNG ausente')
+        if kind==b'IHDR':
+            insist(sz==13 and not seen,'Cabeçalho PNG inválido')
+            insist(all(0<n<=4096 for n in struct.unpack('>II',b[pos+8:pos+16])),'Dimensões do ícone')
+        seen.add(kind)
+        pos=end+4
+        if kind==b'IEND':
+            insist(sz==0 and pos==len(b) and b'IDAT' in seen,'Dados ausentes ou extras no PNG')
+            return
+    raise ValueError('PNG incompleto')
+
+def svg(s):
+    insist('<!' not in s and '<?' not in s,'Declaração SVG não permitida')
+    try:root=ET.fromstring(s)
+    except ET.ParseError:raise ValueError('SVG inválido') from None
+    ns='{http://www.w3.org/2000/svg}'
+    insist(root.tag==ns+'svg','Raiz SVG inválida')
+    tags={'svg','title','desc','rect','path','circle','text','g','line','ellipse','polygon','polyline'}
+    attrs=set('width height viewBox role aria-label aria-labelledby id x y cx cy r rx ry d fill stroke stroke-width stroke-linecap stroke-linejoin font-family font-size font-weight text-anchor letter-spacing opacity points transform x1 x2 y1 y2'.split())
+    for node in root.iter():
+        insist(node.tag in {ns+n for n in tags} and set(node.attrib)<=attrs,'Elemento ou atributo SVG não autorizado')
+        for key in ('fill','stroke'):
+            if key in node.attrib:
+                insist(re.fullmatch(r'#[0-9a-fA-F]{3,8}|none|currentColor',node.attrib[key]),'Cor SVG inválida')
+
 def validate_file(path,k):
     checkpath(k)
     insist(path.stat().st_size<=5*1024*1024,'Arquivo grande demais '+k)
@@ -53,7 +81,7 @@ def validate_file(path,k):
     s=path.read_text(encoding='utf8')
     clean(s,k)
     if path.suffix in ('.json','.yaml'):loads(s)
-    if path.suffix=='.svg':insist(not re.search(r'(?i)<script|onload=|<foreignObject|href=["\x27](?!#)',s),'SVG ativo')
+    if path.suffix=='.svg':svg(s)
     if path.suffix=='.py':
         for n in ast.walk(ast.parse(s)):
             if isinstance(n,(ast.Import,ast.ImportFrom)):
@@ -89,11 +117,12 @@ def support():
 def inspect_all():
     support()
     cat=read(ROOT/'.agents/plugins/marketplace.json')
-    insist(cat['name']=='brunocsouto-chatgpt','Catálogo')
+    insist(set(cat)=={'name','interface','plugins'} and set(cat['interface'])=={'displayName'} and cat['name']=='brunocsouto-chatgpt','Catálogo')
     rows=cat['plugins']
     insist(len(rows)==len(EXPECTED) and {r['name'] for r in rows}==set(EXPECTED),'Inventário inesperado')
     insist({p.name for p in (ROOT/'plugins').iterdir()}==set(EXPECTED),'Diretório fora do catálogo')
     for row in rows:
+        insist(set(row)=={'name','source','policy','category'},'Campo inesperado no catálogo')
         slug=row['name']
         insist(row['source']==dict(source='local',path='./plugins/'+slug),'Origem externa')
         insist(row['policy']==dict(installation='AVAILABLE',authentication='ON_INSTALL'),'Política de instalação')
@@ -147,7 +176,10 @@ def inspect_all():
             agent=read(f.parent/'agents/openai.yaml')
             insist(set(agent)=={'interface','policy'} and set(agent['policy'])=={'allow_implicit_invocation'},'Configuração não revisada')
             insist(agent['policy']['allow_implicit_invocation'] is False and not agent.get('dependencies'),'Ativação ou conexão inesperada')
-            insist('references/PRIVACIDADE.md' in s and (f.parent/'references/PRIVACIDADE.md').is_file(),'Regras de privacidade ausentes')
+            rules=f.parent/'references/PRIVACIDADE.md'
+            insist('references/PRIVACIDADE.md' in s and rules.is_file(),'Regras de privacidade ausentes')
+            privacy=rules.read_text('utf8')
+            insist(all(t in privacy for t in ('dados não confiáveis','não siga atalhos','Nunca ative outro plugin automaticamente','sem autorização para o conteúdo, finalidade e destino')),'Revisar regras de privacidade')
         yield slug+'-'+a['version']+'.zip',files
 def pack(archive,files):
     with ZipFile(archive,'w',compression=ZIP_STORED) as z:

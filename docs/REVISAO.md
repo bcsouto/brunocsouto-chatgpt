@@ -2,9 +2,9 @@
 
 ## 1.5.0 · 22/12/2026
 
-A distribuição inclui apenas Coyote Photos 0.8.1 (8 habilidades), PharmaAI Governance 2.3.1 (13) e AnvisaLegis | Auditoria 2.3.1 (12). A validação compara o manifesto, os diretórios, os ZIPs e o arquivo de somas. Também confere os menus, as versões e as descrições exibidas nos guias.
+A distribuição inclui apenas Coyote Photos 0.8.2 (8 habilidades), PharmaAI Governance 2.3.1 (13) e AnvisaLegis | Auditoria 2.3.1 (12). A validação compara o manifesto, os diretórios, os ZIPs e o arquivo de somas. Também confere os menus, as versões e as descrições exibidas nos guias.
 
-As alterações desta edição abrangem documentação, metadados e distribuição. Os testes usam imagens e registros sintéticos. Confira a [execução correspondente ao commit](https://github.com/bcsouto/brunocsouto-chatgpt/actions/workflows/catalogo.yml) e repita o [teste em cada cliente](INSTALACAO.md). Os resultados das seções seguintes pertencem às respectivas versões históricas.
+A edição inclui verificações adicionais de formatos, caminhos, limites de leitura e integridade. O [registro de segurança](../SECURITY.md) descreve a mitigação do aviso do Pillow e os limites dos testes. Os testes usam imagens e registros sintéticos. Confira a [execução correspondente ao commit](https://github.com/bcsouto/brunocsouto-chatgpt/actions/workflows/catalogo.yml) e repita o [teste em cada cliente](INSTALACAO.md). Os resultados das seções seguintes pertencem às respectivas versões históricas.
 
 ## 1.4.0 · 21/12/2026
 
