@@ -29,12 +29,12 @@
         "countries": [
           "BR"
         ],
-        "release_notes": "Esclarece como usar luz seletiva, proteger áreas e conferir a imagem final. Mantém os modos de edição e os critérios de seleção."
+        "release_notes": "Restringe a abertura de imagens aos formatos aceitos, verifica arquivos e caminhos e corrige o uso de UTF-8 no Windows."
       }
     }
   },
   "name": "coyote-photos",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Corrija a iluminação por região, proteja rostos e compare versões da foto antes de exportar uma cópia.",
   "author": {
     "name": "Bruno Corrêa Souto",

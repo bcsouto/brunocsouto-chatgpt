@@ -1,3 +1,4 @@
+from arquivos import regular, open_image, report, MIB
 """Shortlist by regional evidence. The person inspecting the files can veto any candidate."""
 from PIL import Image,ImageOps
 from metricas import measure
@@ -45,8 +46,9 @@ def rank(rows):
 
 def shortlist(original,paths,veto=()):
     # Read only the corresponding fresh reports in the local run directory.
+    regular(original, 50*MIB)
     src_hash=hashlib.sha256(original.read_bytes()).hexdigest()
-    with Image.open(original) as raw:
+    with open_image(original, maximum=50*MIB) as raw:
         src=ImageOps.exif_transpose(raw)
         if src.mode in ("RGBA","LA"):
             src=src.convert("RGB" if src.mode=="RGBA" else "L")
@@ -58,10 +60,11 @@ def shortlist(original,paths,veto=()):
     data=[]
     locked=None
     for f in paths:
-        rec=json.loads(f.with_suffix(".report.json").read_text(encoding="utf8"))
+        regular(f, 160*MIB)
+        rec=report(f.with_suffix(".report.json"))
         if src_hash!=rec["source_sha256"] or hashlib.sha256(f.read_bytes()).hexdigest()!=rec["output_sha256"]:
             raise ValueError("Wrong source or stale candidate")
-        with Image.open(f) as im:
+        with open_image(f, png_only=True) as im:
             if im.size!=src.size or im.mode!=src.mode:
                 raise ValueError("Use native size and same color mode")
             groups=[(e["kind"],e["box"]) for e in rec["regional"]]

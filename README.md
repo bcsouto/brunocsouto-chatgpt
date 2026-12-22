@@ -8,7 +8,7 @@ Catálogo independente de [Bruno Corrêa Souto](https://www.linkedin.com/in/brun
 
 | Plugin | Habilidades | O que você pode fazer |
 |---|---:|---|
-| [Coyote Photos 0.8.1](plugins/coyote-photos) | 8 | Corrija a iluminação por região, proteja rostos e compare versões da foto antes de exportar uma cópia. |
+| [Coyote Photos 0.8.2](plugins/coyote-photos) | 8 | Corrija a iluminação por região, proteja rostos e compare versões da foto antes de exportar uma cópia. |
 | [PharmaAI Governance 2.3.1](plugins/pharmaai-governance) | 13 | Avalie riscos de IA, examine evidências e acompanhe indicadores de governança no setor farmacêutico e em outras áreas. |
 | [AnvisaLegis \| Auditoria 2.3.1](plugins/anvisalegis-auditoria) | 12 | Consulte atos da Anvisa, reconstrua a redação aplicável em uma data e organize requisitos e prazos por dispositivo. |
 

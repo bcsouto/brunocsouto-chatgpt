@@ -4,7 +4,7 @@
 
 | Plugin | Arquivo individual | Primeiro teste |
 |---|---|---|
-| [Coyote Photos](../plugins/coyote-photos) | `coyote-photos-0.8.1.zip` | Peça `/diagnostico` em uma paisagem autorizada e confira se o original foi preservado. |
+| [Coyote Photos](../plugins/coyote-photos) | `coyote-photos-0.8.2.zip` | Peça `/diagnostico` em uma paisagem autorizada e confira se o original foi preservado. |
 | [PharmaAI Governance](../plugins/pharmaai-governance) | `pharmaai-governance-2.3.1.zip` | Use `/riscos` para separar controles propostos e testados em um caso fictício. |
 | [AnvisaLegis \| Auditoria](../plugins/anvisalegis-auditoria) | `anvisalegis-auditoria-2.3.1.zip` | Use `/extrair` em um ato público e confira o fundamento de cada requisito. |
 

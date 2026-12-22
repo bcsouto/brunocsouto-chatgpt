@@ -1,5 +1,6 @@
-"""Coyote Photos 0.8.1. Plan, run and review native candidates from one source."""
+"""Coyote Photos 0.8.2. Plan, run and review native candidates from one source."""
 from pathlib import Path
+from arquivos import check_path, report
 import sys,json,argparse,subprocess
 from ampliacao_inteligente import recommend
 from selecao_candidatos import shortlist
@@ -10,7 +11,7 @@ S=Path(__file__).resolve().parent
 
 
 def invoke(script,*args):
-    r=subprocess.run([sys.executable,str(S/script),*map(str,args)],capture_output=True)
+    r=subprocess.run([sys.executable,"-X","utf8",str(S/script),*map(str,args)],capture_output=True)
     if r.returncode:
         raise ValueError((r.stderr.decode("utf8","replace").strip().splitlines() or ["Processor failed"])[-1])
     return r.stdout.decode("utf8","replace")
@@ -38,7 +39,7 @@ def main():
     if cmd=="debug":
         if not a.source.name.endswith(".report.json"):
             p.error("Use an existing .report.json")
-        r=json.loads(a.source.read_text(encoding="utf8"))
+        r=report(a.source)
         if not (str(r.get("processor","")).startswith("coyote-photos") or "mask_sha256" in r):
             p.error("Coyote report required")
         print(json.dumps({k:r.get(k) for k in ("processor","version","workflow","method","audit",
@@ -46,6 +47,7 @@ def main():
         return
     if not a.folder:
         p.error("Provide a new output folder")
+    check_path(a.folder)
     if cmd=="comparar":
         if not a.images:
             p.error("Use --images to add at least one candidate")
@@ -80,7 +82,7 @@ def main():
     script="correcao_convencional.py"
     diag=a.folder/"diagnostico.json"
     invoke(script,a.source,diag,"--diagnose-only","--workflow",flow,*rects)
-    result=json.loads(diag.read_text(encoding="utf8"))
+    result=report(diag)
     if cmd=="diagnostico":
         print(diag)
         return
@@ -125,7 +127,7 @@ def main():
             summary=shortlist(a.source,paths)
     summary.update(command=cmd,failures=failures,enlargement_advice=plan,
                    next_stage=("external_editor_if_authorized" if cmd in ("hibrido","reconstruir") else "visual_review"),
-                   bases=[f.name for f in paths if json.loads(f.with_suffix(".report.json").read_text(encoding="utf8"))["stage"]=="conventional_base"])
+                   bases=[f.name for f in paths if report(f.with_suffix(".report.json"))["stage"]=="conventional_base"])
     with (a.folder/"selecao.json").open("x",encoding="utf8") as f:
         json.dump(summary,f,ensure_ascii=False,indent=2)
     if not paths:

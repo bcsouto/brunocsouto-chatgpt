@@ -3,8 +3,8 @@
 ## 1.5.0 · 22/12/2026
 
 - O catálogo passa a distribuir três plugins e 33 habilidades. O Otimiza.In deixa a distribuição pública a partir desta edição. As [versões anteriores](https://github.com/bcsouto/brunocsouto-chatgpt/releases/tag/catalogo-v1.4.0) permanecem acessíveis.
-- Coyote Photos 0.8.1, PharmaAI Governance 2.3.1 e AnvisaLegis | Auditoria 2.3.1 recebem descrições, exemplos e instruções de uso padronizados. Os comandos e os formatos de dados foram preservados.
-- O empacotamento exige os três ZIPs previstos e a lista de somas SHA-256. A suíte confere a correspondência entre documentação, versões e arquivos.
+- Coyote Photos 0.8.2, PharmaAI Governance 2.3.1 e AnvisaLegis | Auditoria 2.3.1 recebem descrições, exemplos e instruções de uso padronizados. Os comandos e os formatos de dados foram preservados.
+- O Coyote Photos restringe os decodificadores e os caminhos de leitura. O empacotamento exige os três ZIPs previstos e a lista de somas SHA-256. A suíte confere a correspondência entre documentação, versões e arquivos.
 
 ## 1.4.0 · 21/12/2026
 
